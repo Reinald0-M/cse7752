@@ -52,6 +52,7 @@ def generate(n: int, seed: int, standards_dir: Path, output_dir: Path) -> Path:
     
     energy, reference_spectra, reference_totals = read_standards(standards_dir)
     elements = sorted(reference_spectra)
+    si_index = elements.index("Si")
     templates = np.stack([reference_spectra[e] for e in elements])
     areas = templates.sum(axis=1)
     templates = templates / areas[:, None] # normalize refs 
@@ -64,8 +65,9 @@ def generate(n: int, seed: int, standards_dir: Path, output_dir: Path) -> Path:
     rows = []
     for sample_id in range(n):
         # sample number of elements
-        n_elements = int(rng.integers(2, min(8, len(elements)) + 1)) 
-        selected = rng.choice(len(elements), size=n_elements, replace=False)
+        n_elements = int(rng.integers(2, min(8, len(elements)) + 1))
+        other_indices = np.delete(np.arange(len(elements)), si_index)
+        selected = np.concatenate(([si_index], rng.choice(other_indices, size=n_elements - 1, replace=False)))
         fractions = rng.dirichlet(np.ones(n_elements)) 
         # pure elemental combination
         clean = fractions @ templates[selected]
