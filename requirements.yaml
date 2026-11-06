@@ -1,0 +1,29 @@
+name: cse7752
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python
+  - numpy
+  - scipy
+  - jax
+  - jaxlib
+  - pandas
+  - xarray
+  - h5py
+  - pyyaml
+  - matplotlib
+  - seaborn
+  - plotly
+  - ffmpeg
+  - numba
+  - joblib
+  - tqdm
+  - jupyterlab
+  - ipykernel
+  - pip
+  - pip:
+    - optax
+
+variables:
+  MPLBACKEND: Agg

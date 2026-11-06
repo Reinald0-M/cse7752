@@ -11,7 +11,7 @@ from sklearn.linear_model import Ridge
 
 
 ROOT = Path(__file__).resolve().parents[1]
-SAMPLE_DIR = ROOT / "data" / "synthetic"
+SAMPLE_DIR = ROOT / "data" / "synthetic/synthetic_mixtures.csv"
 STANDARDS_DIR = ROOT / "data" / "txrf-bruker-standards"
 OUTPUT_DIR = ROOT / "outputs" / "signal-decomp"
 
