@@ -89,6 +89,8 @@ def process_samples(sample_df):
 
 def regression_fit(sample_df, std_df, alpha):
     # TODO: implement some sort of physics loss here
+    # Differentiable optimization is most directly applicable
+    # PEDS would make for a strong hybrid approach and a more dynamic choice
     columns = [column for column, _ in energy_columns(std_df)
                if column in sample_df.columns]
     elements = std_df["element"].astype(str).to_numpy()
