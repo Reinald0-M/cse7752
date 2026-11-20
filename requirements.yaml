@@ -6,6 +6,7 @@ dependencies:
   - python
   - numpy
   - scipy
+  - scikit-learn
   - jax
   - jaxlib
   - pandas
@@ -24,6 +25,7 @@ dependencies:
   - pip
   - pip:
     - optax
+    - pybaselines
 
 variables:
   MPLBACKEND: Agg
