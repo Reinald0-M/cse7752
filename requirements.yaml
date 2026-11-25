@@ -10,6 +10,7 @@ dependencies:
   - jax
   - jaxlib
   - pandas
+  - openpyxl
   - xarray
   - h5py
   - pyyaml
