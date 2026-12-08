@@ -1,6 +1,8 @@
 # How to run
 
-B0: original non-negative Ridge baseline. P1: physics-structured Poisson solver.
+B0: original non-negative Ridge baseline. 
+
+P1: physics-structured Poisson solver.
 
 ## Activate conda env
 
