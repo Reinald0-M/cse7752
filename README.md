@@ -1,3 +1,6 @@
+# Tutorial
+**[Open the tutorial notebook](tutorial.ipynb)**: a runnable walkthrough of synthetic data generation, the B0 and P1 decompositions, and their evaluation.
+
 # How to run
 
 B0: original non-negative Ridge baseline. 
