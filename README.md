@@ -1,4 +1,4 @@
-# CSE7752
+# How to run
 
 Elemental spectral decomposition from a reference dictionary.
 
