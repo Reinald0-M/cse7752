@@ -1,4 +1,5 @@
 .vscode/*
 
-*.ipynb
+# *.ipynb
 outputs/
+__pycache__/
