@@ -1,6 +1,6 @@
 # Reconstructed Phase 1 evaluation
 
-This is newly reconstructed code, not the lost historical source. Historical results remain under history/.
+This is newly reconstructed code, not the lost historical source. Historical records remain in the complete archives and earlier Git history.
 
 The unchanged official harness exited 0 for n=200 per scenario, seed=2026. Model source was frozen before this run. All 91 tests passed.
 

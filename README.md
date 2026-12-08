@@ -1,32 +1,47 @@
-> **Alfred branch:** P1/P2 source, reproducibility evidence and figures are documented in [ALFRED.md](ALFRED.md). P1 is the default; P2 remains experimental.
+# CSE7752: spectral decomposition
 
-## How to run code
-### Activate conda env
-#### conda env create -f requirements.yaml
-#### conda activate cse7752
-### Run the code
-#### python src/synthetic_gen.py
-#### python src/signal-decomp.py
-#### python src/xrf-inks-reformat.py
+The `Alfred` branch contains the rebuilt P1 solver and the experimental P2 source. P1 is the default. The original B0 implementation, original datasets, and supplied acceptance harness are unchanged.
 
-## XRF inks data (`data/xrf-inks/`)
-`src/xrf-inks-reformat.py` converts the ancient-inks Excel workbook into CSVs laid out like `data/txrf-real-world/*_raw.csv`: `sample, replicate, label`, followed by the same 1300 energy bins (1.5–14.5 keV, 0.01 keV steps). Counts are moved onto the TXRF grid with totals kept unchanged.
+## Main files
 
-### Output files
-Each point was measured under 3 instrument settings that aren't comparable, so each setting gets its own file:
-- `xrf_inks_exp1_raw.csv`, `exp2`, `exp3`: one file per setting (40 kV filter 3 / 40 kV filter 1 / 15 kV filter 5).
-- `xrf_inks_ppm.csv`: element concentrations (ppm) with uncertainties, keyed by `sample`. Blank means below the detection limit.
-- `xrf_inks_key.csv`: translates the `sample` and `label` numbers to measurement points and document groups.
-- `xrf_inks_spectra.csv`: master copy with all spectra and full metadata. **Live time and the full 0–41 keV range are only here.**
+| Path | Purpose |
+| --- | --- |
+| `src/poisson_decomp.py` | Frozen empirical P1 entry point |
+| `src/poisson_decomp_core.py`, `src/forward_model.py` | Poisson inverse solver and detector-response model |
+| `configs/`, `tests/`, `tools/` | Frozen configuration, tests, calibration and evaluation |
+| [Environment](environment/README.md) | Dependency lock and CPU setup |
+| [P1 evaluation](docs/rebuilt_phase1_evaluation.md) | Synthetic and measured-spectrum results |
+| [P2 experiment](experiments/phase2/README.md) | Separate source overlay and failed-evaluation status |
+| [Result tables](presentation/results_tables/CSE7752_B0_P1_Results_Tables_EN.md) | English tables and metric definitions |
+| [Figures](presentation/README.md) | Vector plots, workflows and plotting instructions |
+| `results/phase1/`, `results/phase2/` | Saved run evidence |
+| `reproducibility/` | Archive manifests, protected-file hashes and omitted-artifact inventory |
 
-`label`: 0 AGUSTIN GAMARRA, 1 BUJANDA, 2 JOSE DE LA SERNA, 3 MATEO PUMACAHUA, 4 TUPAC AMARU.
+## Reproduce P1
 
-### Data fixes
-- Spectra are matched to the ppm sheet by timestamp, because read numbers don't line up between the two sheets.
-- 4 readings misplaced between document groups in the workbook were relabelled using their point codes.
+Prepare the pinned CPU environment using [environment/README.md](environment/README.md). The archived environment targets CPython 3.12 on Linux x86_64.
 
-### Unresolved
-- The energy calibration assumes channels are numbered from 1. The source doesn't say, but this puts known peaks in the right place.
-- 9 readings have no concentrations. 2 were overwritten in the workbook and 5 (from 2019-01-25) don't match any ppm row.
-- These files aren't directly comparable to the TXRF data (different instrument, labels are document groups). Normalise before combining.
-- There's no train/test split yet. If one is added, split by `sample`.
+```bash
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 JAX_PLATFORMS=cpu python -m pytest -q tests
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 JAX_PLATFORMS=cpu python eval/acceptance_eval.py --repo . --n 200 --seed 2026 --out outputs/alfred_new_reproduction
+```
+
+Use a new output directory for every run. Publication restored the archived scientific code without rerunning experiments. File-hash and Python-compilation checks were completed; the publication runtime lacked JAX and pytest, so archived test results are not a fresh solver-suite run.
+
+## Current results and limits
+
+P1 passed the original formal performance evaluation and the empirical per-element false-positive target. Its additional 95% confidence-bound criterion did not pass for every element; the profile remains empirical-only. Real-spectrum elemental assignments are provisional, and spectral count shares are not concentrations.
+
+P2 failed both its independent Zn false-positive target and the formal S1 F1 requirement. It remains an experimental result and does not replace P1.
+
+![P1 NIST 1640a decomposition](presentation/compact_nist1640a/plots/NIST1640a_P1_Compact.svg)
+
+## Complete archives
+
+Large calibration caches, derived CSVs, example arrays and high-resolution figures remain in the previously saved complete archives. The Git branch contains scientific source, concise run evidence and vector figures.
+
+- `reproducibility/archive_catalog.json`: archive names, hashes and source revisions.
+- `reproducibility/NOT_PUBLISHED_LARGE_ARTIFACTS.json`: omitted files and exact hashes.
+- [P1 archive restore](reproducibility/phase1/RESTORE_ARCHIVE.md) and [P2 archive restore](reproducibility/phase2/RESTORE_ARCHIVE.md): complete checkpoint recovery.
+
+The archive manifests describe the original complete archives, not the current pruned documentation tree. Older documentation remains accessible in Git history. Original ink-data labels identify document groups, not element-presence labels; keep instrument settings separate and split by sample when constructing train/test sets.
