@@ -1,0 +1,33 @@
+{
+  "accepted_model": false,
+  "calibration_grid_matches": false,
+  "calibration_validation_status": "failed_empirical_candidate",
+  "confidence95_passed": false,
+  "continuous_fits_refitted": false,
+  "empirical_target_passed": false,
+  "evaluation_only": true,
+  "failed_validation_elements": {
+    "Zn": {
+      "empirical_FPR": 0.00105318588730911,
+      "false_positives": 2,
+      "n_absent": 1899,
+      "passed": false,
+      "target_fpr": 0.001
+    }
+  },
+  "interpretation": {
+    "Ga": "Ga checks the internal standard only, not all components or concentrations.",
+    "coefficient_unit": "Retained-window net counts, not ppm; no concentration guarantee.",
+    "decision_timing": "The decision to evaluate this fixed predictor is explicit and post-failure; thresholds, samples, seeds and physical model were not tuned to pass.",
+    "entry_binding": "The original calibrated entry is preserved by exact SHA; current experimental entry is recorded separately. No two-literal publication equivalence is claimed.",
+    "method": "Experimental threshold-only evaluation of the SAME frozen predictor after empirical validation failed; no refit or changed standard errors.",
+    "qualification": "failed_empirical; evaluation_only; not an accepted model or a validated confidence certificate.",
+    "real_presence": "Provisional: real composition is unknown; failed clean-null validation provides no real-data or population-FPR guarantee."
+  },
+  "is_validated_confidence_certificate": false,
+  "mean_fit_source_metadata": "solver_metadata_uncalibrated.json",
+  "method": "experimental_threshold_only_postprocessing",
+  "qualification": "failed_empirical",
+  "stderr_changed": false,
+  "thresholds_changed": false
+}

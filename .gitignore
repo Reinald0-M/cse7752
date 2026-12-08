@@ -1,5 +1,7 @@
 .vscode/*
 
-# *.ipynb
+#*.ipynb
 outputs/
+.venv/
 __pycache__/
+*.py[cod]

@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "command_argv": [
+    "/workspace/scratch/d15a41d72544/rebuild-env-offline-verify/bin/python",
+    "tools/rescore_poisson_uncertainty.py",
+    "--freeze-cal-only",
+    "--calibration-dir",
+    "outputs/rebuild_phase1_calibration_01/results",
+    "--continuous-fit-repo",
+    "/workspace/scratch/d15a41d72544/cse7752-rebuild",
+    "--target-repo",
+    "/workspace/scratch/d15a41d72544/cse7752-uncertainty-guard",
+    "--out",
+    "outputs/rebuild_phase1_guard_calibration_01/frozen"
+  ],
+  "cwd": "/workspace/scratch/d15a41d72544/cse7752-rebuild",
+  "declared_seed": null,
+  "seed_note": "Metadata only; the command must itself accept/use this seed.",
+  "started_utc": "2026-11-30T02:48:41.880887+00:00",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "python_executable": "/workspace/scratch/d15a41d72544/rebuild-env-offline-verify/bin/python",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "package_versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "jax": "0.12.1",
+    "jaxlib": "0.12.1",
+    "optax": "0.2.9",
+    "pybaselines": "1.2.1",
+    "pytest": "9.2.0"
+  },
+  "environment_note": "Versions describe the recorder; invoke this tool with the experiment interpreter when that environment is required.",
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": null,
+    "JAX_PLATFORMS": "cpu",
+    "JAX_ENABLE_X64": null
+  },
+  "git": {
+    "root": "/workspace/scratch/d15a41d72544/cse7752-rebuild",
+    "commit": "b6e7d8affcbe82629e2c612e957f1b4434fd5cdc",
+    "status_porcelain": "?? tools/rescore_poisson_uncertainty.py\n",
+    "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "inputs": [
+    {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild/tools/rescore_poisson_uncertainty.py",
+      "size_bytes": 24348,
+      "sha256": "a4c1df969031da049606ea32d18c574a493ca8c2327507f3ba517a9216c09cdd"
+    },
+    {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild/src/poisson_decomp.py",
+      "size_bytes": 24627,
+      "sha256": "ebe99738eb8cdd480fb0477e0cb9efe4f1a231134e3e9a10fd64b6af39bbb543"
+    },
+    {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-uncertainty-guard/src/poisson_decomp.py",
+      "size_bytes": 25752,
+      "sha256": "cc99c147157fed2dd1771c30290fb66922d2ce48991bc0c96e6c72c2d40f060c"
+    }
+  ],
+  "exit_code": 0,
+  "interrupted": false,
+  "resource_usage": {
+    "user_seconds": 1.373109,
+    "system_seconds": 0.251903,
+    "peak_rss_kib_wait4": 144324.0,
+    "peak_rss_scope": "wait4 maximum individual process RSS; not a simultaneous process-tree sum",
+    "minor_faults": 31128,
+    "major_faults": 4
+  },
+  "wall_seconds": 1.6395148910005446,
+  "finished_utc": "2026-11-30T02:48:43.555400+00:00",
+  "stdout_sha256": "a4eff5b66a054da4bbb1598c8537778f4df9fd62a8d98d687345f75e1e4a827b",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

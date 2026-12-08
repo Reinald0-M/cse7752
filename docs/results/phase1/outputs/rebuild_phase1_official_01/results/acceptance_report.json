@@ -1,0 +1,159 @@
+{
+  "S0": {
+    "B0_repo": {
+      "precision": 0.5503731343283582,
+      "recall": 0.7763157894736842,
+      "F1": 0.6441048034934498,
+      "FP_per_spectrum": 2.41,
+      "recall_trace<2%": 0.07042253521126761,
+      "recall_minor2-10%": 0.573394495412844,
+      "recall_major>10%": 0.9766454352441614,
+      "coef_median_abs_log_err(share>=2%)": null,
+      "top_false_positives": {
+        "In": 15,
+        "Bi": 13,
+        "Dy": 13,
+        "Ta": 13,
+        "Tb": 13
+      }
+    },
+    "NEW": {
+      "precision": 0.9985994397759104,
+      "recall": 0.9381578947368421,
+      "F1": 0.9674355495251018,
+      "FP_per_spectrum": 0.005,
+      "recall_trace<2%": 0.5915492957746479,
+      "recall_minor2-10%": 0.926605504587156,
+      "recall_major>10%": 0.9957537154989384,
+      "coef_median_abs_log_err(share>=2%)": 0.0031970451447201073,
+      "top_false_positives": {
+        "Pd": 1
+      },
+      "runtime_s": 125.6,
+      "median_deviance_per_dof": 1.0111863672321788
+    }
+  },
+  "S1": {
+    "B0_repo": {
+      "precision": 0.49314024390243905,
+      "recall": 0.7711561382598331,
+      "F1": 0.601580660158066,
+      "FP_per_spectrum": 3.325,
+      "recall_trace<2%": 0.08139534883720931,
+      "recall_minor2-10%": 0.5787401574803149,
+      "recall_major>10%": 0.9879759519038076,
+      "coef_median_abs_log_err(share>=2%)": null,
+      "top_false_positives": {
+        "Cd": 21,
+        "Lu": 19,
+        "W": 18,
+        "Tb": 18,
+        "Os": 18
+      }
+    },
+    "NEW": {
+      "precision": 0.9948186528497409,
+      "recall": 0.9153754469606674,
+      "F1": 0.9534450651769087,
+      "FP_per_spectrum": 0.02,
+      "recall_trace<2%": 0.5697674418604651,
+      "recall_minor2-10%": 0.8779527559055118,
+      "recall_major>10%": 0.9939879759519038,
+      "coef_median_abs_log_err(share>=2%)": 0.00624005316109952,
+      "top_false_positives": {
+        "Mg": 2,
+        "Nd": 1,
+        "Fe": 1
+      },
+      "runtime_s": 139.8,
+      "median_deviance_per_dof": 1.015215404536705
+    }
+  },
+  "S2": {
+    "B0_repo": {
+      "precision": 0.5040322580645161,
+      "recall": 0.7476076555023924,
+      "F1": 0.6021194605009634,
+      "FP_per_spectrum": 3.075,
+      "recall_trace<2%": 0.06521739130434782,
+      "recall_minor2-10%": 0.5346938775510204,
+      "recall_major>10%": 0.9779559118236473,
+      "coef_median_abs_log_err(share>=2%)": null,
+      "top_false_positives": {
+        "Ta": 19,
+        "Te": 18,
+        "La": 16,
+        "Tm": 16,
+        "Dy": 15
+      }
+    },
+    "NEW": {
+      "precision": 0.9973924380704041,
+      "recall": 0.9150717703349283,
+      "F1": 0.9544603867747972,
+      "FP_per_spectrum": 0.01,
+      "recall_trace<2%": 0.5434782608695652,
+      "recall_minor2-10%": 0.8938775510204081,
+      "recall_major>10%": 0.9939879759519038,
+      "coef_median_abs_log_err(share>=2%)": 0.006342167621948915,
+      "top_false_positives": {
+        "Cd": 1,
+        "Fe": 1
+      },
+      "runtime_s": 138.4,
+      "median_deviance_per_dof": 1.0160603169575213
+    }
+  },
+  "NIST": {
+    "nist-1643f-restr.csv": {
+      "n": 9,
+      "Ga_detect_rate": 1.0,
+      "median_deviance_per_dof": 114.25896287852207,
+      "median_n_detected_per_spectrum": 11.0,
+      "detected_any": [
+        "Ar",
+        "As",
+        "Ba",
+        "Ca",
+        "Cl",
+        "Cu",
+        "Fe",
+        "Ga",
+        "K",
+        "Mn",
+        "Ni",
+        "Rb",
+        "Si",
+        "Sr",
+        "Yb",
+        "Zn"
+      ]
+    },
+    "nist-1640a-restr.csv": {
+      "n": 9,
+      "Ga_detect_rate": 1.0,
+      "median_deviance_per_dof": 306.9010113066993,
+      "median_n_detected_per_spectrum": 11.0,
+      "detected_any": [
+        "Ar",
+        "Ca",
+        "Cr",
+        "Cu",
+        "Fe",
+        "Ga",
+        "Mn",
+        "Ni",
+        "Se",
+        "Si",
+        "Sr",
+        "Zn"
+      ]
+    }
+  },
+  "TXRF_train": {
+    "n": 138,
+    "runtime_s": 57.0,
+    "median_n_detected_per_spectrum": 8.0,
+    "median_deviance_per_dof": 303.31795750423714
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "Ga_detect_rate": 1.0,
+  "Ga_in_candidate_elements": true,
+  "Ga_internal_standard_check_applicable": true,
+  "cache_resources": {
+    "fit_arrays.npz": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild/outputs/rebuild_phase1_real_01/results/nist-1640a-restr/fit_arrays.npz",
+      "sha256": "b505e8caae29d8c18858043cceec83942a1204b895428054171714b98c79adb4"
+    },
+    "input_snapshot.npz": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild/outputs/rebuild_phase1_real_01/results/nist-1640a-restr/input_snapshot.npz",
+      "sha256": "4dedba8b91c2c85901238258062959a4b875a16b592d18a0f7910bbb45e7b44a"
+    },
+    "metadata.json": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild/outputs/rebuild_phase1_real_01/results/nist-1640a-restr/metadata.json",
+      "sha256": "610888df4f0e23cacff3292e8fb1359f7a83d13ac26113a4defa3b6a5719bbbd"
+    },
+    "nuisance.json": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild/outputs/rebuild_phase1_real_01/results/nist-1640a-restr/nuisance.json",
+      "sha256": "07adb88836e30f516654ffe2c7d54e00033b7f50da80621c22f882a985c2bbfd"
+    },
+    "rows.json": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild/outputs/rebuild_phase1_real_01/results/nist-1640a-restr/rows.json",
+      "sha256": "085a30b05b3ded4942d73dadbd9238e6b14efa49894c7f6843e7bccbb69973c6"
+    },
+    "solver_metadata.json": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild/outputs/rebuild_phase1_real_01/results/nist-1640a-restr/solver_metadata.json",
+      "sha256": "0766a957eca164f5e2fe882d878900fd9b6e7a0d3a4435e49b65bb1e853e8300"
+    }
+  },
+  "calibration_grid_matches": false,
+  "certificate_sha256": "2be084e1c95af4b63810b07ea0a17326075fe96daa2fb78f4e76bca209d4a6da",
+  "confidence95_passed": false,
+  "config_effective_scope": "Unchanged cached continuous_fit_configuration.json; target configuration is separately hashed.",
+  "config_effective_sha256": "7e565b9dd3809955d6b60d2088ac3331a17117bf9cf84fb90feeb568147b4fff",
+  "continuous_arrays_unchanged": {
+    "coef": true,
+    "deviance": true,
+    "dof": true,
+    "elements": true,
+    "energy_keV": true,
+    "fitted": true,
+    "observed": true
+  },
+  "continuous_fit_sources": {
+    "continuous_fit_forward_sha256": "e2fe023ea8c62fb926a671bbde3d0de324578051b4431f7decf0704dde886cd8",
+    "continuous_fit_source_sha256": "ebe99738eb8cdd480fb0477e0cb9efe4f1a231134e3e9a10fd64b6af39bbb543"
+  },
+  "continuous_fits_refitted": false,
+  "convergence_rate": 1.0,
+  "empirical_only": true,
+  "energy_sha256": "3c3ba799c80bb415a742364f1c7be86f8c70e575d8e8d9d5eae4d40673aa846d",
+  "fit_arrays_sha256": "09e8170c8caf4e9b30e80105a05434b482230c582e96a139d49edae1fd811fd5",
+  "fit_wall_seconds": 28.637666623999394,
+  "frozen_spec_sha256": "914c7a30078d0a0558f56bd70ffacd8d4629adf8cf1605a1d71b6aa49799efda",
+  "interpretation": {
+    "Ga_interpretation": "Ga checks the internal standard only; it does not validate all components or concentration.",
+    "calibration_scope": "Empirical per-element FPR criterion met on the declared clean simulations only; the extra CP95 criterion failed. This remains failed_candidate, not a validated confidence certificate, and gives no real-data FPR guarantee.",
+    "complete_real_composition_known": false,
+    "guard_caveat": "Regular Fisher information safeguard, not a sampling-variance or coverage theorem for biased, boundary or support-selected estimates.",
+    "method": "Cached continuous fits with detection-only standard-error guard and frozen certificate thresholds; no new full spectral fit.",
+    "plot_selection": "First row for each distinct sample, in original input order, at most three per NIST file; never selected by residual size.",
+    "presence_status": "provisional_real_data_detection"
+  },
+  "is_validated_confidence_certificate": false,
+  "median_deviance_per_dof": 306.9010113066993,
+  "median_n_detected_per_spectrum": 11.0,
+  "n": 9,
+  "n_bins": 1300,
+  "n_converged": 9,
+  "n_elements": 69,
+  "n_not_converged": 0,
+  "n_stderr_increased": 0,
+  "nuisance_bytes_unchanged": true,
+  "phi_source": "stored nuisance.phi, otherwise max(1,deviance/dof)",
+  "phi_vs_deviance_max_abs_difference": 0.0,
+  "plot_rows": [
+    0,
+    3,
+    6
+  ],
+  "postprocessing_target_config_sha256": "7c91d5b230f033becb051d35887556fe7fa0b286696e3beb536f511bd96f2c95",
+  "postprocessing_target_sources": {
+    "forward_sha256": "e2fe023ea8c62fb926a671bbde3d0de324578051b4431f7decf0704dde886cd8",
+    "solver_sha256": "cc99c147157fed2dd1771c30290fb66922d2ce48991bc0c96e6c72c2d40f060c"
+  },
+  "postprocessing_wall_seconds": 0.9879119170000195,
+  "presence_status": "provisional_real_data_detection",
+  "qualification": {
+    "certificate_status": "failed_candidate",
+    "confidence95_passed": false,
+    "confidence_level": 0.95,
+    "empirical_only": true,
+    "empirical_per_element_requirement_passed": true,
+    "empirical_target_fpr": 0.001,
+    "installed_as_default": false,
+    "interpretation": "The originally frozen thresholds meet the empirical per-element FPR criterion only. The extra confidence-bound criterion failed; failed_candidate is retained and this is not a validated confidence certificate.",
+    "is_validated_confidence_certificate": false,
+    "max_empirical_FPR_validation": 0.000843348091924942,
+    "max_one_sided_CP_upper_validation": 0.0019288524192805892,
+    "mode": "empirical_only_not_validated_confidence_certificate"
+  },
+  "residual_deviance_sum_max_abs_difference": 1.1408701539039612e-08,
+  "runtime_scope": "fit_wall_seconds belongs to the cached old continuous fit; no new decompose call",
+  "scientific_config_sha256": "c8b3c81ae38a4ca4cb744271c7ec51838fc7f08e51db5014ca410ee456a9704b",
+  "solver_calibration_status": "failed_candidate",
+  "source": "/workspace/scratch/d15a41d72544/cse7752-rebuild/data/txrf-real-world/nist-1640a-restr.csv",
+  "source_sha256": "3245fd347292392ab9b9df3bb703efe3e05516535d7efa9f4b7656b53a06110c",
+  "sources": {
+    "dictionary": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild/data/txrf-bruker-standards/txrf_std_data.csv",
+      "sha256": "f656729429d5403b2843cc8001cc2ae436f112b84ad56fb302dbac802dc914f8",
+      "size_bytes": 293586
+    },
+    "evaluation_script": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild/tools/evaluate_real.py",
+      "sha256": "646cfea4663d6325c6ae5108acf95c61b1c9d538884206f0b48e6ee8755ecf25",
+      "size_bytes": 15678
+    },
+    "forward_model": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild/src/forward_model.py",
+      "sha256": "e2fe023ea8c62fb926a671bbde3d0de324578051b4431f7decf0704dde886cd8",
+      "size_bytes": 14702
+    },
+    "solver": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild/src/poisson_decomp.py",
+      "sha256": "ebe99738eb8cdd480fb0477e0cb9efe4f1a231134e3e9a10fd64b6af39bbb543",
+      "size_bytes": 24627
+    }
+  }
+}

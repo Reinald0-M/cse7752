@@ -1,0 +1,3 @@
+Frozen corrected calibration thresholds at 2026-11-30T02:48:43.277490+00:00
+frozen_spec_sha256=914c7a30078d0a0558f56bd70ffacd8d4629adf8cf1605a1d71b6aa49799efda; threshold range=10..28.043693
+No validation scores or truth were read; this is not a validated certificate.

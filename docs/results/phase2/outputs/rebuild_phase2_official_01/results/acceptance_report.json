@@ -1,0 +1,155 @@
+{
+  "S0": {
+    "B0_repo": {
+      "precision": 0.5503731343283582,
+      "recall": 0.7763157894736842,
+      "F1": 0.6441048034934498,
+      "FP_per_spectrum": 2.41,
+      "recall_trace<2%": 0.07042253521126761,
+      "recall_minor2-10%": 0.573394495412844,
+      "recall_major>10%": 0.9766454352441614,
+      "coef_median_abs_log_err(share>=2%)": null,
+      "top_false_positives": {
+        "In": 15,
+        "Bi": 13,
+        "Dy": 13,
+        "Ta": 13,
+        "Tb": 13
+      }
+    },
+    "NEW": {
+      "precision": 0.9984639016897081,
+      "recall": 0.8552631578947368,
+      "F1": 0.9213323883770375,
+      "FP_per_spectrum": 0.005,
+      "recall_trace<2%": 0.36619718309859156,
+      "recall_minor2-10%": 0.8027522935779816,
+      "recall_major>10%": 0.9532908704883227,
+      "coef_median_abs_log_err(share>=2%)": 0.00508480178769556,
+      "top_false_positives": {
+        "Dy": 1
+      },
+      "runtime_s": 201.2,
+      "median_deviance_per_dof": 1.0197240466429311
+    }
+  },
+  "S1": {
+    "B0_repo": {
+      "precision": 0.49314024390243905,
+      "recall": 0.7711561382598331,
+      "F1": 0.601580660158066,
+      "FP_per_spectrum": 3.325,
+      "recall_trace<2%": 0.08139534883720931,
+      "recall_minor2-10%": 0.5787401574803149,
+      "recall_major>10%": 0.9879759519038076,
+      "coef_median_abs_log_err(share>=2%)": null,
+      "top_false_positives": {
+        "Cd": 21,
+        "Lu": 19,
+        "W": 18,
+        "Tb": 18,
+        "Os": 18
+      }
+    },
+    "NEW": {
+      "precision": 0.9894578313253012,
+      "recall": 0.7830750893921334,
+      "F1": 0.8742514970059879,
+      "FP_per_spectrum": 0.035,
+      "recall_trace<2%": 0.3372093023255814,
+      "recall_minor2-10%": 0.6732283464566929,
+      "recall_major>10%": 0.9158316633266533,
+      "coef_median_abs_log_err(share>=2%)": 0.008975249566625132,
+      "top_false_positives": {
+        "Cu": 1,
+        "Ga": 1,
+        "S": 1,
+        "Nb": 1,
+        "Pt": 1
+      },
+      "runtime_s": 217.6,
+      "median_deviance_per_dof": 1.0263693612507487
+    }
+  },
+  "S2": {
+    "B0_repo": {
+      "precision": 0.5040322580645161,
+      "recall": 0.7476076555023924,
+      "F1": 0.6021194605009634,
+      "FP_per_spectrum": 3.075,
+      "recall_trace<2%": 0.06521739130434782,
+      "recall_minor2-10%": 0.5346938775510204,
+      "recall_major>10%": 0.9779559118236473,
+      "coef_median_abs_log_err(share>=2%)": null,
+      "top_false_positives": {
+        "Ta": 19,
+        "Te": 18,
+        "La": 16,
+        "Tm": 16,
+        "Dy": 15
+      }
+    },
+    "NEW": {
+      "precision": 0.9896449704142012,
+      "recall": 0.8002392344497608,
+      "F1": 0.8849206349206348,
+      "FP_per_spectrum": 0.035,
+      "recall_trace<2%": 0.3804347826086957,
+      "recall_minor2-10%": 0.6979591836734694,
+      "recall_major>10%": 0.9278557114228457,
+      "coef_median_abs_log_err(share>=2%)": 0.010401893897607525,
+      "top_false_positives": {
+        "Ta": 2,
+        "Ca": 1,
+        "Zr": 1,
+        "Pt": 1,
+        "Ir": 1
+      },
+      "runtime_s": 215.5,
+      "median_deviance_per_dof": 1.0374103782468638
+    }
+  },
+  "NIST": {
+    "nist-1643f-restr.csv": {
+      "n": 9,
+      "Ga_detect_rate": 1.0,
+      "median_deviance_per_dof": 107.1899230798901,
+      "median_n_detected_per_spectrum": 8.0,
+      "detected_any": [
+        "Ba",
+        "Ca",
+        "Cu",
+        "Fe",
+        "Ga",
+        "K",
+        "Si",
+        "Sr",
+        "Yb",
+        "Zn"
+      ]
+    },
+    "nist-1640a-restr.csv": {
+      "n": 9,
+      "Ga_detect_rate": 1.0,
+      "median_deviance_per_dof": 284.30089965022995,
+      "median_n_detected_per_spectrum": 9.0,
+      "detected_any": [
+        "Ca",
+        "Cr",
+        "Cu",
+        "Fe",
+        "Ga",
+        "Mn",
+        "Ni",
+        "Si",
+        "Zn"
+      ]
+    }
+  },
+  "TXRF_train": {
+    "n": 138,
+    "runtime_s": 76.7,
+    "median_n_detected_per_spectrum": 7.0,
+    "median_deviance_per_dof": 302.09892370659134
+  }
+}

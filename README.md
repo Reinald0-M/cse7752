@@ -1,30 +1,36 @@
-## How to run code
-### Activate conda env
-#### conda env create -f requirements.yaml
-#### conda activate cse7752
-### Run the code
-#### python src/synthetic_gen.py
-#### python src/signal-decomp.py
-#### python src/xrf-inks-reformat.py
+# How to run
 
-## XRF inks data (`data/xrf-inks/`)
-`src/xrf-inks-reformat.py` converts the ancient-inks Excel workbook into CSVs laid out like `data/txrf-real-world/*_raw.csv`: `sample, replicate, label`, followed by the same 1300 energy bins (1.5–14.5 keV, 0.01 keV steps). Counts are moved onto the TXRF grid with totals kept unchanged.
+B0: original non-negative Ridge baseline. 
 
-### Output files
-Each point was measured under 3 instrument settings that aren't comparable, so each setting gets its own file:
-- `xrf_inks_exp1_raw.csv`, `exp2`, `exp3`: one file per setting (40 kV filter 3 / 40 kV filter 1 / 15 kV filter 5).
-- `xrf_inks_ppm.csv`: element concentrations (ppm) with uncertainties, keyed by `sample`. Blank means below the detection limit.
-- `xrf_inks_key.csv`: translates the `sample` and `label` numbers to measurement points and document groups.
-- `xrf_inks_spectra.csv`: master copy with all spectra and full metadata. **Live time and the full 0–41 keV range are only here.**
+P1: physics-structured Poisson solver.
 
-`label`: 0 AGUSTIN GAMARRA, 1 BUJANDA, 2 JOSE DE LA SERNA, 3 MATEO PUMACAHUA, 4 TUPAC AMARU.
+## Activate conda env
 
-### Data fixes
-- Spectra are matched to the ppm sheet by timestamp, because read numbers don't line up between the two sheets.
-- 4 readings misplaced between document groups in the workbook were relabelled using their point codes.
+```bash
+conda env create -f requirements.yaml
+conda activate cse7752
+```
 
-### Unresolved
-- The energy calibration assumes channels are numbered from 1. The source doesn't say, but this puts known peaks in the right place.
-- 9 readings have no concentrations. 2 were overwritten in the workbook and 5 (from 2019-01-25) don't match any ppm row.
-- These files aren't directly comparable to the TXRF data (different instrument, labels are document groups). Normalise before combining.
-- There's no train/test split yet. If one is added, split by `sample`.
+## Run the code
+
+```bash
+# Generate synthetic data (optional)
+python src/synthetic-gen.py --output-dir outputs/synthetic_new
+
+# Original B0
+python src/signal-decomp.py
+
+# Reformat XRF ink data (optional)
+python src/xrf-inks-reformat.py --output outputs/inks_new/xrf_inks_spectra.csv --txrf-dir outputs/inks_new
+
+# P1 on measured spectra
+JAX_PLATFORMS=cpu python src/poisson_decomp.py --sample-fp data/txrf-real-world/nist-1640a-restr.csv --output-dir outputs/p1_nist_new --plots
+
+# B0 vs P1 benchmark
+JAX_PLATFORMS=cpu python src/eval/acceptance_eval.py --repo . --n 200 --seed 2026 --out outputs/benchmark_new
+```
+
+Run from the repository root and use fresh output paths.
+
+Saved [results](docs/results/RESULTS.md), [figures](docs/results/figures/) and [tables](docs/results/tables/).
+[P2 source and experiment tools](https://github.com/Reinald0-M/cse7752/tree/14efccea14add68d490651cd2b3ad1a4e2d713d9) remain in Git history; P2 was not accepted.

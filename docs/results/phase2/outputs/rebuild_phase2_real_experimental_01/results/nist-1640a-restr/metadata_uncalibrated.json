@@ -1,0 +1,68 @@
+{
+  "source": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/data/txrf-real-world/nist-1640a-restr.csv",
+  "source_sha256": "3245fd347292392ab9b9df3bb703efe3e05516535d7efa9f4b7656b53a06110c",
+  "n": 9,
+  "n_bins": 1300,
+  "n_elements": 67,
+  "energy_sha256": "3c3ba799c80bb415a742364f1c7be86f8c70e575d8e8d9d5eae4d40673aa846d",
+  "fit_wall_seconds": 38.02205722600047,
+  "runtime_scope": "decompose call including any first-grid JIT compilation; excludes input IO and plotting",
+  "median_deviance_per_dof": 284.30089965022995,
+  "median_n_detected_per_spectrum": 11.0,
+  "Ga_detect_rate": 1.0,
+  "Ga_in_candidate_elements": true,
+  "Ga_internal_standard_check_applicable": true,
+  "n_converged": 9,
+  "n_not_converged": 0,
+  "convergence_rate": 1.0,
+  "presence_status": "provisional_real_data_detection",
+  "solver_calibration_status": "explicit override",
+  "calibration_grid_matches": null,
+  "residual_deviance_sum_max_abs_difference": 1.0128132998943329e-08,
+  "plot_rows": [
+    0,
+    3,
+    6
+  ],
+  "sources": {
+    "solver": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/src/poisson_decomp.py",
+      "size_bytes": 6490,
+      "sha256": "1795a0888473a7986db96a23a4fd2d6df49e260ecc1472be757a6f5f0f38d7b0"
+    },
+    "forward_model": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/src/forward_model.py",
+      "size_bytes": 14702,
+      "sha256": "e2fe023ea8c62fb926a671bbde3d0de324578051b4431f7decf0704dde886cd8"
+    },
+    "evaluation_script": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/tools/evaluate_real.py",
+      "size_bytes": 16761,
+      "sha256": "46e4a6e753bd40c194d890b5fcc929bb8b63a5a0e2b933dbc0a5f9968c223d79"
+    },
+    "dictionary": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/data/txrf-bruker-standards/txrf_std_dict_v2.csv",
+      "size_bytes": 1229052,
+      "sha256": "811866f0c1b2885ccc91b1fa02518335df502f0c54ffe2170202e0d385888763"
+    },
+    "solver_core": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/src/poisson_decomp_phase2_core.py",
+      "size_bytes": 30793,
+      "sha256": "10a35959523bf4d43c7a37e5e2670b8d058aa8a06ec9be57a1ec7fb3c9fc9de4"
+    },
+    "response_extension": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/src/forward_model_phase2.py",
+      "size_bytes": 12082,
+      "sha256": "0d9f67e192b440d411761c39a0781f50f30ba2faa18a018ff6b16f9a029e0dee"
+    }
+  },
+  "config_effective_sha256": "5c4bbebea0dd58c41e6cd6ac05f50d3b775ab9ab021e363a5bc3bd5eb33dd840",
+  "scientific_config_sha256": "85e0401d4d7ce13c0a9fbdbced3624905a76b5e7a0d3fefe0743b308c7e9fe03",
+  "interpretation": {
+    "complete_real_composition_known": false,
+    "Ga_interpretation": "Ga detection checks the internal standard only; it does not validate all components or concentrations.",
+    "presence_interpretation": "Provisional real-data detection; neither an explicit threshold nor clean-null calibration establishes real-data false-positive control.",
+    "rethresholding": "Use raw_z > a scalar or element-matched threshold vector to change presence without refitting this frozen model.",
+    "convergence_interpretation": "The solver convergence flag is an optimizer diagnostic, not proof of a global optimum or a correct physical mean model."
+  }
+}

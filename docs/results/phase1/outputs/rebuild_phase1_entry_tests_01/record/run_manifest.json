@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "command_argv": [
+    "/workspace/scratch/d15a41d72544/rebuild-env-offline-verify/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests"
+  ],
+  "cwd": "/workspace/scratch/d15a41d72544/cse7752-rebuild",
+  "declared_seed": null,
+  "seed_note": "Metadata only; the command must itself accept/use this seed.",
+  "started_utc": "2026-11-30T03:35:00.407460+00:00",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "python_executable": "/workspace/scratch/d15a41d72544/rebuild-env-offline-verify/bin/python",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "package_versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "jax": "0.12.1",
+    "jaxlib": "0.12.1",
+    "optax": "0.2.9",
+    "pybaselines": "1.2.1",
+    "pytest": "9.2.0"
+  },
+  "environment_note": "Versions describe the recorder; invoke this tool with the experiment interpreter when that environment is required.",
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": null,
+    "JAX_PLATFORMS": "cpu",
+    "JAX_ENABLE_X64": null
+  },
+  "git": {
+    "root": "/workspace/scratch/d15a41d72544/cse7752-rebuild",
+    "commit": "a3fdbe2bacf106faac1c1cb5fba99d04978f4cac",
+    "status_porcelain": " M PLAN.md\n?? tests/test_empirical_entry.py\n",
+    "tracked_diff_sha256": "4159cae7aae5b45308159adfde3539af1b21c1d3629bbca1d13d050c24cde259"
+  },
+  "inputs": [
+    {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild/src/poisson_decomp.py",
+      "size_bytes": 5894,
+      "sha256": "e6978cdf4a628bc5011a9073a52e90faae95bef717811d6f43d042899027cfcd"
+    },
+    {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild/src/poisson_decomp_core.py",
+      "size_bytes": 25752,
+      "sha256": "cc99c147157fed2dd1771c30290fb66922d2ce48991bc0c96e6c72c2d40f060c"
+    },
+    {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild/src/forward_model.py",
+      "size_bytes": 14702,
+      "sha256": "e2fe023ea8c62fb926a671bbde3d0de324578051b4431f7decf0704dde886cd8"
+    },
+    {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild/configs/phase1_frozen_empirical.json",
+      "size_bytes": 24155,
+      "sha256": "fe85e23fd7292e4eb7e2243ed3ad9f332c03e7b4186490c998f574815c4fa572"
+    },
+    {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild/eval/acceptance_eval.py",
+      "size_bytes": 12248,
+      "sha256": "0c799eef99eb297c804b0d94dd56a1468a4637eb93a7b9a2c74f15119b5e62b3"
+    }
+  ],
+  "exit_code": 0,
+  "interrupted": false,
+  "resource_usage": {
+    "user_seconds": 45.289388,
+    "system_seconds": 1.8477649999999999,
+    "peak_rss_kib_wait4": 713864.0,
+    "peak_rss_scope": "wait4 maximum individual process RSS; not a simultaneous process-tree sum",
+    "minor_faults": 389338,
+    "major_faults": 18
+  },
+  "wall_seconds": 48.263024128000325,
+  "finished_utc": "2026-11-30T03:35:48.695724+00:00",
+  "stdout_sha256": "b66c5d94c5f922295d91eeaa5dc41f03afca98b6da80812b2afada7be9a055a5",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

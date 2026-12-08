@@ -1,0 +1,560 @@
+{
+  "baseline_commit": "eb407052d00bbc8ca026a202933d7d8e7fbbb5d6",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "107822bedf2449a59a12b12d3f04d805d9b37169c624e4de5c3a225f0bf12e01",
+      "size_bytes": 27
+    },
+    {
+      "path": "README.md",
+      "sha256": "e273b29cef94053775890ca07affce0b0e2ad0551e03ff24eb6180fe240bd7ef",
+      "size_bytes": 1980
+    },
+    {
+      "path": "data/synthetic/synthetic_mixtures.csv",
+      "sha256": "377cd99641487d3cf3566f29a28dde57f1868bc0d19a032253ee81b977967419",
+      "size_bytes": 14336843
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Ag_L.txt",
+      "sha256": "66cd93cfb457b26112c4d21833d552a2f385198fcabdf64b96f9f1dc379b507b",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Al_K.txt",
+      "sha256": "b35b48421709282b1e75e3921527fa4fab56db127d6066253c3a24213ba097b4",
+      "size_bytes": 53262
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Ar_K.txt",
+      "sha256": "cc35ebf7c754e514d20f40aec0906c8705337142ce2f4527a0772266e9603a90",
+      "size_bytes": 53262
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/As_K.txt",
+      "sha256": "7d858b678ce236fc34bf110923576c6d3b990bd903e6159d5795cd59d47c4eda",
+      "size_bytes": 65551
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/As_L.txt",
+      "sha256": "42ec403c5291decb7619a16ad11348c17bf49fd0a2742762939ab1d376bc9df4",
+      "size_bytes": 53262
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Au_L.txt",
+      "sha256": "8de4c7b37ae7e8aab94636fa3ec86e5ccec97d90c124fb41303b8e6c098b6822",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Au_M.txt",
+      "sha256": "d489e329d467439b40c5dea039d21865052170a7577f3fbc768c4b1bafe2bf06",
+      "size_bytes": 57358
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Ba_L.txt",
+      "sha256": "be6509488c073ed7a8954f0ce7240c5d3e482dce5862da2e3b4339d767dff238",
+      "size_bytes": 57358
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Bi_L.txt",
+      "sha256": "d1a6540db22556c77603d633380652f412dc1ae57f9a8f3a1887266adcfcfd99",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Bi_M.txt",
+      "sha256": "2b387bbdeb6a2da6aee396d29d7164d9fed7eaf996db6e666b8a89f4dec4f895",
+      "size_bytes": 57358
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Br_K.txt",
+      "sha256": "aede80b027010d7b46cec2b8a4a263c12206fd3eba5e99ba65203629297330ad",
+      "size_bytes": 65551
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Br_L.txt",
+      "sha256": "b6162ca4c78fa0244bfbca259a0abc0e58c945abd2fc48e419712777783aafd7",
+      "size_bytes": 53262
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Ca_K.txt",
+      "sha256": "d76296f0d2ca51b0b5b77fb621089932a289a87d6d47df2dd1678ca2495ef739",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Cd_L.txt",
+      "sha256": "e500229e0e0f53b4f1cd7443d5daa69ebfe7cea97a0aa16cf9a3a7ae0f3c245a",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Ce_L.txt",
+      "sha256": "2d00cfcb25f7dc91e6a8aa636e601027a51186e091f021e41e69914adade956a",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Cl_K.txt",
+      "sha256": "95bb1fda31c6c448508731118dade8ef62550d8261cc58332d3af1233287876e",
+      "size_bytes": 57358
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Co_K.txt",
+      "sha256": "7b6d2cf8d72a4b793556c039e83207924d96cbca13e461295d066a38cc348720",
+      "size_bytes": 65551
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Cr_K.txt",
+      "sha256": "947126bcbe3be97948c5fcbf3de6f8073acbcdead3b8d7f5d3667e2f686a4b70",
+      "size_bytes": 57358
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Cs_L.txt",
+      "sha256": "000e440f33d2a961a43b9b812f5e7e129bce048aa83d359bb856994c9ab22d62",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Cu_K.txt",
+      "sha256": "897788dae45f3c2597581592c57a64c11dbeb679d38d718120d9910d2ac451ec",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Dy_L.txt",
+      "sha256": "bad78db53d5c3b1be40023cb0fdddbdb0c35963144893a483ce92eb503684d64",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Er_L.txt",
+      "sha256": "427696110921124c12986a6583f08055b2ee3d5667d1b6d7ecf9a6f65c52b743",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Eu_L.txt",
+      "sha256": "43f635b1379f8ddeded0f6ffde22e6ad369cea31cf720fa1ffe057b75c197c0d",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Fe_K.txt",
+      "sha256": "ab4644d660b6ac6d76c8f12212e4ad51e47a0140418d4badf8d166b1ff844baf",
+      "size_bytes": 65551
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Ga_K.txt",
+      "sha256": "544a095a533b4e7876ef021b218011ec727a3d5fa89106cec7f4034f3027bef1",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Gd_L.txt",
+      "sha256": "c582dccbfbe6c1d17ee8af3134f8cbc5d825f61e14330c16463c6dd32e273018",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Ge_K.txt",
+      "sha256": "ef42451804aaacb6309426d41a5680717d5e8f7daebf4f6dd2be4f4dffcf890b",
+      "size_bytes": 57358
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Hf_L.txt",
+      "sha256": "60611de515f5bda54997fe23de1416224b428a6a49741c236f925386e0328f88",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Hf_M.txt",
+      "sha256": "79d2c7f8acefe6e676017767f6f753e5ec71135d77b3f3dece4c74d28985831d",
+      "size_bytes": 53262
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Hg_L.txt",
+      "sha256": "2fcdc6691d429b7a17e7177195b5652bd54e41b10911b85a98002c119f35eff2",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Hg_M.txt",
+      "sha256": "f94f8b0ef88a40b1c66bfd7517a44fce9b012b6508a8f3d58fddc011fa371075",
+      "size_bytes": 57358
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Ho_L.txt",
+      "sha256": "1c515acd60c4f5532c176ac085db1a528991134ea40004bf6f1fe0a917289ade",
+      "size_bytes": 57358
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/I_L.txt",
+      "sha256": "4c1728d33fc47e7c1d7338c88aede8c0fa5a456b14b7509ed4a9d1acfc881726",
+      "size_bytes": 53262
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/In_L.txt",
+      "sha256": "9b7fde9e51a5a75f971249111a4a322d2ca75aa02f74e104b5259f0a63b0cb6d",
+      "size_bytes": 57358
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Ir_L.txt",
+      "sha256": "7abab22e4220c39581c7ec67689cd1e480b7a623684ee84462d5a482f7f09aff",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Ir_M.txt",
+      "sha256": "2b0a377c366dbce6e9c51c06b7d5567e24b5d1734d5ab690835704eeb62723a2",
+      "size_bytes": 57358
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/K_K.txt",
+      "sha256": "44e8f837dbc890eb029b5367c044c17cfb24b029327381c9c97a560b87121f7b",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/La_L.txt",
+      "sha256": "97fa7c4651231d781d75a53544b22ebfbb8d5a8e12bcd989f3def2da03f31e0c",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Lu_L.txt",
+      "sha256": "74e5353d6308c22528c7dc4951f712e6f2cfc7cd1c47745e61e199f11b31fe2e",
+      "size_bytes": 65551
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Mg_K.txt",
+      "sha256": "1aad9c28e10bd51dfa102f4d6a9f306f1c74b5cae15c95534330ef43a4ef0c0b",
+      "size_bytes": 57358
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Mn_K.txt",
+      "sha256": "c937db737c1457249a03e65e68c569c60007b719f39b63331d1c82c62869b82d",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Mo_K.txt",
+      "sha256": "88ca762235518575c006b9a89a6e8aa3993c5815acdd1d97a968316001101215",
+      "size_bytes": 57358
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Mo_L.txt",
+      "sha256": "7176b18ba41997a0da32658c224d7d5706d83afca2507bd41be61b00f7addf66",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Nb_L.txt",
+      "sha256": "6adc1e8c47c4e73bc03de0e0453c313c6017681c4c9269b99a068b4375a9276f",
+      "size_bytes": 57358
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Nd_L.txt",
+      "sha256": "8264973766945eed70631ff1953d67a09fee5845929b0db4b906a868fcd42a2a",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Ni_K.txt",
+      "sha256": "46280129c52505549925da6b3cd19ff16a551708dee6a25ba51e7ecec4a46fbd",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Os_L.txt",
+      "sha256": "6a7a79eabf163608493d651f7dc45ec0bc19841eb1e3fd8385a734ac94d8e487",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Os_M.txt",
+      "sha256": "aa60e37abfb50d38999629f5fa9eff6942031e75fd42f7e7d3656d103879f2f9",
+      "size_bytes": 57358
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/P_K.txt",
+      "sha256": "0459992f38ba9e9bf0de64b17a2d4b36f2309882349dc6a54bb540f168e7ac59",
+      "size_bytes": 57358
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Pb_L.txt",
+      "sha256": "aa6e11f12027ea7663ab09e4793dfc31f63b06aca5149b06feee453184eead60",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Pb_M.txt",
+      "sha256": "be95bd7e6ebc4bdeee34959ee92de951bca3ec9b41fcec8e02da0090b9a252b5",
+      "size_bytes": 57358
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Pd_L.txt",
+      "sha256": "2c671deb80e197f3c1de0b2eed273f734d5fb37d1ddcf885d1ad43bceba43433",
+      "size_bytes": 57358
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Pr_L.txt",
+      "sha256": "8bb3449604a4b74181b0ad8ee13682ea4105777830716ec128dc26bc6444e683",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Pt_L.txt",
+      "sha256": "76f719674f77a5f0b488b1ca9ca10c0b34dcf23fe43310af3d383543d5fc417b",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Pt_M.txt",
+      "sha256": "651162e0c10ddd7d470c5d2133099031b518105176fd082ae2d8abb9eacadfc0",
+      "size_bytes": 57358
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Rb_K.txt",
+      "sha256": "7f8e4e8857e16248c205f1642ebd099ab30fb9c5cdd199b595b532bea8d185e4",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Rb_L.txt",
+      "sha256": "94b0f31c6ab1aa32327cb0a3d4086b18d772fb55f8ff13006cb67c8f8aea2e5d",
+      "size_bytes": 53262
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Re_L.txt",
+      "sha256": "13375427f7fd853bf4dd100e90043de2f1d7956cfce72aa8be52099feff3c908",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Re_M.txt",
+      "sha256": "cda2739c5ef69313bae6a65971572c7a0bea4d5ba51664c1fd530550fed94292",
+      "size_bytes": 57358
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Rh_L.txt",
+      "sha256": "9e71e0a19e8b045ed88960b121531a0df1ed37b8389af9b54f4b286d13840f28",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Ru_L.txt",
+      "sha256": "7b78d72895c5c404381c9034de15c11280d5952b27dc21d65a6488c17b30c2b1",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/S_K.txt",
+      "sha256": "7f7a580d9f548cc6aaeeee63531f9fd43584cec34be468d60838b5d05b91bb58",
+      "size_bytes": 57358
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Sb_L.txt",
+      "sha256": "c243c5dc84305849fae29fc6252b728bfd8bd5cfcdd8c5dd5b6f40a88cce8c23",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Sc_K.txt",
+      "sha256": "8376b60cc7f5d8f789217807e9dfae25f90b5c28df45e521b702a9f8bde975f1",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Se_K.txt",
+      "sha256": "f382094dc08e74c4bd5005dd0e7b2e5e8220e1f6cb588be0c01bc0b0f47cc6d6",
+      "size_bytes": 57358
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Se_L.txt",
+      "sha256": "5f49097e9b09c91402b30c899b9a4f599ee39405c802191b0e9419fbcf9716ea",
+      "size_bytes": 49166
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Si_K.txt",
+      "sha256": "034a5d17ab6cd4e0cd320740ab83d8d802825915ae41db064ad7553fa626884c",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Sm_L.txt",
+      "sha256": "44711c9bb186cce6f372b8dd85e4fe2416252819e8acc550dc833855e4d84537",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Sn_L.txt",
+      "sha256": "cec12b8c02d2f5be6f3932edb9330d1f60e0ef2aed60eb26d0e2c261963edbfa",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Sr_K.txt",
+      "sha256": "e108cf04febbca8a7898e1eb183cfafa9c3c9ee4445e7849499b3afd627f5db7",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Sr_L.txt",
+      "sha256": "250b29809bd55be01ece0570fca0c0c78143f8cd29f6b0a40af0d5b9b2ed930d",
+      "size_bytes": 57358
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Ta_L.txt",
+      "sha256": "d06054f6fd9ecb320856dea08cae44b181d9fb88754e2f5ff593d8a0c6b3e4e1",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Ta_M.txt",
+      "sha256": "2645c56a912dec4ff46c5681b1aadafd7032da592b6805113ee1eea60e51da5e",
+      "size_bytes": 53262
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Tb_L.txt",
+      "sha256": "e9e0aadfe6b75115fac7b804f9f299163eb30e141de0ae0ce7bf9efc71bbff16",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Te_L.txt",
+      "sha256": "3377498fdc1e5f4741ea49947c74fea93c9b120e050e3a377d6c23320e7196dc",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Th_L.txt",
+      "sha256": "94bd80e3dadff6b058340d9c4f1dd16c819ac841365856612dd9655b19c73145",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Th_M.txt",
+      "sha256": "8dcf05109beb301931e4c401e62f5d599aa2397449f7c3b5fff51b2edd5e2707",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Ti_K.txt",
+      "sha256": "acdcdbf6888e6078d357b7a6556617e4e29e39fbcf48740c5f57b80c4e195119",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Tl_L.txt",
+      "sha256": "643c0678c327b6735b7dc132c7c67b36bfbef6c54da08d2911090af40f94d129",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Tl_M.txt",
+      "sha256": "10d3604b519e39de07f54a1945b7d5e97abbce3b86e196f86485383c0c37c863",
+      "size_bytes": 57358
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Tm_L.txt",
+      "sha256": "51a021cf1804a1de0187777f6b9435fa6db4277600177a3a5141851ccdbbc542",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/U_L.txt",
+      "sha256": "dd7b0cb3187bc369a8dfe45975197f3f9e6195b44855de1304a6c00a3ea91597",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/U_M.txt",
+      "sha256": "e49ab1e9ccef915d7f4cb0087abd22e18eec9f3588e80e6137ca800896feb263",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/V_K.txt",
+      "sha256": "871e540859008f2bb71cf95aaa7e8f5e6cb957324efc642251e3d8a8783b094a",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/W_L.txt",
+      "sha256": "721ac2180b8f0c0eccfc50a6e96ade508bf706de92ee53d9de6807cabdb2dde2",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/W_M.txt",
+      "sha256": "e999ce171480468ca0107d152fb31b2ab8d77964e48dd63ac81f18e2f4dde6a9",
+      "size_bytes": 57358
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Y_K.txt",
+      "sha256": "6a5b3f4f14dc26c226c814952b4fdce10c53270c14fc9f43606275ef1812c377",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Y_L.txt",
+      "sha256": "8f87b3fbe59d5a4f228eb7ac45b0f6bc83c511e238038b6fc3ed3e24e43adb84",
+      "size_bytes": 57358
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Yb_L.txt",
+      "sha256": "7ea63246d63acff9aad9614b60a63a9989f09e3985e8465a19850d7d7abcd86f",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Zn_K.txt",
+      "sha256": "593f1c2e5b04f1685f2f9245b4e4ec61a8096804291ac2a89381b162d1895683",
+      "size_bytes": 61454
+    },
+    {
+      "path": "data/txrf-bruker-standards/raw/Zr_L.txt",
+      "sha256": "9871d163f8db093024c2669bc7c6f66c5e2ea3e4fa58d283dae55f4e54d4cb65",
+      "size_bytes": 57358
+    },
+    {
+      "path": "data/txrf-bruker-standards/txrf_std_data.csv",
+      "sha256": "f656729429d5403b2843cc8001cc2ae436f112b84ad56fb302dbac802dc914f8",
+      "size_bytes": 293586
+    },
+    {
+      "path": "data/txrf-real-world/nist-1640a-restr.csv",
+      "sha256": "3245fd347292392ab9b9df3bb703efe3e05516535d7efa9f4b7656b53a06110c",
+      "size_bytes": 90501
+    },
+    {
+      "path": "data/txrf-real-world/nist-1643f-restr.csv",
+      "sha256": "5864fe05b9ee03fa73c30226f2e5e7204c4ab80480855c22c72f2390c638c309",
+      "size_bytes": 86832
+    },
+    {
+      "path": "data/txrf-real-world/test_raw.csv",
+      "sha256": "ba6eb3d9d16b7cc6782cce658b789a761f675d311d7a523219f48f060928162b",
+      "size_bytes": 264733
+    },
+    {
+      "path": "data/txrf-real-world/train_raw.csv",
+      "sha256": "1c22d333011adb03884e938a5b661ed6362ba3bb872e6f1a808050259afeb28b",
+      "size_bytes": 1184682
+    },
+    {
+      "path": "data/xrf-inks/Raw data-ancient inks_16Ene2021.xlsx",
+      "sha256": "cc833c03a0636b4043f6e250522dc40de8ba2ac6bcd379f24cdebdbd3c4d7fb9",
+      "size_bytes": 3723469
+    },
+    {
+      "path": "data/xrf-inks/xrf_inks_exp1_raw.csv",
+      "sha256": "e00d5a1e66eac1d8be51bb7d39f8e55f28711eef09c2f14a63c317cb821b5737",
+      "size_bytes": 3114057
+    },
+    {
+      "path": "data/xrf-inks/xrf_inks_exp2_raw.csv",
+      "sha256": "6d46f850dc605272ec9c5eda74f6ffcf64bb758dc6ad1b8c592a24d8b7742266",
+      "size_bytes": 2841198
+    },
+    {
+      "path": "data/xrf-inks/xrf_inks_exp3_raw.csv",
+      "sha256": "ddca70b89b74e44e75bee5f84c447f7dbb5c5d028daf483529d2bc8257d3171a",
+      "size_bytes": 2625611
+    },
+    {
+      "path": "data/xrf-inks/xrf_inks_key.csv",
+      "sha256": "5a9393fb2b2b89057ec44e21f997f22f86e53484be42be261d3c98d420c33501",
+      "size_bytes": 18289
+    },
+    {
+      "path": "data/xrf-inks/xrf_inks_ppm.csv",
+      "sha256": "308300e8f32dd8c67e3ad75f31bfa5a553071fef3a9ae3387003bcedf6aae995",
+      "size_bytes": 40035
+    },
+    {
+      "path": "data/xrf-inks/xrf_inks_spectra.csv",
+      "sha256": "92100233e7a21d8ff00fa4e0f2970fa284689de1064345234ac21626d97034e5",
+      "size_bytes": 2397497
+    },
+    {
+      "path": "docs/Project Proposal - redlined.pdf",
+      "sha256": "56f81650dadf958e0e46bca054f176d245ee6fbde1d652fa335a7a96425ec497",
+      "size_bytes": 118680
+    },
+    {
+      "path": "requirements.yaml",
+      "sha256": "2254b5a9f3a439d61bf045fed94cc6eaa2ae7ed12b403c6615a4988ea275221b",
+      "size_bytes": 374
+    },
+    {
+      "path": "src/signal-decomp.py",
+      "sha256": "ef5cbdf0c824dae70d2f087090e925b4a0708854135f273703a8923aaca4488d",
+      "size_bytes": 7235
+    },
+    {
+      "path": "src/synthetic-gen.py",
+      "sha256": "51616d0ca05e20392bf6d40b636c3d6dbc122f6de399618f1292bb18329b46ab",
+      "size_bytes": 4455
+    },
+    {
+      "path": "src/xrf-inks-reformat.py",
+      "sha256": "8daaf2723740acbd7138bc455f3001e3e5c879e4cd1318ab39a9aa671f8f23b8",
+      "size_bytes": 14154
+    }
+  ]
+}

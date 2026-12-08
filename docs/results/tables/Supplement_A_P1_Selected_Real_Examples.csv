@@ -1,0 +1,4 @@
+﻿Dataset,Example selection,Peak-normalized RMSE,Raw-count RMSE
+NIST 1640a,Original row 0,0.007211,2572.15
+NIST 1643f,Original row 0,0.008622,1555.46
+TXRF training set,Original row 0,0.007578,2090.97

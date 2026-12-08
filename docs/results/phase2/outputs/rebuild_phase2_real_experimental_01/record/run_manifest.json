@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "command_argv": [
+    "/workspace/scratch/d15a41d72544/rebuild-env-offline-verify/bin/python",
+    "tools/apply_experimental_thresholds_to_real.py",
+    "--input",
+    "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_real_01",
+    "--frozen-spec",
+    "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_calibration_01/results/frozen_thresholds_unvalidated.json",
+    "--failed-candidate",
+    "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_calibration_01/results/failed_empirical_candidate.json",
+    "--out",
+    "outputs/rebuild_phase2_real_experimental_01/results"
+  ],
+  "cwd": "/workspace/scratch/d15a41d72544/cse7752-phase2-evaluation",
+  "declared_seed": null,
+  "seed_note": "Metadata only; the command must itself accept/use this seed.",
+  "started_utc": "2026-11-30T05:08:46.829343+00:00",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "python_executable": "/workspace/scratch/d15a41d72544/rebuild-env-offline-verify/bin/python",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "package_versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "jax": "0.12.1",
+    "jaxlib": "0.12.1",
+    "optax": "0.2.9",
+    "pybaselines": "1.2.1",
+    "pytest": "9.2.0"
+  },
+  "environment_note": "Versions describe the recorder; invoke this tool with the experiment interpreter when that environment is required.",
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "JAX_PLATFORMS": null,
+    "JAX_ENABLE_X64": null
+  },
+  "git": {
+    "root": "/workspace/scratch/d15a41d72544/cse7752-phase2-evaluation",
+    "commit": "754b61a5c84bb17ced5807643e0427d00b851fc3",
+    "status_porcelain": "?? tests/test_experimental_thresholds_to_real.py\n?? tests/test_phase2_failed_evaluation_entry.py\n?? tools/apply_experimental_thresholds_to_real.py\n",
+    "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "inputs": [
+    {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-phase2-evaluation/tools/apply_experimental_thresholds_to_real.py",
+      "size_bytes": 35683,
+      "sha256": "f7d1dacdd496dc1f76b045ee6ef10148571d82c77261a545cf0cc0befdc5ee0e"
+    },
+    {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-phase2-evaluation/configs/phase2_frozen_experimental.json",
+      "size_bytes": 38180,
+      "sha256": "8e614d837cf9ce564811323062e32aed11f1d545c451c069d9cbe7554efdd29a"
+    }
+  ],
+  "exit_code": 0,
+  "interrupted": false,
+  "resource_usage": {
+    "user_seconds": 2.490105,
+    "system_seconds": 0.25748699999999997,
+    "peak_rss_kib_wait4": 116004.0,
+    "peak_rss_scope": "wait4 maximum individual process RSS; not a simultaneous process-tree sum",
+    "minor_faults": 28784,
+    "major_faults": 19
+  },
+  "wall_seconds": 2.814925803000733,
+  "finished_utc": "2026-11-30T05:08:49.677231+00:00",
+  "stdout_sha256": "768727714b3fd7b84978e83e20a4ced5d74bb718bf132eaec1cc964721efd429",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

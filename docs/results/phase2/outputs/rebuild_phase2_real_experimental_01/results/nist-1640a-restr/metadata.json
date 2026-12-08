@@ -1,0 +1,139 @@
+{
+  "Ga_detect_rate": 1.0,
+  "Ga_in_candidate_elements": true,
+  "Ga_internal_standard_check_applicable": true,
+  "accepted_model": false,
+  "cache_resources": {
+    "fit_arrays.npz": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_real_01/results/nist-1640a-restr/fit_arrays.npz",
+      "sha256": "02294ffb9edb535b3233c6c871d106f85b2c9b0cc0bc555aa9ed90960fdf28ed",
+      "size_bytes": 226393
+    },
+    "input_snapshot.npz": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_real_01/results/nist-1640a-restr/input_snapshot.npz",
+      "sha256": "4dedba8b91c2c85901238258062959a4b875a16b592d18a0f7910bbb45e7b44a",
+      "size_bytes": 35162
+    },
+    "metadata.json": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_real_01/results/nist-1640a-restr/metadata.json",
+      "sha256": "0ae75650ea9d17693f73794d39f677d23e0141dee6c7de89049d704c29c767a3",
+      "size_bytes": 3344
+    },
+    "nuisance.json": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_real_01/results/nist-1640a-restr/nuisance.json",
+      "sha256": "469aafc1f0d6d84bf02e16a1a114658b54da2231ae4fc7d592d6d431362951d8",
+      "size_bytes": 35977
+    },
+    "rows.json": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_real_01/results/nist-1640a-restr/rows.json",
+      "sha256": "085a30b05b3ded4942d73dadbd9238e6b14efa49894c7f6843e7bccbb69973c6",
+      "size_bytes": 795
+    },
+    "solver_metadata.json": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_real_01/results/nist-1640a-restr/solver_metadata.json",
+      "sha256": "5ec24212f6bff50088b350133b3f49141d4c0224aeb411e8f4d04a8b32711405",
+      "size_bytes": 8772
+    }
+  },
+  "calibration_grid_matches": false,
+  "calibration_validation_status": "failed_empirical_candidate",
+  "confidence95_passed": false,
+  "config_effective_sha256": "5c4bbebea0dd58c41e6cd6ac05f50d3b775ab9ab021e363a5bc3bd5eb33dd840",
+  "continuous_arrays_unchanged": {
+    "coef": true,
+    "deviance": true,
+    "dof": true,
+    "elements": true,
+    "energy_keV": true,
+    "fitted": true,
+    "observed": true,
+    "raw_z": true,
+    "signed_deviance_residual": true,
+    "stderr": true
+  },
+  "continuous_fits_refitted": false,
+  "convergence_rate": 1.0,
+  "empirical_target_passed": false,
+  "energy_sha256": "3c3ba799c80bb415a742364f1c7be86f8c70e575d8e8d9d5eae4d40673aa846d",
+  "evaluation_only": true,
+  "failed_candidate_sha256": "ac53b0bdc44075ee729c030f93faf0823b9d2bf93af93c301ea803de4305e14f",
+  "failed_validation_elements": {
+    "Zn": {
+      "empirical_FPR": 0.00105318588730911,
+      "false_positives": 2,
+      "n_absent": 1899,
+      "passed": false,
+      "target_fpr": 0.001
+    }
+  },
+  "fit_arrays_sha256": "c2c31c87ea5628957fe42cbac38697e67977c1674708c0c2a9909ca21c6962a3",
+  "fit_wall_seconds": 38.02205722600047,
+  "frozen_spec_sha256": "c34d2db02c5aff875979d88dd47368c685b86adc6fc295863e00f762dd5b9d1b",
+  "interpretation": {
+    "Ga": "Ga checks the internal standard only, not all components or concentrations.",
+    "coefficient_unit": "Retained-window net counts, not ppm; no concentration guarantee.",
+    "decision_timing": "The decision to evaluate this fixed predictor is explicit and post-failure; thresholds, samples, seeds and physical model were not tuned to pass.",
+    "entry_binding": "The original calibrated entry is preserved by exact SHA; current experimental entry is recorded separately. No two-literal publication equivalence is claimed.",
+    "method": "Experimental threshold-only evaluation of the SAME frozen predictor after empirical validation failed; no refit or changed standard errors.",
+    "qualification": "failed_empirical; evaluation_only; not an accepted model or a validated confidence certificate.",
+    "real_presence": "Provisional: real composition is unknown; failed clean-null validation provides no real-data or population-FPR guarantee."
+  },
+  "is_validated_confidence_certificate": false,
+  "median_deviance_per_dof": 284.30089965022995,
+  "median_n_detected_per_spectrum": 9.0,
+  "method": "experimental_threshold_only_postprocessing",
+  "n": 9,
+  "n_bins": 1300,
+  "n_converged": 9,
+  "n_elements": 67,
+  "n_not_converged": 0,
+  "nuisance_bytes_unchanged": true,
+  "plot_rows": [
+    0,
+    3,
+    6
+  ],
+  "presence_status": "provisional_real_data_detection",
+  "qualification": "failed_empirical",
+  "raw_z_recomputes_exactly": true,
+  "residual_deviance_sum_max_abs_difference": 1.0128132998943329e-08,
+  "runtime_scope": "fit_wall_seconds is the original cached continuous fit; threshold postprocessing performs no fit",
+  "scientific_config_sha256": "85e0401d4d7ce13c0a9fbdbced3624905a76b5e7a0d3fefe0743b308c7e9fe03",
+  "solver_calibration_status": "experimental_failed_empirical",
+  "source": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/data/txrf-real-world/nist-1640a-restr.csv",
+  "source_sha256": "3245fd347292392ab9b9df3bb703efe3e05516535d7efa9f4b7656b53a06110c",
+  "sources": {
+    "dictionary": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/data/txrf-bruker-standards/txrf_std_dict_v2.csv",
+      "sha256": "811866f0c1b2885ccc91b1fa02518335df502f0c54ffe2170202e0d385888763",
+      "size_bytes": 1229052
+    },
+    "evaluation_script": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/tools/evaluate_real.py",
+      "sha256": "46e4a6e753bd40c194d890b5fcc929bb8b63a5a0e2b933dbc0a5f9968c223d79",
+      "size_bytes": 16761
+    },
+    "forward_model": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/src/forward_model.py",
+      "sha256": "e2fe023ea8c62fb926a671bbde3d0de324578051b4431f7decf0704dde886cd8",
+      "size_bytes": 14702
+    },
+    "response_extension": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/src/forward_model_phase2.py",
+      "sha256": "0d9f67e192b440d411761c39a0781f50f30ba2faa18a018ff6b16f9a029e0dee",
+      "size_bytes": 12082
+    },
+    "solver": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/src/poisson_decomp.py",
+      "sha256": "1795a0888473a7986db96a23a4fd2d6df49e260ecc1472be757a6f5f0f38d7b0",
+      "size_bytes": 6490
+    },
+    "solver_core": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/src/poisson_decomp_phase2_core.py",
+      "sha256": "10a35959523bf4d43c7a37e5e2670b8d058aa8a06ec9be57a1ec7fb3c9fc9de4",
+      "size_bytes": 30793
+    }
+  },
+  "stderr_changed": false,
+  "thresholds_changed": false
+}

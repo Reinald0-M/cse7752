@@ -1,0 +1,12 @@
+scenario  method  precision  recall    F1  FP_per_spectrum  recall_trace<2%  recall_minor2-10%  recall_major>10%  coef_median_abs_log_err(share>=2%)  runtime_s  median_deviance_per_dof
+      S0 B0_repo      0.550   0.776 0.644            2.410            0.070              0.573             0.977                                 NaN        NaN                      NaN
+      S0     NEW      0.999   0.938 0.967            0.005            0.592              0.927             0.996                               0.003      125.6                    1.011
+      S1 B0_repo      0.493   0.771 0.602            3.325            0.081              0.579             0.988                                 NaN        NaN                      NaN
+      S1     NEW      0.995   0.915 0.953            0.020            0.570              0.878             0.994                               0.006      139.8                    1.015
+      S2 B0_repo      0.504   0.748 0.602            3.075            0.065              0.535             0.978                                 NaN        NaN                      NaN
+      S2     NEW      0.997   0.915 0.954            0.010            0.543              0.894             0.994                               0.006      138.4                    1.016
+nist-1643f-restr.csv {'n': 9, 'Ga_detect_rate': 1.0, 'median_deviance_per_dof': 114.26, 'median_n_detected_per_spectrum': 11.0}
+nist-1640a-restr.csv {'n': 9, 'Ga_detect_rate': 1.0, 'median_deviance_per_dof': 306.9, 'median_n_detected_per_spectrum': 11.0}
+TXRF_train: {'n': 138, 'runtime_s': 57.0, 'median_n_detected_per_spectrum': 8.0, 'median_deviance_per_dof': 303.32}
+
+All enforced thresholds passed.
