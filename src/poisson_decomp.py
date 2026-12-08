@@ -18,7 +18,7 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[1]
 SRC = Path(__file__).resolve().parent
 _CORE_PATH = SRC / "poisson_decomp_core.py"
-_EMPIRICAL_CONFIG_PATH = ROOT / "configs/phase1_frozen_empirical.json"
+_EMPIRICAL_CONFIG_PATH = SRC / "configs/phase1_frozen_empirical.json"
 _EMPIRICAL_CONFIG_SHA256 = "fe85e23fd7292e4eb7e2243ed3ad9f332c03e7b4186490c998f574815c4fa572"
 _FROZEN_SPEC_SHA256 = "914c7a30078d0a0558f56bd70ffacd8d4629adf8cf1605a1d71b6aa49799efda"
 
