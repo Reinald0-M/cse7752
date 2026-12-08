@@ -1,0 +1,27 @@
+{
+  "F1": 0.975609756097561,
+  "FN": 4,
+  "FP": 0,
+  "FP_per_spectrum": 0.0,
+  "TP": 80,
+  "abundance_bin_convention": "pre-response elemental signal count share",
+  "coef_components_scored": 84,
+  "coef_median_relative_error_missed_as_zero": 0.008618766048883298,
+  "coef_relative_l1_missed_as_zero": 0.002816524432412805,
+  "coefficient_error_convention": "observed-window truth; undetected or unreported estimates set to zero; every positive truth retained",
+  "excluded_from_scoring": [
+    "Si"
+  ],
+  "generation_runtime_s": 0.04317313699993974,
+  "median_deviance_per_dof": 1.003916338624614,
+  "n": 20,
+  "n_converged": 8,
+  "precision": 1.0,
+  "recall": 0.9523809523809523,
+  "recall_major_ge10pct": 1.0,
+  "recall_minor_2to10pct": 0.8928571428571429,
+  "recall_trace_lt2pct": 0.8333333333333334,
+  "runtime_s": 14.99948101300015,
+  "seed": 1486954244,
+  "unobservable_true_components": 0
+}

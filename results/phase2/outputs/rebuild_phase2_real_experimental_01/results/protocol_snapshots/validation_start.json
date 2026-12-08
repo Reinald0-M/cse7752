@@ -1,0 +1,114 @@
+{
+  "base_forward_sha256": "e2fe023ea8c62fb926a671bbde3d0de324578051b4431f7decf0704dde886cd8",
+  "batch_size": 64,
+  "confidence": 0.95,
+  "confidence_scope": "pointwise one-sided per element, not simultaneous across elements",
+  "config_sha256": "85e0401d4d7ce13c0a9fbdbced3624905a76b5e7a0d3fefe0743b308c7e9fe03",
+  "core_sha256": "10a35959523bf4d43c7a37e5e2670b8d058aa8a06ec9be57a1ec7fb3c9fc9de4",
+  "default_certificate_written": false,
+  "dictionary_sha256": "811866f0c1b2885ccc91b1fa02518335df502f0c54ffe2170202e0d385888763",
+  "distribution": {
+    "background_definition": "three positive super-Gaussian bumps plus positive floor; generator implementation",
+    "background_shape": "smooth",
+    "blank_fraction": 0.2,
+    "control": "null",
+    "excluded_true_elements": {
+      "Rh": "FINDINGS D4a: measured Rh_L standard is dominated by a Cl-like contamination peak",
+      "Ru": "FINDINGS D4a: measured Ru_L standard is dominated by a Cl-like contamination peak"
+    },
+    "generation_dictionary_sha256": "f656729429d5403b2843cc8001cc2ae436f112b84ad56fb302dbac802dc914f8",
+    "generator_sha256": "455a117f509745faa7b8af469a2233848bd7306746a4c0602659387202e30d77",
+    "grid_sha256": "4563f210638d71b07a3c368c00744b993115ed0e70f35a07cbae1c463d16d8f0",
+    "name": "independent_clean_null_controls_v1",
+    "ranges": {
+      "background_fraction": [
+        0.005,
+        0.05
+      ],
+      "background_width_keV": [
+        1.5,
+        4.0
+      ],
+      "escape_frac": 0.0,
+      "fano_a_fraction": 0.5,
+      "gain": 0.0,
+      "offset_keV": 0.0,
+      "sigma64_keV": 0.0,
+      "tail_frac": 0.0
+    },
+    "scope": "declared clean simulation distribution only; not perturbed or real spectra",
+    "si_absent_fraction": 0.5,
+    "si_present_fraction": 0.3,
+    "total_range": [
+      10000.0,
+      50000000.0
+    ]
+  },
+  "effective_config": {
+    "background_knots": 36,
+    "calibration_path": null,
+    "cluster_elimination": true,
+    "detection_threshold": 10.0,
+    "dictionary_path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/data/txrf-bruker-standards/txrf_std_dict_v2.csv",
+    "elements": null,
+    "fit_nuisance": true,
+    "lbfgs_memory": 100,
+    "max_cluster_checks": 12,
+    "max_iter": 400,
+    "min_observable_area": 0.05,
+    "return_fitted": false,
+    "source_probability_tolerance": 1e-12,
+    "workers": 8
+  },
+  "entry_sha256": "1795a0888473a7986db96a23a4fd2d6df49e260ecc1472be757a6f5f0f38d7b0",
+  "forward_sha256": "0d9f67e192b440d411761c39a0781f50f30ba2faa18a018ff6b16f9a029e0dee",
+  "frozen_spec_sha256": "c34d2db02c5aff875979d88dd47368c685b86adc6fc295863e00f762dd5b9d1b",
+  "generation_dictionary_sha256": "f656729429d5403b2843cc8001cc2ae436f112b84ad56fb302dbac802dc914f8",
+  "generator_sha256": "455a117f509745faa7b8af469a2233848bd7306746a4c0602659387202e30d77",
+  "grid_sha256": "4563f210638d71b07a3c368c00744b993115ed0e70f35a07cbae1c463d16d8f0",
+  "guarantee_scope": "declared clean simulation only, not perturbed or real spectra",
+  "input_config_path": "configs/phase2_production_uncalibrated.json",
+  "input_config_sha256": "c1875511c9fe8c5b41742bab83eb87dd4ca628029a6d2d16841aedb8d723ae2a",
+  "phase2_core_sha256": "10a35959523bf4d43c7a37e5e2670b8d058aa8a06ec9be57a1ec7fb3c9fc9de4",
+  "phase2_forward_sha256": "0d9f67e192b440d411761c39a0781f50f30ba2faa18a018ff6b16f9a029e0dee",
+  "physical_model_sha256": "27e52ebacb43cff09755aa890e654430d16b5b69220a707e1efafe1a9ecd5867",
+  "pipeline_config": {
+    "background_knots": 36,
+    "cluster_elimination": true,
+    "elements": null,
+    "fit_nuisance": true,
+    "lbfgs_memory": 100,
+    "max_cluster_checks": 12,
+    "max_iter": 400,
+    "min_observable_area": 0.05,
+    "source_probability_tolerance": 1e-12
+  },
+  "safety_factor": 2.0,
+  "sample_counts": {
+    "calibration": 1000,
+    "validation": 2000
+  },
+  "schema_version": 1,
+  "score_floor": 10.0,
+  "seeds": {
+    "calibration": 902002,
+    "validation": 902003
+  },
+  "solver_sha256": "1795a0888473a7986db96a23a4fd2d6df49e260ecc1472be757a6f5f0f38d7b0",
+  "source_paths": {
+    "base_forward": "src/forward_model.py",
+    "core": "src/poisson_decomp_phase2_core.py",
+    "entry": "src/poisson_decomp.py",
+    "forward": "src/forward_model_phase2.py",
+    "generation_dictionary": "data/txrf-bruker-standards/txrf_std_data.csv",
+    "generator": "src/synthetic-gen.py",
+    "phase2_core": "src/poisson_decomp_phase2_core.py",
+    "phase2_forward": "src/forward_model_phase2.py"
+  },
+  "source_snapshot_schema_version": 2,
+  "started_utc": "2026-11-30T04:28:23.867237+00:00",
+  "status": "validation_start",
+  "target_fpr": 0.001,
+  "validation_criterion": "empirical",
+  "validation_scores_or_truth_read": false
+}

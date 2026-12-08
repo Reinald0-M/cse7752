@@ -1,0 +1,182 @@
+{
+  "case_id": "real_txrf_train_row0000",
+  "kind": "real",
+  "dataset": "train_raw",
+  "row": 0,
+  "sample": 10,
+  "row_metadata": {
+    "sample": 10,
+    "replicate": 1,
+    "label": 2
+  },
+  "deviance": 92921.01503347931,
+  "dof": 1225.0,
+  "deviance_per_dof": 75.85388982324842,
+  "cohort_median_deviance_per_dof": 303.31795750423714,
+  "cohort_n": 138,
+  "converged": true,
+  "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+  "optimizer_iterations": 238,
+  "projected_gradient_inf": 8.990045060781882e-06,
+  "response_params": {
+    "offset_keV": -0.00041245365118089096,
+    "gain": 2.9322653258013403e-05,
+    "a": 0.0,
+    "b": 0.0,
+    "escape_frac": 0.0030067782665846037,
+    "tail_frac": 0.0,
+    "tau_keV": 0.06
+  },
+  "top_component_indices": [
+    7,
+    6,
+    68,
+    3,
+    1
+  ],
+  "top_component_elements": [
+    "Ca",
+    "K",
+    "Fe",
+    "S",
+    "Si"
+  ],
+  "n_provisionally_detected": 12,
+  "energy_min_keV": 1.5016,
+  "energy_max_keV": 14.4916,
+  "n_bins": 1300,
+  "fitted_total_counts": 7673544.551645077,
+  "observed_total_counts": 7673533.0,
+  "fitted_elemental_counts": 7561910.368366288,
+  "derived_background_counts": 111634.18327879049,
+  "model": "Frozen reconstructed Phase 1; empirical clean-null working profile",
+  "physical_core_sha256": "cc99c147157fed2dd1771c30290fb66922d2ce48991bc0c96e6c72c2d40f060c",
+  "scientific_config_sha256": "c8b3c81ae38a4ca4cb744271c7ec51838fc7f08e51db5014ca410ee456a9704b",
+  "cached_continuous_fit_reused": true,
+  "new_model_fit_performed": false,
+  "threshold_tuning_performed": false,
+  "model_qualification": {
+    "empirical_target_passed": true,
+    "confidence95_passed": false,
+    "complete_real_composition_known": false
+  },
+  "selection": "First saved row (0), fixed before reading per-row fit quality",
+  "interpretation": "Preliminary reconstruction; elemental labels are provisional model assignments, not certified chemical composition. Coefficients are retained-window net counts, not ppm.",
+  "background_definition": "cached fitted mean minus the sum of ALL recovered elemental components; not separately saved/refitted background parameters",
+  "sources": {
+    "fit_arrays": {
+      "path": "/workspace/scratch/d15a41d72544/preliminary_reconstruction_inputs/unpacked_phase1/runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/train_raw/fit_arrays.npz",
+      "sha256": "357d44cc00aebb36d8f044264f0673b02a6a8c55115198f4e51b47e8913f90bc"
+    },
+    "nuisance": {
+      "path": "/workspace/scratch/d15a41d72544/preliminary_reconstruction_inputs/unpacked_phase1/runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/train_raw/nuisance.json",
+      "sha256": "57ece99a779c6a8573c1277798670a34cee8ffdb44ae478afd720a6b57e7c0a9"
+    },
+    "row_metadata": {
+      "path": "/workspace/scratch/d15a41d72544/preliminary_reconstruction_inputs/unpacked_phase1/runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/train_raw/rows.json",
+      "sha256": "679575f4d16cb6e49f4f4dd57af727a0c36ae31615d0e1d7352e0903b3d17fb9"
+    },
+    "cache_metadata": {
+      "path": "/workspace/scratch/d15a41d72544/preliminary_reconstruction_inputs/unpacked_phase1/runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/train_raw/metadata.json",
+      "sha256": "4274eaca422a95b05a9e7303e34a9facef29f2eabce1c20c25ddf3f6d4b5e077"
+    },
+    "dictionary": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752/data/txrf-bruker-standards/txrf_std_data.csv",
+      "sha256": "f656729429d5403b2843cc8001cc2ae436f112b84ad56fb302dbac802dc914f8"
+    },
+    "forward_model": {
+      "path": "/workspace/scratch/d15a41d72544/preliminary_reconstruction_inputs/unpacked_phase1/overlay/src/forward_model.py",
+      "sha256": "e2fe023ea8c62fb926a671bbde3d0de324578051b4431f7decf0704dde886cd8"
+    },
+    "stable_core": {
+      "path": "/workspace/scratch/d15a41d72544/preliminary_reconstruction_inputs/unpacked_phase1/overlay/src/poisson_decomp_core.py",
+      "sha256": "cc99c147157fed2dd1771c30290fb66922d2ce48991bc0c96e6c72c2d40f060c"
+    },
+    "empirical_profile": {
+      "path": "/workspace/scratch/d15a41d72544/preliminary_reconstruction_inputs/unpacked_phase1/overlay/configs/phase1_frozen_empirical.json",
+      "sha256": "fe85e23fd7292e4eb7e2243ed3ad9f332c03e7b4186490c998f574815c4fa572"
+    },
+    "selection_protocol": {
+      "path": "/workspace/scratch/d15a41d72544/preliminary_reconstruction_20261130/SELECTION_PROTOCOL.json",
+      "sha256": "2ea8befad6f69297b31b3d2ae793451dc25739849c6d357d38c909072f86dc02"
+    },
+    "continuous_equivalence_proof": {
+      "path": "/workspace/scratch/d15a41d72544/preliminary_reconstruction_inputs/unpacked_phase1/runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/train_raw/equivalence_proof.json",
+      "sha256": "bea95c8d99d771edfba8afb0f0a112c41849fe238105baf1e4916b7b39ac93c5"
+    }
+  },
+  "validation": {
+    "element_curve_integrals_match_cached_coef": true,
+    "component_integral_max_abs_error_counts": 2.3283064365386963e-10,
+    "component_integral_check_rtol": 1e-10,
+    "component_integral_check_atol_counts": 1e-07,
+    "all_cached_elements_included": true,
+    "n_elements": 69,
+    "background_min_counts": -7.275957614183426e-12,
+    "background_negative_tolerance_counts": 2.5209633008921602e-05,
+    "background_in_original_bspline_span": true,
+    "background_basis_count": 38,
+    "background_span_max_abs_error_counts": 4.438164419307e-11,
+    "background_projection_min_basis_coefficient": -1.2532810847826367e-10,
+    "sum_closure_max_abs_error_counts": 2.842170943040401e-14,
+    "background_definition": "cached fitted mean minus the sum of ALL recovered elemental components; not separately saved/refitted background parameters",
+    "background_span_check_scope": "Linear projection of the derived remainder only, not a fit to observed counts; saved means/components are unchanged",
+    "forward_order": "Original P1: normalize on dictionary source grid, resample to observation grid without renormalization, then broaden/low-tail/Si-escape/affine response",
+    "case_id": "real_txrf_train_row0000",
+    "dataset": "train_raw",
+    "row": 0,
+    "deviance_recomputed": 92921.01503347867,
+    "deviance_cached": 92921.01503347931,
+    "deviance_abs_error": 6.402842700481415e-10,
+    "signed_residual_max_abs_error": 0.0,
+    "cached_presence_matches_frozen_profile": true,
+    "source_hash_bindings_verified": true
+  },
+  "display_revision": "Shared observed-peak normalization with elemental decomposition focus",
+  "display_only": true,
+  "display_source": {
+    "path": "/workspace/scratch/d15a41d72544/preliminary_reconstruction_20261130/data",
+    "files_sha256": {
+      "/workspace/scratch/d15a41d72544/preliminary_reconstruction_20261130/data/real_txrf_train_row0000.npz": "eb2c273c8f2b0f629a28176fafc8a30dec627f5a12315b14d128562a07d462f8",
+      "/workspace/scratch/d15a41d72544/preliminary_reconstruction_20261130/data/real_txrf_train_row0000.json": "4abb203aa4d29dd2a2385bc340d3b99656d266de290310c0b3201275a3de9fe4"
+    }
+  },
+  "normalization": {
+    "type": "observed_peak_shared",
+    "scale": 275939.0,
+    "definition": "s=max(observed); all observed/reconstructed/element/background curves divided by the same s",
+    "clipped_to_unit_interval": false,
+    "independent_curve_normalization": false
+  },
+  "display_metrics": {
+    "n_bins": 1300,
+    "normalization_scale": 275939.0,
+    "rmse_norm": 0.007577669299422042,
+    "rmse_raw": 2090.974488813219,
+    "rmse_scope": "Scalar across ALL channels of this fixed observed spectrum",
+    "residual_definition": "(observed - reconstructed_mean) / max(observed)"
+  },
+  "component_share": {
+    "denominator": "sum of reconstructed mean counts, including background",
+    "denominator_counts": 7673544.551645077,
+    "unit": "percent of reconstructed counts",
+    "top_component_elements": [
+      "Ca",
+      "K",
+      "Fe",
+      "S",
+      "Si"
+    ],
+    "top_component_share_percent": [
+      48.56479711196624,
+      20.804817968162553,
+      8.91905332822276,
+      8.019037235691542,
+      4.111702403304065
+    ],
+    "other_share_percent": 8.125799027069878,
+    "background_share_percent": 1.4547929255829761,
+    "displayed_sum_percent": 100.00000000000001,
+    "interpretation": "Spectral count allocation, not chemical mass/molar fractions or concentration"
+  }
+}

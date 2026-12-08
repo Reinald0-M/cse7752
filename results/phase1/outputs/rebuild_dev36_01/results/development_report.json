@@ -1,0 +1,83 @@
+{
+  "S0": {
+    "F1": 0.98,
+    "FN": 1,
+    "FP": 1,
+    "FP_per_spectrum": 0.05,
+    "TP": 49,
+    "abundance_bin_convention": "pre-response elemental signal count share",
+    "coef_components_scored": 50,
+    "coef_median_relative_error_missed_as_zero": 0.004288964894385868,
+    "coef_relative_l1_missed_as_zero": 0.0038226959992774326,
+    "coefficient_error_convention": "observed-window truth; undetected or unreported estimates set to zero; every positive truth retained",
+    "excluded_from_scoring": [
+      "Si"
+    ],
+    "generation_runtime_s": 0.3591798450006536,
+    "median_deviance_per_dof": 0.9870640079089472,
+    "n": 20,
+    "n_converged": 7,
+    "precision": 0.98,
+    "recall": 0.98,
+    "recall_major_ge10pct": 1.0,
+    "recall_minor_2to10pct": 1.0,
+    "recall_trace_lt2pct": 0.8571428571428571,
+    "runtime_s": 17.201978761000646,
+    "seed": 616020621,
+    "unobservable_true_components": 0
+  },
+  "S1": {
+    "F1": 0.9704142011834319,
+    "FN": 5,
+    "FP": 0,
+    "FP_per_spectrum": 0.0,
+    "TP": 82,
+    "abundance_bin_convention": "pre-response elemental signal count share",
+    "coef_components_scored": 87,
+    "coef_median_relative_error_missed_as_zero": 0.005730484356000669,
+    "coef_relative_l1_missed_as_zero": 0.002486789490240312,
+    "coefficient_error_convention": "observed-window truth; undetected or unreported estimates set to zero; every positive truth retained",
+    "excluded_from_scoring": [
+      "Si"
+    ],
+    "generation_runtime_s": 0.026604185999531182,
+    "median_deviance_per_dof": 1.016581723539971,
+    "n": 20,
+    "n_converged": 6,
+    "precision": 1.0,
+    "recall": 0.9425287356321839,
+    "recall_major_ge10pct": 1.0,
+    "recall_minor_2to10pct": 0.9285714285714286,
+    "recall_trace_lt2pct": 0.7692307692307693,
+    "runtime_s": 14.13980334199914,
+    "seed": 795748773,
+    "unobservable_true_components": 0
+  },
+  "S2": {
+    "F1": 0.975609756097561,
+    "FN": 4,
+    "FP": 0,
+    "FP_per_spectrum": 0.0,
+    "TP": 80,
+    "abundance_bin_convention": "pre-response elemental signal count share",
+    "coef_components_scored": 84,
+    "coef_median_relative_error_missed_as_zero": 0.008618766048883298,
+    "coef_relative_l1_missed_as_zero": 0.002816524432412805,
+    "coefficient_error_convention": "observed-window truth; undetected or unreported estimates set to zero; every positive truth retained",
+    "excluded_from_scoring": [
+      "Si"
+    ],
+    "generation_runtime_s": 0.04317313699993974,
+    "median_deviance_per_dof": 1.003916338624614,
+    "n": 20,
+    "n_converged": 8,
+    "precision": 1.0,
+    "recall": 0.9523809523809523,
+    "recall_major_ge10pct": 1.0,
+    "recall_minor_2to10pct": 0.8928571428571429,
+    "recall_trace_lt2pct": 0.8333333333333334,
+    "runtime_s": 14.99948101300015,
+    "seed": 1486954244,
+    "unobservable_true_components": 0
+  }
+}

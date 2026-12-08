@@ -1,0 +1,21 @@
+{
+  "pages": 4,
+  "overview_pages": 1,
+  "text_overflow": [],
+  "all_required_captions_present": true,
+  "dual_engine_rendered": true,
+  "final_renderer_sha256": "1a0a644e2c72935bb8f3eab3db83ef4c6216e10955098637dc08e74186fc2c8b",
+  "final_gallery_sha256": "0630bb4b46fc47433ef829afd15d74224574688140bad4b65a0a3dabae172b63",
+  "overview_png_sha256": "9673dbf2ca041e55f8c3e8dbf2607ffca4547ad4b70f3c8ff23cb783ed0e857d",
+  "all_output_hashes_verified": true,
+  "output_files_verified": 16,
+  "visual_review": {
+    "all_four_gallery_pages": "Reviewed in MuPDF and Poppler contact sheets",
+    "overview": "Reviewed final Poppler page and direct PNG; left labels now have safe margin",
+    "full_resolution_cases": "Real NIST1640a direct PNG and all-gallery engine views; synthetic coefficients readable",
+    "no_clipping_or_overlap_observed": true
+  },
+  "scientific_scope": "Only display normalization, existing output decomposition and cached coefficient comparison; no model fit or parameter/threshold modification",
+  "rmse_definition": "sqrt(mean(((observed-fitted)/max(observed))**2)), one scalar per real spectrum",
+  "synthetic_scope": "Same total TRUE elemental counts denominator applied to true and fitted coefficients; original nonconvergence flagged; no spectrum/RMSE invented"
+}

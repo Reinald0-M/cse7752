@@ -1,0 +1,6 @@
+scenario  method  precision  recall    F1  FP_per_spectrum  recall_trace<2%  recall_minor2-10%  recall_major>10% coef_median_abs_log_err(share>=2%)
+      S0 B0_repo      0.550   0.776 0.644            2.410            0.070              0.573             0.977                               None
+      S1 B0_repo      0.493   0.771 0.602            3.325            0.081              0.579             0.988                               None
+      S2 B0_repo      0.504   0.748 0.602            3.075            0.065              0.535             0.978                               None
+
+All enforced thresholds passed.

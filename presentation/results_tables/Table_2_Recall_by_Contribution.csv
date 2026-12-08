@@ -1,0 +1,7 @@
+﻿Scenario,Model,Trace: <2% (%),Minor: 2–10% (%),Major: >10% (%)
+S0: Clean,Original B0,7.04,57.34,97.66
+S0: Clean,Rebuilt P1,59.15,92.66,99.58
+S1: Fixed response mismatch,Original B0,8.14,57.87,98.80
+S1: Fixed response mismatch,Rebuilt P1,56.98,87.80,99.40
+S2: Random response mismatch,Original B0,6.52,53.47,97.80
+S2: Random response mismatch,Rebuilt P1,54.35,89.39,99.40

@@ -1,0 +1,62 @@
+{
+  "isolated_environment_path": "/workspace/scratch/d15a41d72544/rebuild-env-offline-verify",
+  "inherits_system_site_packages": false,
+  "installation_network_access_used": false,
+  "wheel_install_exit_code": 0,
+  "pip_check_exit_code": 0,
+  "pip_check_output": "No broken requirements found.",
+  "locked_packages_verified": 34,
+  "package_versions": {
+    "absl-py": "2.5.1",
+    "contourpy": "1.3.3",
+    "cycler": "0.12.1",
+    "et-xmlfile": "2.0.0",
+    "fonttools": "4.61.1",
+    "h5py": "3.16.0",
+    "iniconfig": "2.3.1",
+    "jax": "0.12.1",
+    "jaxlib": "0.12.1",
+    "joblib": "1.5.3",
+    "kiwisolver": "1.4.9",
+    "matplotlib": "3.10.8",
+    "ml-dtypes": "0.7.0",
+    "numpy": "2.3.5",
+    "openpyxl": "3.1.5",
+    "opt-einsum": "3.4.0",
+    "optax": "0.2.9",
+    "packaging": "26.4",
+    "pandas": "2.2.3",
+    "pillow": "13.0.0",
+    "pluggy": "1.7.0",
+    "pybaselines": "1.2.1",
+    "pygments": "2.21.0",
+    "pyparsing": "3.3.2",
+    "pytest": "9.2.0",
+    "python-dateutil": "4.0.0",
+    "pytz": "2026.6",
+    "pyyaml": "6.0.3",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.0",
+    "threadpoolctl": "3.6.0",
+    "tzdata": "2026.6",
+    "xarray": "2026.9.0",
+    "xraylib": "4.3.0"
+  },
+  "jax_devices": [
+    "cpu:0"
+  ],
+  "jax_float64_jit_result": 14.0,
+  "jax_gradient": [
+    2.0,
+    4.0,
+    6.0
+  ],
+  "original_B0_help_exit_code": 0,
+  "cpu_affinity_during_test": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "validation_scope": "Environment and B0 CLI startup only; no Phase1/2 solver/model acceptance claim."
+}

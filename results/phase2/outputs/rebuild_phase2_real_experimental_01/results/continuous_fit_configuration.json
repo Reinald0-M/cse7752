@@ -1,0 +1,16 @@
+{
+  "dictionary_path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/data/txrf-bruker-standards/txrf_std_dict_v2.csv",
+  "background_knots": 36,
+  "fit_nuisance": true,
+  "max_iter": 400,
+  "detection_threshold": 10.0,
+  "workers": 1,
+  "elements": null,
+  "min_observable_area": 0.05,
+  "cluster_elimination": true,
+  "max_cluster_checks": 12,
+  "return_fitted": true,
+  "calibration_path": null,
+  "lbfgs_memory": 100,
+  "source_probability_tolerance": 1e-12
+}

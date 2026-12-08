@@ -1,0 +1,313 @@
+{
+  "accepted_model": false,
+  "all_sources_and_inputs_unchanged_after_processing": true,
+  "calibration_or_validation_raw_arrays_read": false,
+  "calibration_validation_status": "failed_empirical_candidate",
+  "command_argv": [
+    "tools/apply_experimental_thresholds_to_real.py",
+    "--input",
+    "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_real_01",
+    "--frozen-spec",
+    "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_calibration_01/results/frozen_thresholds_unvalidated.json",
+    "--failed-candidate",
+    "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_calibration_01/results/failed_empirical_candidate.json",
+    "--out",
+    "outputs/rebuild_phase2_real_experimental_01/results"
+  ],
+  "confidence95_passed": false,
+  "continuous_fits_refitted": false,
+  "empirical_target_passed": false,
+  "evaluation_only": true,
+  "failed_candidate_sha256": "ac53b0bdc44075ee729c030f93faf0823b9d2bf93af93c301ea803de4305e14f",
+  "failed_validation_elements": {
+    "Zn": {
+      "empirical_FPR": 0.00105318588730911,
+      "false_positives": 2,
+      "n_absent": 1899,
+      "passed": false,
+      "target_fpr": 0.001
+    }
+  },
+  "finished_utc": "2026-11-30T05:08:49.416184+00:00",
+  "frozen_spec_sha256": "c34d2db02c5aff875979d88dd47368c685b86adc6fc295863e00f762dd5b9d1b",
+  "interpretation": {
+    "Ga": "Ga checks the internal standard only, not all components or concentrations.",
+    "coefficient_unit": "Retained-window net counts, not ppm; no concentration guarantee.",
+    "decision_timing": "The decision to evaluate this fixed predictor is explicit and post-failure; thresholds, samples, seeds and physical model were not tuned to pass.",
+    "entry_binding": "The original calibrated entry is preserved by exact SHA; current experimental entry is recorded separately. No two-literal publication equivalence is claimed.",
+    "method": "Experimental threshold-only evaluation of the SAME frozen predictor after empirical validation failed; no refit or changed standard errors.",
+    "qualification": "failed_empirical; evaluation_only; not an accepted model or a validated confidence certificate.",
+    "real_presence": "Provisional: real composition is unknown; failed clean-null validation provides no real-data or population-FPR guarantee."
+  },
+  "is_validated_confidence_certificate": false,
+  "method": "experimental_threshold_only_postprocessing",
+  "physical_model_sha256": "27e52ebacb43cff09755aa890e654430d16b5b69220a707e1efafe1a9ecd5867",
+  "qualification": "failed_empirical",
+  "scientific_config_sha256": "85e0401d4d7ce13c0a9fbdbced3624905a76b5e7a0d3fefe0743b308c7e9fe03",
+  "source_and_input_sha256_after": {
+    "application_tool": "f7d1dacdd496dc1f76b045ee6ef10148571d82c77261a545cf0cc0befdc5ee0e",
+    "calibration_manifest": "7cff0e3c0fbbdf21ca0d0a12fa51c02e48154ae0f9a4e0e2cf4aa7ef8c32086d",
+    "dictionary": "811866f0c1b2885ccc91b1fa02518335df502f0c54ffe2170202e0d385888763",
+    "experimental_entry_record_only": "3f820f3aee680737175a4154f5a15932204bb6fa6d1887e1a98548a6bb24bae6",
+    "experimental_preparation_record": "c18e4d46b52402eea97dd0dec9e9290f6bbc8177a0ce1e36e35afe0aa494699b",
+    "experimental_profile": "8e614d837cf9ce564811323062e32aed11f1d545c451c069d9cbe7554efdd29a",
+    "failed_candidate": "ac53b0bdc44075ee729c030f93faf0823b9d2bf93af93c301ea803de4305e14f",
+    "forward_model": "e2fe023ea8c62fb926a671bbde3d0de324578051b4431f7decf0704dde886cd8",
+    "frozen_spec": "c34d2db02c5aff875979d88dd47368c685b86adc6fc295863e00f762dd5b9d1b",
+    "input_configuration": "f86e0b1a18befb63cba68de45c223a73cedf2cbe2b19c86df2e199d8b9fbc6d5",
+    "input_requested_configuration": "9b9866d14bffe5475df756573a31a8ddac9c8091aaabbcdbd8e56d8621a2a8e3",
+    "input_summary": "2fcce5c2aceaeb54bd744ac95b5c4d05adc0de40087cff8435fc548bc4b9742a",
+    "nist-1640a-restr.csv": "3245fd347292392ab9b9df3bb703efe3e05516535d7efa9f4b7656b53a06110c",
+    "nist-1640a-restr/fit_arrays.npz": "02294ffb9edb535b3233c6c871d106f85b2c9b0cc0bc555aa9ed90960fdf28ed",
+    "nist-1640a-restr/input_snapshot.npz": "4dedba8b91c2c85901238258062959a4b875a16b592d18a0f7910bbb45e7b44a",
+    "nist-1640a-restr/metadata.json": "0ae75650ea9d17693f73794d39f677d23e0141dee6c7de89049d704c29c767a3",
+    "nist-1640a-restr/nuisance.json": "469aafc1f0d6d84bf02e16a1a114658b54da2231ae4fc7d592d6d431362951d8",
+    "nist-1640a-restr/rows.json": "085a30b05b3ded4942d73dadbd9238e6b14efa49894c7f6843e7bccbb69973c6",
+    "nist-1640a-restr/solver_metadata.json": "5ec24212f6bff50088b350133b3f49141d4c0224aeb411e8f4d04a8b32711405",
+    "nist-1643f-restr.csv": "5864fe05b9ee03fa73c30226f2e5e7204c4ab80480855c22c72f2390c638c309",
+    "nist-1643f-restr/fit_arrays.npz": "5ea91528219683f09abc437b51798a923707cd4e2fb33a083c3ff36d766c7ebf",
+    "nist-1643f-restr/input_snapshot.npz": "352d88d9ee779c2a7df9df8d102b0caaa14b69707b9ab8439d5e65591ac46215",
+    "nist-1643f-restr/metadata.json": "dfb729de3d60e643cae6e48d70e128ac98097f6f09515a2a659094da2de882bf",
+    "nist-1643f-restr/nuisance.json": "f290387c483602a6bea4648b5746422c54f7141e2d858af0af78cb3c2aed1b51",
+    "nist-1643f-restr/rows.json": "085a30b05b3ded4942d73dadbd9238e6b14efa49894c7f6843e7bccbb69973c6",
+    "nist-1643f-restr/solver_metadata.json": "5ec24212f6bff50088b350133b3f49141d4c0224aeb411e8f4d04a8b32711405",
+    "original_calibration_entry": "1795a0888473a7986db96a23a4fd2d6df49e260ecc1472be757a6f5f0f38d7b0",
+    "prepared_evidence_failed_validation": "ac53b0bdc44075ee729c030f93faf0823b9d2bf93af93c301ea803de4305e14f",
+    "prepared_evidence_frozen": "c34d2db02c5aff875979d88dd47368c685b86adc6fc295863e00f762dd5b9d1b",
+    "prepared_evidence_run_manifest": "7cff0e3c0fbbdf21ca0d0a12fa51c02e48154ae0f9a4e0e2cf4aa7ef8c32086d",
+    "prepared_evidence_validation_start": "9a034b1c8a881b4ca3ea9e76a06b46bd215321e85af1b5033066629d8fed5d93",
+    "preserved_calibration_entry": "1795a0888473a7986db96a23a4fd2d6df49e260ecc1472be757a6f5f0f38d7b0",
+    "real_evaluator": "46e4a6e753bd40c194d890b5fcc929bb8b63a5a0e2b933dbc0a5f9968c223d79",
+    "response_extension": "0d9f67e192b440d411761c39a0781f50f30ba2faa18a018ff6b16f9a029e0dee",
+    "solver_core": "10a35959523bf4d43c7a37e5e2670b8d058aa8a06ec9be57a1ec7fb3c9fc9de4",
+    "train_raw.csv": "1c22d333011adb03884e938a5b661ed6362ba3bb872e6f1a808050259afeb28b",
+    "train_raw/fit_arrays.npz": "69f5301ab64e5299721ad085c98963526401164142c91e36b9cc763f9d8070c9",
+    "train_raw/input_snapshot.npz": "2b8f0c196560f7dc5bf357aa783fdcde2fdd2d4f9cddf39d57887eb3405e0978",
+    "train_raw/metadata.json": "c42d3b8171cdaddf51a54ac5793708345eddc9d99bcf3b1aed3a3f20d03b11ba",
+    "train_raw/nuisance.json": "57518644a362c3e7c8f2f61eec94bdf447ba2e4da2767dd8dcc2f64e535b8fa8",
+    "train_raw/rows.json": "679575f4d16cb6e49f4f4dd57af727a0c36ae31615d0e1d7352e0903b3d17fb9",
+    "train_raw/solver_metadata.json": "5ec24212f6bff50088b350133b3f49141d4c0224aeb411e8f4d04a8b32711405",
+    "validation_start": "9a034b1c8a881b4ca3ea9e76a06b46bd215321e85af1b5033066629d8fed5d93"
+  },
+  "sources_and_inputs": {
+    "application_tool": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-phase2-evaluation/tools/apply_experimental_thresholds_to_real.py",
+      "sha256": "f7d1dacdd496dc1f76b045ee6ef10148571d82c77261a545cf0cc0befdc5ee0e",
+      "size_bytes": 35683
+    },
+    "calibration_manifest": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_calibration_01/results/run_manifest.json",
+      "sha256": "7cff0e3c0fbbdf21ca0d0a12fa51c02e48154ae0f9a4e0e2cf4aa7ef8c32086d",
+      "size_bytes": 5080
+    },
+    "dictionary": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-phase2-evaluation/data/txrf-bruker-standards/txrf_std_dict_v2.csv",
+      "sha256": "811866f0c1b2885ccc91b1fa02518335df502f0c54ffe2170202e0d385888763",
+      "size_bytes": 1229052
+    },
+    "experimental_entry_record_only": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-phase2-evaluation/src/poisson_decomp.py",
+      "sha256": "3f820f3aee680737175a4154f5a15932204bb6fa6d1887e1a98548a6bb24bae6",
+      "size_bytes": 6201
+    },
+    "experimental_preparation_record": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-phase2-evaluation/configs/phase2_failed_evaluation_preparation.json",
+      "sha256": "c18e4d46b52402eea97dd0dec9e9290f6bbc8177a0ce1e36e35afe0aa494699b",
+      "size_bytes": 4422
+    },
+    "experimental_profile": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-phase2-evaluation/configs/phase2_frozen_experimental.json",
+      "sha256": "8e614d837cf9ce564811323062e32aed11f1d545c451c069d9cbe7554efdd29a",
+      "size_bytes": 38180
+    },
+    "failed_candidate": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_calibration_01/results/failed_empirical_candidate.json",
+      "sha256": "ac53b0bdc44075ee729c030f93faf0823b9d2bf93af93c301ea803de4305e14f",
+      "size_bytes": 38594
+    },
+    "forward_model": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-phase2-evaluation/src/forward_model.py",
+      "sha256": "e2fe023ea8c62fb926a671bbde3d0de324578051b4431f7decf0704dde886cd8",
+      "size_bytes": 14702
+    },
+    "frozen_spec": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_calibration_01/results/frozen_thresholds_unvalidated.json",
+      "sha256": "c34d2db02c5aff875979d88dd47368c685b86adc6fc295863e00f762dd5b9d1b",
+      "size_bytes": 7493
+    },
+    "input_configuration": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_real_01/results/configuration_effective.json",
+      "sha256": "f86e0b1a18befb63cba68de45c223a73cedf2cbe2b19c86df2e199d8b9fbc6d5",
+      "size_bytes": 473
+    },
+    "input_requested_configuration": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_real_01/results/configuration_input.json",
+      "sha256": "9b9866d14bffe5475df756573a31a8ddac9c8091aaabbcdbd8e56d8621a2a8e3",
+      "size_bytes": 262
+    },
+    "input_summary": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_real_01/results/summary.json",
+      "sha256": "2fcce5c2aceaeb54bd744ac95b5c4d05adc0de40087cff8435fc548bc4b9742a",
+      "size_bytes": 14670
+    },
+    "nist-1640a-restr.csv": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-phase2-evaluation/data/txrf-real-world/nist-1640a-restr.csv",
+      "sha256": "3245fd347292392ab9b9df3bb703efe3e05516535d7efa9f4b7656b53a06110c",
+      "size_bytes": 90501
+    },
+    "nist-1640a-restr/fit_arrays.npz": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_real_01/results/nist-1640a-restr/fit_arrays.npz",
+      "sha256": "02294ffb9edb535b3233c6c871d106f85b2c9b0cc0bc555aa9ed90960fdf28ed",
+      "size_bytes": 226393
+    },
+    "nist-1640a-restr/input_snapshot.npz": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_real_01/results/nist-1640a-restr/input_snapshot.npz",
+      "sha256": "4dedba8b91c2c85901238258062959a4b875a16b592d18a0f7910bbb45e7b44a",
+      "size_bytes": 35162
+    },
+    "nist-1640a-restr/metadata.json": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_real_01/results/nist-1640a-restr/metadata.json",
+      "sha256": "0ae75650ea9d17693f73794d39f677d23e0141dee6c7de89049d704c29c767a3",
+      "size_bytes": 3344
+    },
+    "nist-1640a-restr/nuisance.json": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_real_01/results/nist-1640a-restr/nuisance.json",
+      "sha256": "469aafc1f0d6d84bf02e16a1a114658b54da2231ae4fc7d592d6d431362951d8",
+      "size_bytes": 35977
+    },
+    "nist-1640a-restr/rows.json": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_real_01/results/nist-1640a-restr/rows.json",
+      "sha256": "085a30b05b3ded4942d73dadbd9238e6b14efa49894c7f6843e7bccbb69973c6",
+      "size_bytes": 795
+    },
+    "nist-1640a-restr/solver_metadata.json": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_real_01/results/nist-1640a-restr/solver_metadata.json",
+      "sha256": "5ec24212f6bff50088b350133b3f49141d4c0224aeb411e8f4d04a8b32711405",
+      "size_bytes": 8772
+    },
+    "nist-1643f-restr.csv": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-phase2-evaluation/data/txrf-real-world/nist-1643f-restr.csv",
+      "sha256": "5864fe05b9ee03fa73c30226f2e5e7204c4ab80480855c22c72f2390c638c309",
+      "size_bytes": 86832
+    },
+    "nist-1643f-restr/fit_arrays.npz": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_real_01/results/nist-1643f-restr/fit_arrays.npz",
+      "sha256": "5ea91528219683f09abc437b51798a923707cd4e2fb33a083c3ff36d766c7ebf",
+      "size_bytes": 223819
+    },
+    "nist-1643f-restr/input_snapshot.npz": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_real_01/results/nist-1643f-restr/input_snapshot.npz",
+      "sha256": "352d88d9ee779c2a7df9df8d102b0caaa14b69707b9ab8439d5e65591ac46215",
+      "size_bytes": 33150
+    },
+    "nist-1643f-restr/metadata.json": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_real_01/results/nist-1643f-restr/metadata.json",
+      "sha256": "dfb729de3d60e643cae6e48d70e128ac98097f6f09515a2a659094da2de882bf",
+      "size_bytes": 3343
+    },
+    "nist-1643f-restr/nuisance.json": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_real_01/results/nist-1643f-restr/nuisance.json",
+      "sha256": "f290387c483602a6bea4648b5746422c54f7141e2d858af0af78cb3c2aed1b51",
+      "size_bytes": 35518
+    },
+    "nist-1643f-restr/rows.json": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_real_01/results/nist-1643f-restr/rows.json",
+      "sha256": "085a30b05b3ded4942d73dadbd9238e6b14efa49894c7f6843e7bccbb69973c6",
+      "size_bytes": 795
+    },
+    "nist-1643f-restr/solver_metadata.json": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_real_01/results/nist-1643f-restr/solver_metadata.json",
+      "sha256": "5ec24212f6bff50088b350133b3f49141d4c0224aeb411e8f4d04a8b32711405",
+      "size_bytes": 8772
+    },
+    "original_calibration_entry": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/src/poisson_decomp.py",
+      "sha256": "1795a0888473a7986db96a23a4fd2d6df49e260ecc1472be757a6f5f0f38d7b0",
+      "size_bytes": 6490
+    },
+    "prepared_evidence_failed_validation": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-phase2-evaluation/configs/evidence/phase2_failed_null_validation/failed_empirical_candidate.json",
+      "sha256": "ac53b0bdc44075ee729c030f93faf0823b9d2bf93af93c301ea803de4305e14f",
+      "size_bytes": 38594
+    },
+    "prepared_evidence_frozen": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-phase2-evaluation/configs/evidence/phase2_failed_null_validation/frozen_thresholds_unvalidated.json",
+      "sha256": "c34d2db02c5aff875979d88dd47368c685b86adc6fc295863e00f762dd5b9d1b",
+      "size_bytes": 7493
+    },
+    "prepared_evidence_run_manifest": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-phase2-evaluation/configs/evidence/phase2_failed_null_validation/run_manifest.json",
+      "sha256": "7cff0e3c0fbbdf21ca0d0a12fa51c02e48154ae0f9a4e0e2cf4aa7ef8c32086d",
+      "size_bytes": 5080
+    },
+    "prepared_evidence_validation_start": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-phase2-evaluation/configs/evidence/phase2_failed_null_validation/validation_start_spec.json",
+      "sha256": "9a034b1c8a881b4ca3ea9e76a06b46bd215321e85af1b5033066629d8fed5d93",
+      "size_bytes": 4687
+    },
+    "preserved_calibration_entry": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-phase2-evaluation/src/poisson_decomp_calibration_entry.py",
+      "sha256": "1795a0888473a7986db96a23a4fd2d6df49e260ecc1472be757a6f5f0f38d7b0",
+      "size_bytes": 6490
+    },
+    "real_evaluator": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-phase2-evaluation/tools/evaluate_real.py",
+      "sha256": "46e4a6e753bd40c194d890b5fcc929bb8b63a5a0e2b933dbc0a5f9968c223d79",
+      "size_bytes": 16761
+    },
+    "response_extension": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-phase2-evaluation/src/forward_model_phase2.py",
+      "sha256": "0d9f67e192b440d411761c39a0781f50f30ba2faa18a018ff6b16f9a029e0dee",
+      "size_bytes": 12082
+    },
+    "solver_core": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-phase2-evaluation/src/poisson_decomp_phase2_core.py",
+      "sha256": "10a35959523bf4d43c7a37e5e2670b8d058aa8a06ec9be57a1ec7fb3c9fc9de4",
+      "size_bytes": 30793
+    },
+    "train_raw.csv": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-phase2-evaluation/data/txrf-real-world/train_raw.csv",
+      "sha256": "1c22d333011adb03884e938a5b661ed6362ba3bb872e6f1a808050259afeb28b",
+      "size_bytes": 1184682
+    },
+    "train_raw/fit_arrays.npz": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_real_01/results/train_raw/fit_arrays.npz",
+      "sha256": "69f5301ab64e5299721ad085c98963526401164142c91e36b9cc763f9d8070c9",
+      "size_bytes": 3301108
+    },
+    "train_raw/input_snapshot.npz": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_real_01/results/train_raw/input_snapshot.npz",
+      "sha256": "2b8f0c196560f7dc5bf357aa783fdcde2fdd2d4f9cddf39d57887eb3405e0978",
+      "size_bytes": 406131
+    },
+    "train_raw/metadata.json": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_real_01/results/train_raw/metadata.json",
+      "sha256": "c42d3b8171cdaddf51a54ac5793708345eddc9d99bcf3b1aed3a3f20d03b11ba",
+      "size_bytes": 3334
+    },
+    "train_raw/nuisance.json": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_real_01/results/train_raw/nuisance.json",
+      "sha256": "57518644a362c3e7c8f2f61eec94bdf447ba2e4da2767dd8dcc2f64e535b8fa8",
+      "size_bytes": 548776
+    },
+    "train_raw/rows.json": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_real_01/results/train_raw/rows.json",
+      "sha256": "679575f4d16cb6e49f4f4dd57af727a0c36ae31615d0e1d7352e0903b3d17fb9",
+      "size_bytes": 8538
+    },
+    "train_raw/solver_metadata.json": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_real_01/results/train_raw/solver_metadata.json",
+      "sha256": "5ec24212f6bff50088b350133b3f49141d4c0224aeb411e8f4d04a8b32711405",
+      "size_bytes": 8772
+    },
+    "validation_start": {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/outputs/rebuild_phase2_calibration_01/results/validation_start_spec.json",
+      "sha256": "9a034b1c8a881b4ca3ea9e76a06b46bd215321e85af1b5033066629d8fed5d93",
+      "size_bytes": 4687
+    }
+  },
+  "status": "completed_experimental_threshold_only_postprocessing",
+  "stderr_changed": false,
+  "threshold_recipe_sha256": "9f76f80d9a41f2f5d3c10080b6e4fa139cf6445691c21c5c4219b95b6e9e239b",
+  "thresholds_changed": false
+}

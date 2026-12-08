@@ -1,0 +1,15 @@
+{
+  "background_knots": 36,
+  "calibration_path": "/workspace/scratch/d15a41d72544/cse7752-rebuild/outputs/rebuild_phase1_guard_calibration_01/validation/failed_candidate.json",
+  "cluster_elimination": true,
+  "detection_threshold": null,
+  "dictionary_path": "/workspace/scratch/d15a41d72544/cse7752-uncertainty-guard/data/txrf-bruker-standards/txrf_std_data.csv",
+  "elements": null,
+  "fit_nuisance": true,
+  "lbfgs_memory": 100,
+  "max_cluster_checks": 12,
+  "max_iter": 400,
+  "min_observable_area": 0.0,
+  "return_fitted": true,
+  "workers": 1
+}

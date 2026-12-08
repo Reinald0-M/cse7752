@@ -1,0 +1,10 @@
+﻿Validation item,P1 result
+Calibration spectra,"1,000"
+Independent validation spectra,"5,000"
+Threshold timing,Elementwise thresholds frozen before validation-score inspection
+Empirical per-element FPR target,≤0.001
+Elements meeting the empirical target,70/70
+Largest observed per-element FPR,"Mn: 4/4,743 = 0.00084335"
+Additional one-sided 95% upper-bound criterion,Not met for 19/70 elements
+Largest one-sided 95% upper bound,0.001928852
+Interpretation,Empirical working configuration; no population-level FPR guarantee

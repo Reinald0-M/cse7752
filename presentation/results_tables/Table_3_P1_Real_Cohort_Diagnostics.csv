@@ -1,0 +1,4 @@
+﻿Dataset,Spectra (n),Median Poisson deviance / dof,Median detected elements,Ga detections,Optimizer success
+NIST 1640a,9,306.901,11,9/9,9/9
+NIST 1643f,9,114.259,11,9/9,8/9
+TXRF training set,138,303.318,8,N/A,124/138

@@ -1,0 +1,104 @@
+{
+  "batch_size": 64,
+  "candidate_file": "failed_candidate.json",
+  "candidate_status": "failed_candidate",
+  "confidence": 0.95,
+  "confidence_scope": "pointwise one-sided per element, not simultaneous across elements",
+  "config_sha256": "c8b3c81ae38a4ca4cb744271c7ec51838fc7f08e51db5014ca410ee456a9704b",
+  "default_certificate_written": false,
+  "dictionary_sha256": "f656729429d5403b2843cc8001cc2ae436f112b84ad56fb302dbac802dc914f8",
+  "distribution": {
+    "background_definition": "three positive super-Gaussian bumps plus positive floor; generator implementation",
+    "background_shape": "smooth",
+    "blank_fraction": 0.2,
+    "control": "null",
+    "excluded_true_elements": {
+      "Rh": "FINDINGS D4a: measured Rh_L standard is dominated by a Cl-like contamination peak",
+      "Ru": "FINDINGS D4a: measured Ru_L standard is dominated by a Cl-like contamination peak"
+    },
+    "generation_dictionary_sha256": "f656729429d5403b2843cc8001cc2ae436f112b84ad56fb302dbac802dc914f8",
+    "generator_sha256": "455a117f509745faa7b8af469a2233848bd7306746a4c0602659387202e30d77",
+    "grid_sha256": "4563f210638d71b07a3c368c00744b993115ed0e70f35a07cbae1c463d16d8f0",
+    "name": "independent_clean_null_controls_v1",
+    "ranges": {
+      "background_fraction": [
+        0.005,
+        0.05
+      ],
+      "background_width_keV": [
+        1.5,
+        4.0
+      ],
+      "escape_frac": 0.0,
+      "fano_a_fraction": 0.5,
+      "gain": 0.0,
+      "offset_keV": 0.0,
+      "sigma64_keV": 0.0,
+      "tail_frac": 0.0
+    },
+    "scope": "declared clean simulation distribution only; not perturbed or real spectra",
+    "si_absent_fraction": 0.5,
+    "si_present_fraction": 0.3,
+    "total_range": [
+      10000.0,
+      50000000.0
+    ]
+  },
+  "effective_config": {
+    "background_knots": 36,
+    "calibration_path": null,
+    "cluster_elimination": true,
+    "detection_threshold": 10.0,
+    "dictionary_path": "/workspace/scratch/d15a41d72544/cse7752-rebuild/data/txrf-bruker-standards/txrf_std_data.csv",
+    "elements": null,
+    "fit_nuisance": true,
+    "lbfgs_memory": 100,
+    "max_cluster_checks": 12,
+    "max_iter": 400,
+    "min_observable_area": 0.0,
+    "return_fitted": false,
+    "workers": 8
+  },
+  "forward_sha256": "e2fe023ea8c62fb926a671bbde3d0de324578051b4431f7decf0704dde886cd8",
+  "generation_dictionary_sha256": "f656729429d5403b2843cc8001cc2ae436f112b84ad56fb302dbac802dc914f8",
+  "generator_sha256": "455a117f509745faa7b8af469a2233848bd7306746a4c0602659387202e30d77",
+  "grid_sha256": "4563f210638d71b07a3c368c00744b993115ed0e70f35a07cbae1c463d16d8f0",
+  "guarantee_scope": "declared clean simulation only, not perturbed or real spectra",
+  "pipeline_config": {
+    "background_knots": 36,
+    "cluster_elimination": true,
+    "elements": null,
+    "fit_nuisance": true,
+    "lbfgs_memory": 100,
+    "max_cluster_checks": 12,
+    "max_iter": 400,
+    "min_observable_area": 0.0
+  },
+  "safety_factor": 2.0,
+  "sample_counts": {
+    "calibration": 1000,
+    "validation": 5000
+  },
+  "schema_version": 1,
+  "score_floor": 10.0,
+  "seeds": {
+    "calibration": 901002,
+    "validation": 901003
+  },
+  "solver_sha256": "ebe99738eb8cdd480fb0477e0cb9efe4f1a231134e3e9a10fd64b6af39bbb543",
+  "status": "completed",
+  "target_fpr": 0.001,
+  "timing": {
+    "calibration": {
+      "fit_s": 576.8873210619995,
+      "generation_s": 0.6391533879996132,
+      "n_converged": 503
+    },
+    "validation": {
+      "fit_s": 2652.9280168170008,
+      "generation_s": 2.8493809940000574,
+      "n_converged": 2487
+    }
+  },
+  "total_runtime_s": 3239.0071461980006
+}

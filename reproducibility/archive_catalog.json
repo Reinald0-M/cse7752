@@ -1,0 +1,1310 @@
+[
+  {
+    "phase": "phase1",
+    "archive_name": "CSE7752_phase1_accepted_source_results.zip",
+    "archive_sha256": "28675090915dd1c69ddf75fe381408108d72499c798063bd54251adaa63748c0",
+    "archive_size_bytes": 75246697,
+    "source_commit": "01439c50c1dedec22b53739c5484a6e2e5a5fa98",
+    "baseline_commit": "eb407052d00bbc8ca026a202933d7d8e7fbbb5d6",
+    "selected_run_evidence": [
+      "runs/outputs/rebuild_dev12_01/record/config_snapshot.json",
+      "runs/outputs/rebuild_dev12_01/record/run_manifest.json",
+      "runs/outputs/rebuild_dev12_01/record/stderr.txt",
+      "runs/outputs/rebuild_dev12_01/record/stdout.txt",
+      "runs/outputs/rebuild_dev12_01/results/S0/fitted_nuisance.json",
+      "runs/outputs/rebuild_dev12_01/results/S0/generation.json",
+      "runs/outputs/rebuild_dev12_01/results/S0/metrics.json",
+      "runs/outputs/rebuild_dev12_01/results/S0/solver_metadata.json",
+      "runs/outputs/rebuild_dev12_01/results/S1/fitted_nuisance.json",
+      "runs/outputs/rebuild_dev12_01/results/S1/generation.json",
+      "runs/outputs/rebuild_dev12_01/results/S1/metrics.json",
+      "runs/outputs/rebuild_dev12_01/results/S1/solver_metadata.json",
+      "runs/outputs/rebuild_dev12_01/results/S2/fitted_nuisance.json",
+      "runs/outputs/rebuild_dev12_01/results/S2/generation.json",
+      "runs/outputs/rebuild_dev12_01/results/S2/metrics.json",
+      "runs/outputs/rebuild_dev12_01/results/S2/solver_metadata.json",
+      "runs/outputs/rebuild_dev12_01/results/development_report.json",
+      "runs/outputs/rebuild_dev12_01/results/run_manifest.json",
+      "runs/outputs/rebuild_dev36_01/record/config_snapshot.json",
+      "runs/outputs/rebuild_dev36_01/record/run_manifest.json",
+      "runs/outputs/rebuild_dev36_01/record/stderr.txt",
+      "runs/outputs/rebuild_dev36_01/record/stdout.txt",
+      "runs/outputs/rebuild_dev36_01/results/S0/fitted_nuisance.json",
+      "runs/outputs/rebuild_dev36_01/results/S0/generation.json",
+      "runs/outputs/rebuild_dev36_01/results/S0/metrics.json",
+      "runs/outputs/rebuild_dev36_01/results/S0/solver_metadata.json",
+      "runs/outputs/rebuild_dev36_01/results/S1/fitted_nuisance.json",
+      "runs/outputs/rebuild_dev36_01/results/S1/generation.json",
+      "runs/outputs/rebuild_dev36_01/results/S1/metrics.json",
+      "runs/outputs/rebuild_dev36_01/results/S1/solver_metadata.json",
+      "runs/outputs/rebuild_dev36_01/results/S2/fitted_nuisance.json",
+      "runs/outputs/rebuild_dev36_01/results/S2/generation.json",
+      "runs/outputs/rebuild_dev36_01/results/S2/metrics.json",
+      "runs/outputs/rebuild_dev36_01/results/S2/solver_metadata.json",
+      "runs/outputs/rebuild_dev36_01/results/development_report.json",
+      "runs/outputs/rebuild_dev36_01/results/run_manifest.json",
+      "runs/outputs/rebuild_development_diagnostics/development_choice.json",
+      "runs/outputs/rebuild_development_diagnostics/solver_optimization_20261129_r1/comparison.json",
+      "runs/outputs/rebuild_development_diagnostics/solver_optimization_20261129_r1/comparison.log",
+      "runs/outputs/rebuild_development_diagnostics/solver_optimization_20261129_r1/comparison_100_additional.json",
+      "runs/outputs/rebuild_development_diagnostics/solver_optimization_20261129_r1/comparison_100_additional.log",
+      "runs/outputs/rebuild_development_diagnostics/solver_optimization_20261129_r1/comparison_full.json",
+      "runs/outputs/rebuild_development_diagnostics/solver_optimization_20261129_r1/diagnose.py",
+      "runs/outputs/rebuild_development_diagnostics/solver_optimization_20261129_r1/diagnose_100_additional.py",
+      "runs/outputs/rebuild_development_diagnostics/solver_optimization_20261129_r1/initialization.json",
+      "runs/outputs/rebuild_development_diagnostics/solver_optimization_20261129_r1/initialization_additional.json",
+      "runs/outputs/rebuild_development_diagnostics/solver_optimization_20261129_r1/snapshot/source_hashes.json",
+      "runs/outputs/rebuild_development_diagnostics/solver_optimization_20261129_r1/snapshot/src/forward_model.py",
+      "runs/outputs/rebuild_development_diagnostics/solver_optimization_20261129_r1/snapshot/src/poisson_decomp.py",
+      "runs/outputs/rebuild_phase0_20261129_r1/acceptance/acceptance_report.json",
+      "runs/outputs/rebuild_phase0_20261129_r1/baseline_dependencies.txt",
+      "runs/outputs/rebuild_phase0_20261129_r1/environment.json",
+      "runs/outputs/rebuild_phase0_20261129_r1/phase0_baseline.txt",
+      "runs/outputs/rebuild_phase0_20261129_r1/protected_files_after.json",
+      "runs/outputs/rebuild_phase0_20261129_r1/protected_files_before.json",
+      "runs/outputs/rebuild_phase0_20261129_r1/run_manifest.json",
+      "runs/outputs/rebuild_phase1_calibration_01/record/config_snapshot.json",
+      "runs/outputs/rebuild_phase1_calibration_01/record/run_manifest.json",
+      "runs/outputs/rebuild_phase1_calibration_01/record/stderr.txt",
+      "runs/outputs/rebuild_phase1_calibration_01/record/stdout.txt",
+      "runs/outputs/rebuild_phase1_calibration_01/results/calibration/solver_metadata.json",
+      "runs/outputs/rebuild_phase1_calibration_01/results/failed_candidate.json",
+      "runs/outputs/rebuild_phase1_calibration_01/results/frozen_thresholds_unvalidated.json",
+      "runs/outputs/rebuild_phase1_calibration_01/results/run_manifest.json",
+      "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/004992_005000.json",
+      "runs/outputs/rebuild_phase1_calibration_01/results/validation/solver_metadata.json",
+      "runs/outputs/rebuild_phase1_entry_tests_01/record/run_manifest.json",
+      "runs/outputs/rebuild_phase1_entry_tests_01/record/stderr.txt",
+      "runs/outputs/rebuild_phase1_entry_tests_01/record/stdout.txt",
+      "runs/outputs/rebuild_phase1_guard_calibration_01/freeze_record/run_manifest.json",
+      "runs/outputs/rebuild_phase1_guard_calibration_01/freeze_record/stderr.txt",
+      "runs/outputs/rebuild_phase1_guard_calibration_01/freeze_record/stdout.txt",
+      "runs/outputs/rebuild_phase1_guard_calibration_01/frozen/equivalence_proof.json",
+      "runs/outputs/rebuild_phase1_guard_calibration_01/frozen/frozen_spec.json",
+      "runs/outputs/rebuild_phase1_guard_calibration_01/frozen/frozen_spec.sha256",
+      "runs/outputs/rebuild_phase1_guard_calibration_01/frozen/source_snapshots/continuous_fit_forward.py",
+      "runs/outputs/rebuild_phase1_guard_calibration_01/frozen/source_snapshots/continuous_fit_solver.py",
+      "runs/outputs/rebuild_phase1_guard_calibration_01/frozen/source_snapshots/guarded_forward.py",
+      "runs/outputs/rebuild_phase1_guard_calibration_01/frozen/source_snapshots/guarded_solver.py",
+      "runs/outputs/rebuild_phase1_guard_calibration_01/validation/equivalence_proof.json",
+      "runs/outputs/rebuild_phase1_guard_calibration_01/validation/failed_candidate.json",
+      "runs/outputs/rebuild_phase1_guard_calibration_01/validation/validation_start_spec.json",
+      "runs/outputs/rebuild_phase1_guard_calibration_01/validation_record/run_manifest.json",
+      "runs/outputs/rebuild_phase1_guard_calibration_01/validation_record/stderr.txt",
+      "runs/outputs/rebuild_phase1_guard_calibration_01/validation_record/stdout.txt",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/record/run_manifest.json",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/record/stderr.txt",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/record/stdout.txt",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/configuration_effective.json",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/continuous_fit_configuration.json",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/continuous_fit_summary.json",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/failed_candidate_empirical_only.json",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/frozen_spec.json",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/nist-1640a-restr/continuous_fit_metadata.json",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/nist-1640a-restr/continuous_fit_solver_metadata.json",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/nist-1640a-restr/equivalence_proof.json",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/nist-1640a-restr/metadata.json",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/nist-1640a-restr/nuisance.json",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/nist-1640a-restr/rows.json",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/nist-1640a-restr/solver_metadata.json",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/nist-1643f-restr/continuous_fit_metadata.json",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/nist-1643f-restr/continuous_fit_solver_metadata.json",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/nist-1643f-restr/equivalence_proof.json",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/nist-1643f-restr/metadata.json",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/nist-1643f-restr/nuisance.json",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/nist-1643f-restr/rows.json",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/nist-1643f-restr/solver_metadata.json",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/provided_equivalence_proof.json",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/source_snapshots/continuous_forward.py",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/source_snapshots/continuous_solver.py",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/source_snapshots/guarded_forward_snapshot.py",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/source_snapshots/guarded_solver_snapshot.py",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/source_snapshots/target_forward.py",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/source_snapshots/target_solver.py",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/summary.json",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/train_raw/continuous_fit_metadata.json",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/train_raw/continuous_fit_solver_metadata.json",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/train_raw/equivalence_proof.json",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/train_raw/metadata.json",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/train_raw/rows.json",
+      "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/train_raw/solver_metadata.json",
+      "runs/outputs/rebuild_phase1_official_01/record/config_snapshot.json",
+      "runs/outputs/rebuild_phase1_official_01/record/run_manifest.json",
+      "runs/outputs/rebuild_phase1_official_01/record/stderr.txt",
+      "runs/outputs/rebuild_phase1_official_01/record/stdout.txt",
+      "runs/outputs/rebuild_phase1_official_01/results/acceptance_report.json",
+      "runs/outputs/rebuild_phase1_real_01/record/config_snapshot.json",
+      "runs/outputs/rebuild_phase1_real_01/record/run_manifest.json",
+      "runs/outputs/rebuild_phase1_real_01/record/stderr.txt",
+      "runs/outputs/rebuild_phase1_real_01/record/stdout.txt",
+      "runs/outputs/rebuild_phase1_real_01/results/configuration_effective.json",
+      "runs/outputs/rebuild_phase1_real_01/results/configuration_input.json",
+      "runs/outputs/rebuild_phase1_real_01/results/nist-1640a-restr/metadata.json",
+      "runs/outputs/rebuild_phase1_real_01/results/nist-1640a-restr/nuisance.json",
+      "runs/outputs/rebuild_phase1_real_01/results/nist-1640a-restr/rows.json",
+      "runs/outputs/rebuild_phase1_real_01/results/nist-1640a-restr/solver_metadata.json",
+      "runs/outputs/rebuild_phase1_real_01/results/nist-1643f-restr/metadata.json",
+      "runs/outputs/rebuild_phase1_real_01/results/nist-1643f-restr/nuisance.json",
+      "runs/outputs/rebuild_phase1_real_01/results/nist-1643f-restr/rows.json",
+      "runs/outputs/rebuild_phase1_real_01/results/nist-1643f-restr/solver_metadata.json",
+      "runs/outputs/rebuild_phase1_real_01/results/summary.json",
+      "runs/outputs/rebuild_phase1_real_01/results/train_raw/metadata.json",
+      "runs/outputs/rebuild_phase1_real_01/results/train_raw/rows.json",
+      "runs/outputs/rebuild_phase1_real_01/results/train_raw/solver_metadata.json"
+    ],
+    "large_or_redundant_run_members_retained_in_archive": [
+      {
+        "path": "runs/outputs/rebuild_dev12_01/results/S0/expected_counts.npz",
+        "size_bytes": 450566
+      },
+      {
+        "path": "runs/outputs/rebuild_dev12_01/results/S0/fits.npz",
+        "size_bytes": 263332
+      },
+      {
+        "path": "runs/outputs/rebuild_dev12_01/results/S0/inputs.npz",
+        "size_bytes": 64083
+      },
+      {
+        "path": "runs/outputs/rebuild_dev12_01/results/S1/expected_counts.npz",
+        "size_bytes": 458787
+      },
+      {
+        "path": "runs/outputs/rebuild_dev12_01/results/S1/fits.npz",
+        "size_bytes": 264754
+      },
+      {
+        "path": "runs/outputs/rebuild_dev12_01/results/S1/inputs.npz",
+        "size_bytes": 61259
+      },
+      {
+        "path": "runs/outputs/rebuild_dev12_01/results/S2/expected_counts.npz",
+        "size_bytes": 458561
+      },
+      {
+        "path": "runs/outputs/rebuild_dev12_01/results/S2/fits.npz",
+        "size_bytes": 264163
+      },
+      {
+        "path": "runs/outputs/rebuild_dev12_01/results/S2/inputs.npz",
+        "size_bytes": 57375
+      },
+      {
+        "path": "runs/outputs/rebuild_dev36_01/results/S0/expected_counts.npz",
+        "size_bytes": 450566
+      },
+      {
+        "path": "runs/outputs/rebuild_dev36_01/results/S0/fits.npz",
+        "size_bytes": 262950
+      },
+      {
+        "path": "runs/outputs/rebuild_dev36_01/results/S0/inputs.npz",
+        "size_bytes": 64083
+      },
+      {
+        "path": "runs/outputs/rebuild_dev36_01/results/S1/expected_counts.npz",
+        "size_bytes": 458787
+      },
+      {
+        "path": "runs/outputs/rebuild_dev36_01/results/S1/fits.npz",
+        "size_bytes": 264464
+      },
+      {
+        "path": "runs/outputs/rebuild_dev36_01/results/S1/inputs.npz",
+        "size_bytes": 61259
+      },
+      {
+        "path": "runs/outputs/rebuild_dev36_01/results/S2/expected_counts.npz",
+        "size_bytes": 458561
+      },
+      {
+        "path": "runs/outputs/rebuild_dev36_01/results/S2/fits.npz",
+        "size_bytes": 263070
+      },
+      {
+        "path": "runs/outputs/rebuild_dev36_01/results/S2/inputs.npz",
+        "size_bytes": 57375
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/chunks/000000_000064.json",
+        "size_bytes": 251198
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/chunks/000000_000064.npz",
+        "size_bytes": 66279
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/chunks/000064_000128.json",
+        "size_bytes": 251815
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/chunks/000064_000128.npz",
+        "size_bytes": 66746
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/chunks/000128_000192.json",
+        "size_bytes": 252358
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/chunks/000128_000192.npz",
+        "size_bytes": 67114
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/chunks/000192_000256.json",
+        "size_bytes": 252036
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/chunks/000192_000256.npz",
+        "size_bytes": 66996
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/chunks/000256_000320.json",
+        "size_bytes": 251335
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/chunks/000256_000320.npz",
+        "size_bytes": 66564
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/chunks/000320_000384.json",
+        "size_bytes": 251585
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/chunks/000320_000384.npz",
+        "size_bytes": 66243
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/chunks/000384_000448.json",
+        "size_bytes": 250056
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/chunks/000384_000448.npz",
+        "size_bytes": 65736
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/chunks/000448_000512.json",
+        "size_bytes": 250937
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/chunks/000448_000512.npz",
+        "size_bytes": 65621
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/chunks/000512_000576.json",
+        "size_bytes": 250536
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/chunks/000512_000576.npz",
+        "size_bytes": 65501
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/chunks/000576_000640.json",
+        "size_bytes": 251534
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/chunks/000576_000640.npz",
+        "size_bytes": 66452
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/chunks/000640_000704.json",
+        "size_bytes": 249705
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/chunks/000640_000704.npz",
+        "size_bytes": 65421
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/chunks/000704_000768.json",
+        "size_bytes": 252271
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/chunks/000704_000768.npz",
+        "size_bytes": 66818
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/chunks/000768_000832.json",
+        "size_bytes": 251363
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/chunks/000768_000832.npz",
+        "size_bytes": 66323
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/chunks/000832_000896.json",
+        "size_bytes": 252377
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/chunks/000832_000896.npz",
+        "size_bytes": 67333
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/chunks/000896_000960.json",
+        "size_bytes": 252391
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/chunks/000896_000960.npz",
+        "size_bytes": 66693
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/chunks/000960_001000.json",
+        "size_bytes": 156689
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/chunks/000960_001000.npz",
+        "size_bytes": 41281
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/fits.npz",
+        "size_bytes": 1006948
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/fitted_nuisance.json",
+        "size_bytes": 3584109
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/generation.json",
+        "size_bytes": 868499
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/calibration/inputs.npz",
+        "size_bytes": 2807176
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/raw_scores_and_absence.npz",
+        "size_bytes": 2035923
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/000000_000064.json",
+        "size_bytes": 252111
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/000000_000064.npz",
+        "size_bytes": 66867
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/000064_000128.json",
+        "size_bytes": 251325
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/000064_000128.npz",
+        "size_bytes": 66597
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/000128_000192.json",
+        "size_bytes": 251090
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/000128_000192.npz",
+        "size_bytes": 65891
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/000192_000256.json",
+        "size_bytes": 250909
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/000192_000256.npz",
+        "size_bytes": 65903
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/000256_000320.json",
+        "size_bytes": 251287
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/000256_000320.npz",
+        "size_bytes": 66402
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/000320_000384.json",
+        "size_bytes": 252487
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/000320_000384.npz",
+        "size_bytes": 67288
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/000384_000448.json",
+        "size_bytes": 250552
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/000384_000448.npz",
+        "size_bytes": 65894
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/000448_000512.json",
+        "size_bytes": 252221
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/000448_000512.npz",
+        "size_bytes": 66893
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/000512_000576.json",
+        "size_bytes": 250174
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/000512_000576.npz",
+        "size_bytes": 65262
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/000576_000640.json",
+        "size_bytes": 249936
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/000576_000640.npz",
+        "size_bytes": 65595
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/000640_000704.json",
+        "size_bytes": 250594
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/000640_000704.npz",
+        "size_bytes": 66039
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/000704_000768.json",
+        "size_bytes": 250941
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/000704_000768.npz",
+        "size_bytes": 66133
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/000768_000832.json",
+        "size_bytes": 251393
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/000768_000832.npz",
+        "size_bytes": 66201
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/000832_000896.json",
+        "size_bytes": 252866
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/000832_000896.npz",
+        "size_bytes": 67450
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/000896_000960.json",
+        "size_bytes": 249881
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/000896_000960.npz",
+        "size_bytes": 65183
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/000960_001024.json",
+        "size_bytes": 251740
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/000960_001024.npz",
+        "size_bytes": 66782
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/001024_001088.json",
+        "size_bytes": 251419
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/001024_001088.npz",
+        "size_bytes": 66018
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/001088_001152.json",
+        "size_bytes": 251539
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/001088_001152.npz",
+        "size_bytes": 66293
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/001152_001216.json",
+        "size_bytes": 251838
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/001152_001216.npz",
+        "size_bytes": 66847
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/001216_001280.json",
+        "size_bytes": 250622
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/001216_001280.npz",
+        "size_bytes": 65853
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/001280_001344.json",
+        "size_bytes": 250105
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/001280_001344.npz",
+        "size_bytes": 65357
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/001344_001408.json",
+        "size_bytes": 251077
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/001344_001408.npz",
+        "size_bytes": 66243
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/001408_001472.json",
+        "size_bytes": 250293
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/001408_001472.npz",
+        "size_bytes": 65531
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/001472_001536.json",
+        "size_bytes": 253072
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/001472_001536.npz",
+        "size_bytes": 67732
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/001536_001600.json",
+        "size_bytes": 252475
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/001536_001600.npz",
+        "size_bytes": 67345
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/001600_001664.json",
+        "size_bytes": 251660
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/001600_001664.npz",
+        "size_bytes": 65406
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/001664_001728.json",
+        "size_bytes": 250712
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/001664_001728.npz",
+        "size_bytes": 65929
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/001728_001792.json",
+        "size_bytes": 251569
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/001728_001792.npz",
+        "size_bytes": 66757
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/001792_001856.json",
+        "size_bytes": 250044
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/001792_001856.npz",
+        "size_bytes": 65208
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/001856_001920.json",
+        "size_bytes": 251051
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/001856_001920.npz",
+        "size_bytes": 66072
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/001920_001984.json",
+        "size_bytes": 249983
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/001920_001984.npz",
+        "size_bytes": 65603
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/001984_002048.json",
+        "size_bytes": 252269
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/001984_002048.npz",
+        "size_bytes": 66896
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/002048_002112.json",
+        "size_bytes": 252019
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/002048_002112.npz",
+        "size_bytes": 67125
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/002112_002176.json",
+        "size_bytes": 248781
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/002112_002176.npz",
+        "size_bytes": 63994
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/002176_002240.json",
+        "size_bytes": 249943
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/002176_002240.npz",
+        "size_bytes": 65584
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/002240_002304.json",
+        "size_bytes": 251844
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/002240_002304.npz",
+        "size_bytes": 66907
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/002304_002368.json",
+        "size_bytes": 251962
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/002304_002368.npz",
+        "size_bytes": 66711
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/002368_002432.json",
+        "size_bytes": 251395
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/002368_002432.npz",
+        "size_bytes": 66028
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/002432_002496.json",
+        "size_bytes": 252089
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/002432_002496.npz",
+        "size_bytes": 67182
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/002496_002560.json",
+        "size_bytes": 250019
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/002496_002560.npz",
+        "size_bytes": 65441
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/002560_002624.json",
+        "size_bytes": 249837
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/002560_002624.npz",
+        "size_bytes": 65016
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/002624_002688.json",
+        "size_bytes": 251394
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/002624_002688.npz",
+        "size_bytes": 66409
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/002688_002752.json",
+        "size_bytes": 251194
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/002688_002752.npz",
+        "size_bytes": 65954
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/002752_002816.json",
+        "size_bytes": 252398
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/002752_002816.npz",
+        "size_bytes": 66493
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/002816_002880.json",
+        "size_bytes": 251850
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/002816_002880.npz",
+        "size_bytes": 67001
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/002880_002944.json",
+        "size_bytes": 251654
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/002880_002944.npz",
+        "size_bytes": 66550
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/002944_003008.json",
+        "size_bytes": 249987
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/002944_003008.npz",
+        "size_bytes": 65421
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/003008_003072.json",
+        "size_bytes": 251170
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/003008_003072.npz",
+        "size_bytes": 66070
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/003072_003136.json",
+        "size_bytes": 250105
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/003072_003136.npz",
+        "size_bytes": 65169
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/003136_003200.json",
+        "size_bytes": 252741
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/003136_003200.npz",
+        "size_bytes": 67557
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/003200_003264.json",
+        "size_bytes": 249671
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/003200_003264.npz",
+        "size_bytes": 64862
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/003264_003328.json",
+        "size_bytes": 252105
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/003264_003328.npz",
+        "size_bytes": 66944
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/003328_003392.json",
+        "size_bytes": 250620
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/003328_003392.npz",
+        "size_bytes": 65617
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/003392_003456.json",
+        "size_bytes": 251616
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/003392_003456.npz",
+        "size_bytes": 66717
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/003456_003520.json",
+        "size_bytes": 250020
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/003456_003520.npz",
+        "size_bytes": 65726
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/003520_003584.json",
+        "size_bytes": 254169
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/003520_003584.npz",
+        "size_bytes": 68111
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/003584_003648.json",
+        "size_bytes": 251626
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/003584_003648.npz",
+        "size_bytes": 66347
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/003648_003712.json",
+        "size_bytes": 250885
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/003648_003712.npz",
+        "size_bytes": 66022
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/003712_003776.json",
+        "size_bytes": 249664
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/003712_003776.npz",
+        "size_bytes": 65293
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/003776_003840.json",
+        "size_bytes": 251009
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/003776_003840.npz",
+        "size_bytes": 66671
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/003840_003904.json",
+        "size_bytes": 250516
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/003840_003904.npz",
+        "size_bytes": 65912
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/003904_003968.json",
+        "size_bytes": 250839
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/003904_003968.npz",
+        "size_bytes": 66079
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/003968_004032.json",
+        "size_bytes": 250567
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/003968_004032.npz",
+        "size_bytes": 65652
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/004032_004096.json",
+        "size_bytes": 249876
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/004032_004096.npz",
+        "size_bytes": 65113
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/004096_004160.json",
+        "size_bytes": 248848
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/004096_004160.npz",
+        "size_bytes": 64297
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/004160_004224.json",
+        "size_bytes": 250228
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/004160_004224.npz",
+        "size_bytes": 65536
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/004224_004288.json",
+        "size_bytes": 250431
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/004224_004288.npz",
+        "size_bytes": 65742
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/004288_004352.json",
+        "size_bytes": 250574
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/004288_004352.npz",
+        "size_bytes": 65775
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/004352_004416.json",
+        "size_bytes": 251973
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/004352_004416.npz",
+        "size_bytes": 66552
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/004416_004480.json",
+        "size_bytes": 251236
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/004416_004480.npz",
+        "size_bytes": 66203
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/004480_004544.json",
+        "size_bytes": 251585
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/004480_004544.npz",
+        "size_bytes": 66734
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/004544_004608.json",
+        "size_bytes": 252220
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/004544_004608.npz",
+        "size_bytes": 67019
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/004608_004672.json",
+        "size_bytes": 250205
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/004608_004672.npz",
+        "size_bytes": 65627
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/004672_004736.json",
+        "size_bytes": 250897
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/004672_004736.npz",
+        "size_bytes": 65871
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/004736_004800.json",
+        "size_bytes": 251310
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/004736_004800.npz",
+        "size_bytes": 66697
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/004800_004864.json",
+        "size_bytes": 251192
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/004800_004864.npz",
+        "size_bytes": 65906
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/004864_004928.json",
+        "size_bytes": 249494
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/004864_004928.npz",
+        "size_bytes": 65191
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/004928_004992.json",
+        "size_bytes": 250223
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/004928_004992.npz",
+        "size_bytes": 65622
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/chunks/004992_005000.npz",
+        "size_bytes": 9638
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/fits.npz",
+        "size_bytes": 5010396
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/fitted_nuisance.json",
+        "size_bytes": 17895223
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/generation.json",
+        "size_bytes": 4333409
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_calibration_01/results/validation/inputs.npz",
+        "size_bytes": 13946417
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_guard_calibration_01/frozen/rescored_calibration.npz",
+        "size_bytes": 1677825
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_guard_calibration_01/validation/cached_validation_nuisance.json",
+        "size_bytes": 17895223
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_guard_calibration_01/validation/rescored_validation.npz",
+        "size_bytes": 8347027
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/nist-1640a-restr/fit_arrays.npz",
+        "size_bytes": 234120
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/nist-1640a-restr/input_snapshot.npz",
+        "size_bytes": 35162
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/nist-1640a-restr/original_fit_arrays.npz",
+        "size_bytes": 226418
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/nist-1640a-restr/plots/row_0000.png",
+        "size_bytes": 150656
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/nist-1640a-restr/plots/row_0003.png",
+        "size_bytes": 135998
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/nist-1640a-restr/plots/row_0006.png",
+        "size_bytes": 136859
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/nist-1643f-restr/fit_arrays.npz",
+        "size_bytes": 232102
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/nist-1643f-restr/input_snapshot.npz",
+        "size_bytes": 33150
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/nist-1643f-restr/original_fit_arrays.npz",
+        "size_bytes": 224323
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/nist-1643f-restr/plots/row_0000.png",
+        "size_bytes": 145336
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/nist-1643f-restr/plots/row_0003.png",
+        "size_bytes": 133830
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/nist-1643f-restr/plots/row_0006.png",
+        "size_bytes": 134642
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/train_raw/fit_arrays.npz",
+        "size_bytes": 3394761
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/train_raw/input_snapshot.npz",
+        "size_bytes": 406131
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/train_raw/nuisance.json",
+        "size_bytes": 491230
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_guard_real_empirical_only_01/results/train_raw/original_fit_arrays.npz",
+        "size_bytes": 3299727
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_real_01/results/nist-1640a-restr/fit_arrays.npz",
+        "size_bytes": 226418
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_real_01/results/nist-1640a-restr/input_snapshot.npz",
+        "size_bytes": 35162
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_real_01/results/nist-1640a-restr/plots/row_0000.png",
+        "size_bytes": 147619
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_real_01/results/nist-1640a-restr/plots/row_0001.png",
+        "size_bytes": 141880
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_real_01/results/nist-1640a-restr/plots/row_0002.png",
+        "size_bytes": 137196
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_real_01/results/nist-1643f-restr/fit_arrays.npz",
+        "size_bytes": 224323
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_real_01/results/nist-1643f-restr/input_snapshot.npz",
+        "size_bytes": 33150
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_real_01/results/nist-1643f-restr/plots/row_0000.png",
+        "size_bytes": 142199
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_real_01/results/nist-1643f-restr/plots/row_0001.png",
+        "size_bytes": 145669
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_real_01/results/nist-1643f-restr/plots/row_0002.png",
+        "size_bytes": 144293
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_real_01/results/train_raw/fit_arrays.npz",
+        "size_bytes": 3299727
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_real_01/results/train_raw/input_snapshot.npz",
+        "size_bytes": 406131
+      },
+      {
+        "path": "runs/outputs/rebuild_phase1_real_01/results/train_raw/nuisance.json",
+        "size_bytes": 491230
+      }
+    ],
+    "all_archive_members_verified": true
+  },
+  {
+    "phase": "phase2",
+    "archive_name": "CSE7752_phase2_evaluated_source_results.zip",
+    "archive_sha256": "9be6120be14bd431edae23ea11d4686b8d8b2018ae7608805aceb51a47ee652a",
+    "archive_size_bytes": 93925610,
+    "source_commit": "826b22ebc691a49285855e9a15e62f6f6db10720",
+    "baseline_commit": "eb407052d00bbc8ca026a202933d7d8e7fbbb5d6",
+    "selected_run_evidence": [
+      "runs/outputs/agent-report.md",
+      "runs/outputs/rebuild_phase0_20261129_r1/acceptance/acceptance_report.json",
+      "runs/outputs/rebuild_phase0_20261129_r1/baseline_dependencies.txt",
+      "runs/outputs/rebuild_phase0_20261129_r1/environment.json",
+      "runs/outputs/rebuild_phase0_20261129_r1/phase0_baseline.txt",
+      "runs/outputs/rebuild_phase0_20261129_r1/protected_files_after.json",
+      "runs/outputs/rebuild_phase0_20261129_r1/protected_files_before.json",
+      "runs/outputs/rebuild_phase0_20261129_r1/run_manifest.json",
+      "runs/outputs/rebuild_phase2_final_tests_01/record/run_manifest.json",
+      "runs/outputs/rebuild_phase2_final_tests_01/record/stderr.txt",
+      "runs/outputs/rebuild_phase2_final_tests_01/record/stdout.txt",
+      "runs/outputs/rebuild_phase2_official_01/record/config_snapshot.json",
+      "runs/outputs/rebuild_phase2_official_01/record/run_manifest.json",
+      "runs/outputs/rebuild_phase2_official_01/record/stderr.txt",
+      "runs/outputs/rebuild_phase2_official_01/record/stdout.txt",
+      "runs/outputs/rebuild_phase2_official_01/results/acceptance_report.json",
+      "runs/outputs/rebuild_phase2_real_experimental_01/record/run_manifest.json",
+      "runs/outputs/rebuild_phase2_real_experimental_01/record/stderr.txt",
+      "runs/outputs/rebuild_phase2_real_experimental_01/record/stdout.txt",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/continuous_fit_configuration.json",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/continuous_fit_requested_configuration.json",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/continuous_fit_summary.json",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/nist-1640a-restr/metadata.json",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/nist-1640a-restr/metadata_uncalibrated.json",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/nist-1640a-restr/nuisance.json",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/nist-1640a-restr/rows.json",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/nist-1640a-restr/solver_metadata.json",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/nist-1640a-restr/solver_metadata_uncalibrated.json",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/nist-1640a-restr/source_raw.csv",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/nist-1643f-restr/metadata.json",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/nist-1643f-restr/metadata_uncalibrated.json",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/nist-1643f-restr/nuisance.json",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/nist-1643f-restr/rows.json",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/nist-1643f-restr/solver_metadata.json",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/nist-1643f-restr/solver_metadata_uncalibrated.json",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/nist-1643f-restr/source_raw.csv",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/protocol_snapshots/calibration_manifest.json",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/protocol_snapshots/experimental_preparation_record.json",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/protocol_snapshots/experimental_profile.json",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/protocol_snapshots/failed_candidate.json",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/protocol_snapshots/frozen_spec.json",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/protocol_snapshots/validation_start.json",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/provenance.json",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/source_snapshots/application_tool.py",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/source_snapshots/experimental_entry_record_only.py",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/source_snapshots/forward_model.py",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/source_snapshots/original_calibration_entry.py",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/source_snapshots/preserved_calibration_entry.py",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/source_snapshots/real_evaluator.py",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/source_snapshots/response_extension.py",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/source_snapshots/solver_core.py",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/summary.json",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/thresholding_configuration.json",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/train_raw/metadata.json",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/train_raw/metadata_uncalibrated.json",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/train_raw/rows.json",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/train_raw/solver_metadata.json",
+      "runs/outputs/rebuild_phase2_real_experimental_01/results/train_raw/solver_metadata_uncalibrated.json"
+    ],
+    "large_or_redundant_run_members_retained_in_archive": [
+      {
+        "path": "runs/outputs/CSE7752_Reconstruction_Report.pdf",
+        "size_bytes": 1773871
+      },
+      {
+        "path": "runs/outputs/rebuild_phase2_real_experimental_01/results/nist-1640a-restr/fit_arrays.npz",
+        "size_bytes": 227353
+      },
+      {
+        "path": "runs/outputs/rebuild_phase2_real_experimental_01/results/nist-1640a-restr/fit_arrays_uncalibrated.npz",
+        "size_bytes": 226393
+      },
+      {
+        "path": "runs/outputs/rebuild_phase2_real_experimental_01/results/nist-1640a-restr/input_snapshot.npz",
+        "size_bytes": 35162
+      },
+      {
+        "path": "runs/outputs/rebuild_phase2_real_experimental_01/results/nist-1640a-restr/plots/row_0000.png",
+        "size_bytes": 147775
+      },
+      {
+        "path": "runs/outputs/rebuild_phase2_real_experimental_01/results/nist-1640a-restr/plots/row_0003.png",
+        "size_bytes": 133514
+      },
+      {
+        "path": "runs/outputs/rebuild_phase2_real_experimental_01/results/nist-1640a-restr/plots/row_0006.png",
+        "size_bytes": 134293
+      },
+      {
+        "path": "runs/outputs/rebuild_phase2_real_experimental_01/results/nist-1643f-restr/fit_arrays.npz",
+        "size_bytes": 224791
+      },
+      {
+        "path": "runs/outputs/rebuild_phase2_real_experimental_01/results/nist-1643f-restr/fit_arrays_uncalibrated.npz",
+        "size_bytes": 223819
+      },
+      {
+        "path": "runs/outputs/rebuild_phase2_real_experimental_01/results/nist-1643f-restr/input_snapshot.npz",
+        "size_bytes": 33150
+      },
+      {
+        "path": "runs/outputs/rebuild_phase2_real_experimental_01/results/nist-1643f-restr/plots/row_0000.png",
+        "size_bytes": 141034
+      },
+      {
+        "path": "runs/outputs/rebuild_phase2_real_experimental_01/results/nist-1643f-restr/plots/row_0003.png",
+        "size_bytes": 128864
+      },
+      {
+        "path": "runs/outputs/rebuild_phase2_real_experimental_01/results/nist-1643f-restr/plots/row_0006.png",
+        "size_bytes": 130440
+      },
+      {
+        "path": "runs/outputs/rebuild_phase2_real_experimental_01/results/source_snapshots/dictionary.csv",
+        "size_bytes": 1229052
+      },
+      {
+        "path": "runs/outputs/rebuild_phase2_real_experimental_01/results/train_raw/fit_arrays.npz",
+        "size_bytes": 3302425
+      },
+      {
+        "path": "runs/outputs/rebuild_phase2_real_experimental_01/results/train_raw/fit_arrays_uncalibrated.npz",
+        "size_bytes": 3301108
+      },
+      {
+        "path": "runs/outputs/rebuild_phase2_real_experimental_01/results/train_raw/input_snapshot.npz",
+        "size_bytes": 406131
+      },
+      {
+        "path": "runs/outputs/rebuild_phase2_real_experimental_01/results/train_raw/nuisance.json",
+        "size_bytes": 548776
+      },
+      {
+        "path": "runs/outputs/rebuild_phase2_real_experimental_01/results/train_raw/source_raw.csv",
+        "size_bytes": 1184682
+      },
+      {
+        "path": "runs/outputs/rebuild_phase2_real_experimental_01/source_snapshot/MANIFEST.json",
+        "size_bytes": 495
+      },
+      {
+        "path": "runs/outputs/rebuild_phase2_real_experimental_01/source_snapshot/apply_experimental_thresholds_to_real.py",
+        "size_bytes": 35683
+      },
+      {
+        "path": "runs/outputs/rebuild_phase2_real_experimental_01/source_snapshot/evaluate_real.py",
+        "size_bytes": 16761
+      }
+    ],
+    "all_archive_members_verified": true
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "source_asset_library_file_id": "libfile_fde3_f-0538db5321348191acdfa5cda40aa3d8_029f2b4c5f88819198d3fa12fbc22d8c",
+  "source_asset_version": "0",
+  "source_asset_sha256": "098841a9e63a6afe85ecc79e9be305b2424e3357b1bef3743a2687e1f20a9c85",
+  "revision": "New normalized decomposition-focused display; previous raw-count figures retained",
+  "model_or_threshold_changed": false,
+  "original_source_arrays_changed": false,
+  "normalization": "Every real spectral curve / max(observed); all-channel scalar RMSE; count-allocation bars / sum(fitted)",
+  "synthetic": "Coefficient-only; same truth-total denominator for truth and estimates, no invented fitted mean or spectral RMSE"
+}

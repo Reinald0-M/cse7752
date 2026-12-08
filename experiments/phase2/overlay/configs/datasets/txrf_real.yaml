@@ -1,0 +1,18 @@
+schema_version: 1
+dataset: txrf_real
+sample_paths:
+  - data/txrf-real-world/nist-1640a-restr.csv
+  - data/txrf-real-world/nist-1643f-restr.csv
+  - data/txrf-real-world/train_raw.csv
+provenance_path: data/txrf-bruker-standards/dict_v2_provenance.json
+coverage_notes:
+  - All dictionary elements remain candidates when physically observable.
+  - Rh_L and Ru_L are unavailable reference series, not sample-absence assumptions.
+  - The per-grid visible-area rule removes atoms, not all other series of their element.
+solver:
+  dictionary_path: data/txrf-bruker-standards/txrf_std_dict_v2.csv
+  elements: null
+  min_observable_area: 0.05
+  background_knots: 36
+  max_iter: 400
+  lbfgs_memory: 100

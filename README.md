@@ -1,3 +1,5 @@
+> **Alfred branch:** P1/P2 source, reproducibility evidence and figures are documented in [ALFRED.md](ALFRED.md). P1 is the default; P2 remains experimental.
+
 ## How to run code
 ### Activate conda env
 #### conda env create -f requirements.yaml

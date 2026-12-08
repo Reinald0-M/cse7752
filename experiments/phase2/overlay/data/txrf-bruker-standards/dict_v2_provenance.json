@@ -1,0 +1,5088 @@
+{
+  "schema_version": 1,
+  "implementation": "reconstructed Phase 2 measured-series dictionary",
+  "baseline_commit": "eb407052d00bbc8ca026a202933d7d8e7fbbb5d6",
+  "source_revision": {
+    "commit": "d875cea4b014c682c62f13de56373ce7e557aa6a",
+    "dirty": true
+  },
+  "builder_source_sha256": "cc07fbc5c799966f6007aa932a73650a5df5cd856204ae0b131bf9355846c724",
+  "forward_source_sha256": "e2fe023ea8c62fb926a671bbde3d0de324578051b4431f7decf0704dde886cd8",
+  "raw_directory": "data/txrf-bruker-standards/raw",
+  "canonical_grid_source": "data/txrf-bruker-standards/raw/Si_K.txt",
+  "canonical_grid": {
+    "n_bins": 4096,
+    "first_center_keV": -0.9584,
+    "last_center_keV": 39.9916,
+    "step_keV": 0.010000000000000009,
+    "first_edge_keV": -0.9634,
+    "last_edge_keV": 39.9966,
+    "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+  },
+  "normalization": "per-photon mass on full native measurement grid before target crop and detector response",
+  "negative_reference_policy": "negative reference ordinates become zero in this new shape product; all raw files remain unchanged; observations are not clipped",
+  "resampling": "cumulative counts at bin edges; per-file native coordinates, including Ag_L phase, are retained",
+  "series_ratio_prior": null,
+  "invented_line_strengths": false,
+  "n_source_files": 91,
+  "n_atoms": 89,
+  "n_elements": 68,
+  "sources": [
+    {
+      "atom": "Ag_L",
+      "element": "Ag",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Ag_L.txt",
+      "source_sha256": "66cd93cfb457b26112c4d21833d552a2f385198fcabdf64b96f9f1dc379b507b",
+      "source_total_nonnegative": 7915578.0,
+      "negative_bins_clipped": 1,
+      "raw_signed_total": 7915329.0,
+      "negative_ordinate_area_removed": 249.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9559,
+        "last_center_keV": 39.9941,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9609,
+        "last_edge_keV": 39.999100000000006,
+        "sha256_float64_le": "7495bf9e6ada1706a307bd2c8c86f77add9a2374331d459ae9c42db09b36aafd"
+      },
+      "strongest_bin_energy_keV": 2.9941,
+      "canonical_retained_fraction": 0.9999999999999999,
+      "canonical_lost_fraction": 1.1102230246251565e-16,
+      "excluded": false
+    },
+    {
+      "atom": "Al_K",
+      "element": "Al",
+      "series": "K",
+      "source_file": "data/txrf-bruker-standards/raw/Al_K.txt",
+      "source_sha256": "b35b48421709282b1e75e3921527fa4fab56db127d6066253c3a24213ba097b4",
+      "source_total_nonnegative": 12217.0,
+      "negative_bins_clipped": 1,
+      "raw_signed_total": 12214.0,
+      "negative_ordinate_area_removed": 3.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 1.4916,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Ar_K",
+      "element": "Ar",
+      "series": "K",
+      "source_file": "data/txrf-bruker-standards/raw/Ar_K.txt",
+      "source_sha256": "cc35ebf7c754e514d20f40aec0906c8705337142ce2f4527a0772266e9603a90",
+      "source_total_nonnegative": 15091.0,
+      "negative_bins_clipped": 36,
+      "raw_signed_total": 14899.0,
+      "negative_ordinate_area_removed": 192.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 2.9616,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "As_K",
+      "element": "As",
+      "series": "K",
+      "source_file": "data/txrf-bruker-standards/raw/As_K.txt",
+      "source_sha256": "7d858b678ce236fc34bf110923576c6d3b990bd903e6159d5795cd59d47c4eda",
+      "source_total_nonnegative": 45664026.0,
+      "negative_bins_clipped": 14,
+      "raw_signed_total": 45664012.0,
+      "negative_ordinate_area_removed": 14.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 10.5316,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "As_L",
+      "element": "As",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/As_L.txt",
+      "source_sha256": "42ec403c5291decb7619a16ad11348c17bf49fd0a2742762939ab1d376bc9df4",
+      "source_total_nonnegative": 25743.0,
+      "negative_bins_clipped": 0,
+      "raw_signed_total": 25743.0,
+      "negative_ordinate_area_removed": -0.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 1.3016,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Au_L",
+      "element": "Au",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Au_L.txt",
+      "source_sha256": "8de4c7b37ae7e8aab94636fa3ec86e5ccec97d90c124fb41303b8e6c098b6822",
+      "source_total_nonnegative": 9369069.0,
+      "negative_bins_clipped": 0,
+      "raw_signed_total": 9369069.0,
+      "negative_ordinate_area_removed": -0.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 9.7116,
+      "canonical_retained_fraction": 0.9999999999999999,
+      "canonical_lost_fraction": 1.1102230246251565e-16,
+      "excluded": false
+    },
+    {
+      "atom": "Au_M",
+      "element": "Au",
+      "series": "M",
+      "source_file": "data/txrf-bruker-standards/raw/Au_M.txt",
+      "source_sha256": "d489e329d467439b40c5dea039d21865052170a7577f3fbc768c4b1bafe2bf06",
+      "source_total_nonnegative": 576000.0,
+      "negative_bins_clipped": 42,
+      "raw_signed_total": 575217.0,
+      "negative_ordinate_area_removed": 783.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 2.1616,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Ba_L",
+      "element": "Ba",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Ba_L.txt",
+      "source_sha256": "be6509488c073ed7a8954f0ce7240c5d3e482dce5862da2e3b4339d767dff238",
+      "source_total_nonnegative": 351671.0,
+      "negative_bins_clipped": 2,
+      "raw_signed_total": 351661.0,
+      "negative_ordinate_area_removed": 10.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 4.4716,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Bi_L",
+      "element": "Bi",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Bi_L.txt",
+      "source_sha256": "d1a6540db22556c77603d633380652f412dc1ae57f9a8f3a1887266adcfcfd99",
+      "source_total_nonnegative": 14614864.0,
+      "negative_bins_clipped": 41,
+      "raw_signed_total": 14614061.0,
+      "negative_ordinate_area_removed": 803.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 10.8316,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Bi_M",
+      "element": "Bi",
+      "series": "M",
+      "source_file": "data/txrf-bruker-standards/raw/Bi_M.txt",
+      "source_sha256": "2b387bbdeb6a2da6aee396d29d7164d9fed7eaf996db6e666b8a89f4dec4f895",
+      "source_total_nonnegative": 985190.0,
+      "negative_bins_clipped": 10,
+      "raw_signed_total": 984952.0,
+      "negative_ordinate_area_removed": 238.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 2.4616,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Br_K",
+      "element": "Br",
+      "series": "K",
+      "source_file": "data/txrf-bruker-standards/raw/Br_K.txt",
+      "source_sha256": "aede80b027010d7b46cec2b8a4a263c12206fd3eba5e99ba65203629297330ad",
+      "source_total_nonnegative": 27439591.0,
+      "negative_bins_clipped": 0,
+      "raw_signed_total": 27439591.0,
+      "negative_ordinate_area_removed": -0.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 11.9016,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Br_L",
+      "element": "Br",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Br_L.txt",
+      "source_sha256": "b6162ca4c78fa0244bfbca259a0abc0e58c945abd2fc48e419712777783aafd7",
+      "source_total_nonnegative": 95505.0,
+      "negative_bins_clipped": 0,
+      "raw_signed_total": 95505.0,
+      "negative_ordinate_area_removed": -0.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 1.5116,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Ca_K",
+      "element": "Ca",
+      "series": "K",
+      "source_file": "data/txrf-bruker-standards/raw/Ca_K.txt",
+      "source_sha256": "d76296f0d2ca51b0b5b77fb621089932a289a87d6d47df2dd1678ca2495ef739",
+      "source_total_nonnegative": 3170498.0,
+      "negative_bins_clipped": 23,
+      "raw_signed_total": 3170234.0,
+      "negative_ordinate_area_removed": 264.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 3.6916,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Cd_L",
+      "element": "Cd",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Cd_L.txt",
+      "source_sha256": "e500229e0e0f53b4f1cd7443d5daa69ebfe7cea97a0aa16cf9a3a7ae0f3c245a",
+      "source_total_nonnegative": 4378412.0,
+      "negative_bins_clipped": 83,
+      "raw_signed_total": 4335948.0,
+      "negative_ordinate_area_removed": 42464.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 3.1316,
+      "canonical_retained_fraction": 0.9999999999999999,
+      "canonical_lost_fraction": 1.1102230246251565e-16,
+      "excluded": false
+    },
+    {
+      "atom": "Ce_L",
+      "element": "Ce",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Ce_L.txt",
+      "source_sha256": "2d00cfcb25f7dc91e6a8aa636e601027a51186e091f021e41e69914adade956a",
+      "source_total_nonnegative": 8824652.0,
+      "negative_bins_clipped": 1,
+      "raw_signed_total": 8824629.0,
+      "negative_ordinate_area_removed": 23.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 4.8416,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Cl_K",
+      "element": "Cl",
+      "series": "K",
+      "source_file": "data/txrf-bruker-standards/raw/Cl_K.txt",
+      "source_sha256": "95bb1fda31c6c448508731118dade8ef62550d8261cc58332d3af1233287876e",
+      "source_total_nonnegative": 499443.0,
+      "negative_bins_clipped": 1,
+      "raw_signed_total": 499427.0,
+      "negative_ordinate_area_removed": 16.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 2.6216,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Co_K",
+      "element": "Co",
+      "series": "K",
+      "source_file": "data/txrf-bruker-standards/raw/Co_K.txt",
+      "source_sha256": "7b6d2cf8d72a4b793556c039e83207924d96cbca13e461295d066a38cc348720",
+      "source_total_nonnegative": 21652112.0,
+      "negative_bins_clipped": 15,
+      "raw_signed_total": 21652097.0,
+      "negative_ordinate_area_removed": 15.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 6.9316,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Cr_K",
+      "element": "Cr",
+      "series": "K",
+      "source_file": "data/txrf-bruker-standards/raw/Cr_K.txt",
+      "source_sha256": "947126bcbe3be97948c5fcbf3de6f8073acbcdead3b8d7f5d3667e2f686a4b70",
+      "source_total_nonnegative": 1274033.0,
+      "negative_bins_clipped": 0,
+      "raw_signed_total": 1274033.0,
+      "negative_ordinate_area_removed": -0.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 5.4116,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Cs_L",
+      "element": "Cs",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Cs_L.txt",
+      "source_sha256": "000e440f33d2a961a43b9b812f5e7e129bce048aa83d359bb856994c9ab22d62",
+      "source_total_nonnegative": 5358242.0,
+      "negative_bins_clipped": 1,
+      "raw_signed_total": 5358227.0,
+      "negative_ordinate_area_removed": 15.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 4.2816,
+      "canonical_retained_fraction": 0.9999999999999999,
+      "canonical_lost_fraction": 1.1102230246251565e-16,
+      "excluded": false
+    },
+    {
+      "atom": "Cu_K",
+      "element": "Cu",
+      "series": "K",
+      "source_file": "data/txrf-bruker-standards/raw/Cu_K.txt",
+      "source_sha256": "897788dae45f3c2597581592c57a64c11dbeb679d38d718120d9910d2ac451ec",
+      "source_total_nonnegative": 9215063.0,
+      "negative_bins_clipped": 1,
+      "raw_signed_total": 9215059.0,
+      "negative_ordinate_area_removed": 4.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 8.0416,
+      "canonical_retained_fraction": 1.0000000000000002,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Dy_L",
+      "element": "Dy",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Dy_L.txt",
+      "source_sha256": "bad78db53d5c3b1be40023cb0fdddbdb0c35963144893a483ce92eb503684d64",
+      "source_total_nonnegative": 4067607.0,
+      "negative_bins_clipped": 0,
+      "raw_signed_total": 4067607.0,
+      "negative_ordinate_area_removed": -0.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 6.4916,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Er_L",
+      "element": "Er",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Er_L.txt",
+      "source_sha256": "427696110921124c12986a6583f08055b2ee3d5667d1b6d7ecf9a6f65c52b743",
+      "source_total_nonnegative": 22088033.0,
+      "negative_bins_clipped": 0,
+      "raw_signed_total": 22088033.0,
+      "negative_ordinate_area_removed": -0.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 6.9416,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Eu_L",
+      "element": "Eu",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Eu_L.txt",
+      "source_sha256": "43f635b1379f8ddeded0f6ffde22e6ad369cea31cf720fa1ffe057b75c197c0d",
+      "source_total_nonnegative": 18128192.0,
+      "negative_bins_clipped": 1,
+      "raw_signed_total": 18128185.0,
+      "negative_ordinate_area_removed": 7.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 5.8416,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Fe_K",
+      "element": "Fe",
+      "series": "K",
+      "source_file": "data/txrf-bruker-standards/raw/Fe_K.txt",
+      "source_sha256": "ab4644d660b6ac6d76c8f12212e4ad51e47a0140418d4badf8d166b1ff844baf",
+      "source_total_nonnegative": 31717814.0,
+      "negative_bins_clipped": 20,
+      "raw_signed_total": 31717793.0,
+      "negative_ordinate_area_removed": 21.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 6.4016,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Ga_K",
+      "element": "Ga",
+      "series": "K",
+      "source_file": "data/txrf-bruker-standards/raw/Ga_K.txt",
+      "source_sha256": "544a095a533b4e7876ef021b218011ec727a3d5fa89106cec7f4034f3027bef1",
+      "source_total_nonnegative": 8567865.0,
+      "negative_bins_clipped": 1,
+      "raw_signed_total": 8567863.0,
+      "negative_ordinate_area_removed": 2.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 9.2416,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Gd_L",
+      "element": "Gd",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Gd_L.txt",
+      "source_sha256": "c582dccbfbe6c1d17ee8af3134f8cbc5d825f61e14330c16463c6dd32e273018",
+      "source_total_nonnegative": 13080376.0,
+      "negative_bins_clipped": 0,
+      "raw_signed_total": 13080376.0,
+      "negative_ordinate_area_removed": -0.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 6.0616,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Ge_K",
+      "element": "Ge",
+      "series": "K",
+      "source_file": "data/txrf-bruker-standards/raw/Ge_K.txt",
+      "source_sha256": "ef42451804aaacb6309426d41a5680717d5e8f7daebf4f6dd2be4f4dffcf890b",
+      "source_total_nonnegative": 453085.0,
+      "negative_bins_clipped": 1,
+      "raw_signed_total": 453084.0,
+      "negative_ordinate_area_removed": 1.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 9.8716,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Hf_L",
+      "element": "Hf",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Hf_L.txt",
+      "source_sha256": "60611de515f5bda54997fe23de1416224b428a6a49741c236f925386e0328f88",
+      "source_total_nonnegative": 6441427.0,
+      "negative_bins_clipped": 2,
+      "raw_signed_total": 6441423.0,
+      "negative_ordinate_area_removed": 4.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 7.8916,
+      "canonical_retained_fraction": 0.9999999999999999,
+      "canonical_lost_fraction": 1.1102230246251565e-16,
+      "excluded": false
+    },
+    {
+      "atom": "Hf_M",
+      "element": "Hf",
+      "series": "M",
+      "source_file": "data/txrf-bruker-standards/raw/Hf_M.txt",
+      "source_sha256": "79d2c7f8acefe6e676017767f6f753e5ec71135d77b3f3dece4c74d28985831d",
+      "source_total_nonnegative": 94450.0,
+      "negative_bins_clipped": 0,
+      "raw_signed_total": 94450.0,
+      "negative_ordinate_area_removed": -0.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 1.6816,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Hg_L",
+      "element": "Hg",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Hg_L.txt",
+      "source_sha256": "2fcdc6691d429b7a17e7177195b5652bd54e41b10911b85a98002c119f35eff2",
+      "source_total_nonnegative": 6653616.0,
+      "negative_bins_clipped": 1,
+      "raw_signed_total": 6653610.0,
+      "negative_ordinate_area_removed": 6.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 9.9816,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Hg_M",
+      "element": "Hg",
+      "series": "M",
+      "source_file": "data/txrf-bruker-standards/raw/Hg_M.txt",
+      "source_sha256": "f94f8b0ef88a40b1c66bfd7517a44fce9b012b6508a8f3d58fddc011fa371075",
+      "source_total_nonnegative": 373428.0,
+      "negative_bins_clipped": 1,
+      "raw_signed_total": 373384.0,
+      "negative_ordinate_area_removed": 44.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 2.2516,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Ho_L",
+      "element": "Ho",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Ho_L.txt",
+      "source_sha256": "1c515acd60c4f5532c176ac085db1a528991134ea40004bf6f1fe0a917289ade",
+      "source_total_nonnegative": 1587551.0,
+      "negative_bins_clipped": 0,
+      "raw_signed_total": 1587551.0,
+      "negative_ordinate_area_removed": -0.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 6.7216,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "I_L",
+      "element": "I",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/I_L.txt",
+      "source_sha256": "4c1728d33fc47e7c1d7338c88aede8c0fa5a456b14b7509ed4a9d1acfc881726",
+      "source_total_nonnegative": 232994.0,
+      "negative_bins_clipped": 1,
+      "raw_signed_total": 232980.0,
+      "negative_ordinate_area_removed": 14.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 3.9316,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "In_L",
+      "element": "In",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/In_L.txt",
+      "source_sha256": "9b7fde9e51a5a75f971249111a4a322d2ca75aa02f74e104b5259f0a63b0cb6d",
+      "source_total_nonnegative": 2229840.0,
+      "negative_bins_clipped": 54,
+      "raw_signed_total": 2211576.0,
+      "negative_ordinate_area_removed": 18264.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 3.2916,
+      "canonical_retained_fraction": 0.9999999999999999,
+      "canonical_lost_fraction": 1.1102230246251565e-16,
+      "excluded": false
+    },
+    {
+      "atom": "Ir_L",
+      "element": "Ir",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Ir_L.txt",
+      "source_sha256": "7abab22e4220c39581c7ec67689cd1e480b7a623684ee84462d5a482f7f09aff",
+      "source_total_nonnegative": 10002363.0,
+      "negative_bins_clipped": 0,
+      "raw_signed_total": 10002363.0,
+      "negative_ordinate_area_removed": -0.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 9.1716,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Ir_M",
+      "element": "Ir",
+      "series": "M",
+      "source_file": "data/txrf-bruker-standards/raw/Ir_M.txt",
+      "source_sha256": "2b0a377c366dbce6e9c51c06b7d5567e24b5d1734d5ab690835704eeb62723a2",
+      "source_total_nonnegative": 283512.0,
+      "negative_bins_clipped": 23,
+      "raw_signed_total": 281449.0,
+      "negative_ordinate_area_removed": 2063.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 2.0216,
+      "canonical_retained_fraction": 0.9999999999999999,
+      "canonical_lost_fraction": 1.1102230246251565e-16,
+      "excluded": false
+    },
+    {
+      "atom": "K_K",
+      "element": "K",
+      "series": "K",
+      "source_file": "data/txrf-bruker-standards/raw/K_K.txt",
+      "source_sha256": "44e8f837dbc890eb029b5367c044c17cfb24b029327381c9c97a560b87121f7b",
+      "source_total_nonnegative": 3100926.0,
+      "negative_bins_clipped": 54,
+      "raw_signed_total": 3071998.0,
+      "negative_ordinate_area_removed": 28928.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 3.3116,
+      "canonical_retained_fraction": 0.9999999999999998,
+      "canonical_lost_fraction": 2.220446049250313e-16,
+      "excluded": false
+    },
+    {
+      "atom": "La_L",
+      "element": "La",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/La_L.txt",
+      "source_sha256": "97fa7c4651231d781d75a53544b22ebfbb8d5a8e12bcd989f3def2da03f31e0c",
+      "source_total_nonnegative": 4131513.0,
+      "negative_bins_clipped": 0,
+      "raw_signed_total": 4131513.0,
+      "negative_ordinate_area_removed": -0.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 4.6516,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Lu_L",
+      "element": "Lu",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Lu_L.txt",
+      "source_sha256": "74e5353d6308c22528c7dc4951f712e6f2cfc7cd1c47745e61e199f11b31fe2e",
+      "source_total_nonnegative": 46184795.0,
+      "negative_bins_clipped": 0,
+      "raw_signed_total": 46184795.0,
+      "negative_ordinate_area_removed": -0.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 7.6516,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Mg_K",
+      "element": "Mg",
+      "series": "K",
+      "source_file": "data/txrf-bruker-standards/raw/Mg_K.txt",
+      "source_sha256": "1aad9c28e10bd51dfa102f4d6a9f306f1c74b5cae15c95534330ef43a4ef0c0b",
+      "source_total_nonnegative": 276637.0,
+      "negative_bins_clipped": 0,
+      "raw_signed_total": 276637.0,
+      "negative_ordinate_area_removed": -0.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 1.2516,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Mn_K",
+      "element": "Mn",
+      "series": "K",
+      "source_file": "data/txrf-bruker-standards/raw/Mn_K.txt",
+      "source_sha256": "c937db737c1457249a03e65e68c569c60007b719f39b63331d1c82c62869b82d",
+      "source_total_nonnegative": 15771872.0,
+      "negative_bins_clipped": 12,
+      "raw_signed_total": 15771847.0,
+      "negative_ordinate_area_removed": 25.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 5.9016,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Mo_K",
+      "element": "Mo",
+      "series": "K",
+      "source_file": "data/txrf-bruker-standards/raw/Mo_K.txt",
+      "source_sha256": "88ca762235518575c006b9a89a6e8aa3993c5815acdd1d97a968316001101215",
+      "source_total_nonnegative": 4328087.0,
+      "negative_bins_clipped": 4,
+      "raw_signed_total": 4328061.0,
+      "negative_ordinate_area_removed": 26.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 17.4416,
+      "canonical_retained_fraction": 0.9999999999999999,
+      "canonical_lost_fraction": 1.1102230246251565e-16,
+      "excluded": false
+    },
+    {
+      "atom": "Mo_L",
+      "element": "Mo",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Mo_L.txt",
+      "source_sha256": "7176b18ba41997a0da32658c224d7d5706d83afca2507bd41be61b00f7addf66",
+      "source_total_nonnegative": 6955454.0,
+      "negative_bins_clipped": 1,
+      "raw_signed_total": 6955438.0,
+      "negative_ordinate_area_removed": 16.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 2.3016,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Nb_L",
+      "element": "Nb",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Nb_L.txt",
+      "source_sha256": "6adc1e8c47c4e73bc03de0e0453c313c6017681c4c9269b99a068b4375a9276f",
+      "source_total_nonnegative": 869577.0,
+      "negative_bins_clipped": 7,
+      "raw_signed_total": 869422.0,
+      "negative_ordinate_area_removed": 155.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 2.1716,
+      "canonical_retained_fraction": 1.0000000000000002,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Nd_L",
+      "element": "Nd",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Nd_L.txt",
+      "source_sha256": "8264973766945eed70631ff1953d67a09fee5845929b0db4b906a868fcd42a2a",
+      "source_total_nonnegative": 9940076.0,
+      "negative_bins_clipped": 1,
+      "raw_signed_total": 9940067.0,
+      "negative_ordinate_area_removed": 9.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 5.2316,
+      "canonical_retained_fraction": 0.9999999999999998,
+      "canonical_lost_fraction": 2.220446049250313e-16,
+      "excluded": false
+    },
+    {
+      "atom": "Ni_K",
+      "element": "Ni",
+      "series": "K",
+      "source_file": "data/txrf-bruker-standards/raw/Ni_K.txt",
+      "source_sha256": "46280129c52505549925da6b3cd19ff16a551708dee6a25ba51e7ecec4a46fbd",
+      "source_total_nonnegative": 4406805.0,
+      "negative_bins_clipped": 0,
+      "raw_signed_total": 4406805.0,
+      "negative_ordinate_area_removed": -0.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 7.4716,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Os_L",
+      "element": "Os",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Os_L.txt",
+      "source_sha256": "6a7a79eabf163608493d651f7dc45ec0bc19841eb1e3fd8385a734ac94d8e487",
+      "source_total_nonnegative": 12827216.0,
+      "negative_bins_clipped": 2,
+      "raw_signed_total": 12827210.0,
+      "negative_ordinate_area_removed": 6.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 8.9016,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Os_M",
+      "element": "Os",
+      "series": "M",
+      "source_file": "data/txrf-bruker-standards/raw/Os_M.txt",
+      "source_sha256": "aa60e37abfb50d38999629f5fa9eff6942031e75fd42f7e7d3656d103879f2f9",
+      "source_total_nonnegative": 412494.0,
+      "negative_bins_clipped": 16,
+      "raw_signed_total": 411505.0,
+      "negative_ordinate_area_removed": 989.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 1.9516,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "P_K",
+      "element": "P",
+      "series": "K",
+      "source_file": "data/txrf-bruker-standards/raw/P_K.txt",
+      "source_sha256": "0459992f38ba9e9bf0de64b17a2d4b36f2309882349dc6a54bb540f168e7ac59",
+      "source_total_nonnegative": 291898.0,
+      "negative_bins_clipped": 8,
+      "raw_signed_total": 289899.0,
+      "negative_ordinate_area_removed": 1999.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 2.0116,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Pb_L",
+      "element": "Pb",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Pb_L.txt",
+      "source_sha256": "aa6e11f12027ea7663ab09e4793dfc31f63b06aca5149b06feee453184eead60",
+      "source_total_nonnegative": 41008306.0,
+      "negative_bins_clipped": 0,
+      "raw_signed_total": 41008306.0,
+      "negative_ordinate_area_removed": -0.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 10.5416,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Pb_M",
+      "element": "Pb",
+      "series": "M",
+      "source_file": "data/txrf-bruker-standards/raw/Pb_M.txt",
+      "source_sha256": "be95bd7e6ebc4bdeee34959ee92de951bca3ec9b41fcec8e02da0090b9a252b5",
+      "source_total_nonnegative": 1998593.0,
+      "negative_bins_clipped": 45,
+      "raw_signed_total": 1998112.0,
+      "negative_ordinate_area_removed": 481.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 2.3916,
+      "canonical_retained_fraction": 1.0000000000000002,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Pd_L",
+      "element": "Pd",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Pd_L.txt",
+      "source_sha256": "2c671deb80e197f3c1de0b2eed273f734d5fb37d1ddcf885d1ad43bceba43433",
+      "source_total_nonnegative": 1872009.0,
+      "negative_bins_clipped": 1,
+      "raw_signed_total": 1867037.0,
+      "negative_ordinate_area_removed": 4972.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 2.8416,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Pr_L",
+      "element": "Pr",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Pr_L.txt",
+      "source_sha256": "8bb3449604a4b74181b0ad8ee13682ea4105777830716ec128dc26bc6444e683",
+      "source_total_nonnegative": 4447747.0,
+      "negative_bins_clipped": 0,
+      "raw_signed_total": 4447747.0,
+      "negative_ordinate_area_removed": -0.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 5.0316,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Pt_L",
+      "element": "Pt",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Pt_L.txt",
+      "source_sha256": "76f719674f77a5f0b488b1ca9ca10c0b34dcf23fe43310af3d383543d5fc417b",
+      "source_total_nonnegative": 8629759.0,
+      "negative_bins_clipped": 2,
+      "raw_signed_total": 8629725.0,
+      "negative_ordinate_area_removed": 34.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 9.4416,
+      "canonical_retained_fraction": 0.9999999999999999,
+      "canonical_lost_fraction": 1.1102230246251565e-16,
+      "excluded": false
+    },
+    {
+      "atom": "Pt_M",
+      "element": "Pt",
+      "series": "M",
+      "source_file": "data/txrf-bruker-standards/raw/Pt_M.txt",
+      "source_sha256": "651162e0c10ddd7d470c5d2133099031b518105176fd082ae2d8abb9eacadfc0",
+      "source_total_nonnegative": 422509.0,
+      "negative_bins_clipped": 16,
+      "raw_signed_total": 419836.0,
+      "negative_ordinate_area_removed": 2673.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 2.1016,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Rb_K",
+      "element": "Rb",
+      "series": "K",
+      "source_file": "data/txrf-bruker-standards/raw/Rb_K.txt",
+      "source_sha256": "7f8e4e8857e16248c205f1642ebd099ab30fb9c5cdd199b595b532bea8d185e4",
+      "source_total_nonnegative": 17937660.0,
+      "negative_bins_clipped": 0,
+      "raw_signed_total": 17937660.0,
+      "negative_ordinate_area_removed": -0.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 13.3716,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Rb_L",
+      "element": "Rb",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Rb_L.txt",
+      "source_sha256": "94b0f31c6ab1aa32327cb0a3d4086b18d772fb55f8ff13006cb67c8f8aea2e5d",
+      "source_total_nonnegative": 100679.0,
+      "negative_bins_clipped": 0,
+      "raw_signed_total": 100679.0,
+      "negative_ordinate_area_removed": -0.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 1.7316,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Re_L",
+      "element": "Re",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Re_L.txt",
+      "source_sha256": "13375427f7fd853bf4dd100e90043de2f1d7956cfce72aa8be52099feff3c908",
+      "source_total_nonnegative": 12387033.0,
+      "negative_bins_clipped": 0,
+      "raw_signed_total": 12387033.0,
+      "negative_ordinate_area_removed": -0.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 8.6516,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Re_M",
+      "element": "Re",
+      "series": "M",
+      "source_file": "data/txrf-bruker-standards/raw/Re_M.txt",
+      "source_sha256": "cda2739c5ef69313bae6a65971572c7a0bea4d5ba51664c1fd530550fed94292",
+      "source_total_nonnegative": 349038.0,
+      "negative_bins_clipped": 16,
+      "raw_signed_total": 348879.0,
+      "negative_ordinate_area_removed": 159.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 1.8816,
+      "canonical_retained_fraction": 0.9999999999999999,
+      "canonical_lost_fraction": 1.1102230246251565e-16,
+      "excluded": false
+    },
+    {
+      "atom": "Rh_L",
+      "element": "Rh",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Rh_L.txt",
+      "source_sha256": "9e71e0a19e8b045ed88960b121531a0df1ed37b8389af9b54f4b286d13840f28",
+      "source_total_nonnegative": 3571572.0,
+      "negative_bins_clipped": 61,
+      "raw_signed_total": 3561883.0,
+      "negative_ordinate_area_removed": 9689.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 2.6316,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": true
+    },
+    {
+      "atom": "Ru_L",
+      "element": "Ru",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Ru_L.txt",
+      "source_sha256": "7b78d72895c5c404381c9034de15c11280d5952b27dc21d65a6488c17b30c2b1",
+      "source_total_nonnegative": 4842358.0,
+      "negative_bins_clipped": 54,
+      "raw_signed_total": 4835730.0,
+      "negative_ordinate_area_removed": 6628.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 2.6116,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": true
+    },
+    {
+      "atom": "S_K",
+      "element": "S",
+      "series": "K",
+      "source_file": "data/txrf-bruker-standards/raw/S_K.txt",
+      "source_sha256": "7f7a580d9f548cc6aaeeee63531f9fd43584cec34be468d60838b5d05b91bb58",
+      "source_total_nonnegative": 230981.0,
+      "negative_bins_clipped": 1,
+      "raw_signed_total": 230980.0,
+      "negative_ordinate_area_removed": 1.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 2.3116,
+      "canonical_retained_fraction": 0.9999999999999999,
+      "canonical_lost_fraction": 1.1102230246251565e-16,
+      "excluded": false
+    },
+    {
+      "atom": "Sb_L",
+      "element": "Sb",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Sb_L.txt",
+      "source_sha256": "c243c5dc84305849fae29fc6252b728bfd8bd5cfcdd8c5dd5b6f40a88cce8c23",
+      "source_total_nonnegative": 5890251.0,
+      "negative_bins_clipped": 50,
+      "raw_signed_total": 5882686.0,
+      "negative_ordinate_area_removed": 7565.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 3.6016,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Sc_K",
+      "element": "Sc",
+      "series": "K",
+      "source_file": "data/txrf-bruker-standards/raw/Sc_K.txt",
+      "source_sha256": "8376b60cc7f5d8f789217807e9dfae25f90b5c28df45e521b702a9f8bde975f1",
+      "source_total_nonnegative": 1674185.0,
+      "negative_bins_clipped": 1,
+      "raw_signed_total": 1674142.0,
+      "negative_ordinate_area_removed": 43.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 4.0916,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Se_K",
+      "element": "Se",
+      "series": "K",
+      "source_file": "data/txrf-bruker-standards/raw/Se_K.txt",
+      "source_sha256": "f382094dc08e74c4bd5005dd0e7b2e5e8220e1f6cb588be0c01bc0b0f47cc6d6",
+      "source_total_nonnegative": 1577822.0,
+      "negative_bins_clipped": 0,
+      "raw_signed_total": 1577822.0,
+      "negative_ordinate_area_removed": -0.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 11.2016,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Se_L",
+      "element": "Se",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Se_L.txt",
+      "source_sha256": "5f49097e9b09c91402b30c899b9a4f599ee39405c802191b0e9419fbcf9716ea",
+      "source_total_nonnegative": 5970.0,
+      "negative_bins_clipped": 0,
+      "raw_signed_total": 5970.0,
+      "negative_ordinate_area_removed": -0.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 1.4116,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Si_K",
+      "element": "Si",
+      "series": "K",
+      "source_file": "data/txrf-bruker-standards/raw/Si_K.txt",
+      "source_sha256": "034a5d17ab6cd4e0cd320740ab83d8d802825915ae41db064ad7553fa626884c",
+      "source_total_nonnegative": 1627502.0,
+      "negative_bins_clipped": 2,
+      "raw_signed_total": 1627464.0,
+      "negative_ordinate_area_removed": 38.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 1.7416,
+      "canonical_retained_fraction": 0.9999999999999999,
+      "canonical_lost_fraction": 1.1102230246251565e-16,
+      "excluded": false
+    },
+    {
+      "atom": "Sm_L",
+      "element": "Sm",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Sm_L.txt",
+      "source_sha256": "44711c9bb186cce6f372b8dd85e4fe2416252819e8acc550dc833855e4d84537",
+      "source_total_nonnegative": 32961829.0,
+      "negative_bins_clipped": 0,
+      "raw_signed_total": 32961829.0,
+      "negative_ordinate_area_removed": -0.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 5.6316,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Sn_L",
+      "element": "Sn",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Sn_L.txt",
+      "source_sha256": "cec12b8c02d2f5be6f3932edb9330d1f60e0ef2aed60eb26d0e2c261963edbfa",
+      "source_total_nonnegative": 4482545.0,
+      "negative_bins_clipped": 68,
+      "raw_signed_total": 4461796.0,
+      "negative_ordinate_area_removed": 20749.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 3.4416,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Sr_K",
+      "element": "Sr",
+      "series": "K",
+      "source_file": "data/txrf-bruker-standards/raw/Sr_K.txt",
+      "source_sha256": "e108cf04febbca8a7898e1eb183cfafa9c3c9ee4445e7849499b3afd627f5db7",
+      "source_total_nonnegative": 20557801.0,
+      "negative_bins_clipped": 0,
+      "raw_signed_total": 20557801.0,
+      "negative_ordinate_area_removed": -0.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 14.1316,
+      "canonical_retained_fraction": 0.9999999999999999,
+      "canonical_lost_fraction": 1.1102230246251565e-16,
+      "excluded": false
+    },
+    {
+      "atom": "Sr_L",
+      "element": "Sr",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Sr_L.txt",
+      "source_sha256": "250b29809bd55be01ece0570fca0c0c78143f8cd29f6b0a40af0d5b9b2ed930d",
+      "source_total_nonnegative": 298124.0,
+      "negative_bins_clipped": 10,
+      "raw_signed_total": 297955.0,
+      "negative_ordinate_area_removed": 169.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 1.8416,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Ta_L",
+      "element": "Ta",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Ta_L.txt",
+      "source_sha256": "d06054f6fd9ecb320856dea08cae44b181d9fb88754e2f5ff593d8a0c6b3e4e1",
+      "source_total_nonnegative": 7531850.0,
+      "negative_bins_clipped": 2,
+      "raw_signed_total": 7531840.0,
+      "negative_ordinate_area_removed": 10.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 8.1416,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Ta_M",
+      "element": "Ta",
+      "series": "M",
+      "source_file": "data/txrf-bruker-standards/raw/Ta_M.txt",
+      "source_sha256": "2645c56a912dec4ff46c5681b1aadafd7032da592b6805113ee1eea60e51da5e",
+      "source_total_nonnegative": 142046.0,
+      "negative_bins_clipped": 6,
+      "raw_signed_total": 142005.0,
+      "negative_ordinate_area_removed": 41.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 1.7516,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Tb_L",
+      "element": "Tb",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Tb_L.txt",
+      "source_sha256": "e9e0aadfe6b75115fac7b804f9f299163eb30e141de0ae0ce7bf9efc71bbff16",
+      "source_total_nonnegative": 18769666.0,
+      "negative_bins_clipped": 0,
+      "raw_signed_total": 18769666.0,
+      "negative_ordinate_area_removed": -0.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 6.2716,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Te_L",
+      "element": "Te",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Te_L.txt",
+      "source_sha256": "3377498fdc1e5f4741ea49947c74fea93c9b120e050e3a377d6c23320e7196dc",
+      "source_total_nonnegative": 6020984.0,
+      "negative_bins_clipped": 34,
+      "raw_signed_total": 6020061.0,
+      "negative_ordinate_area_removed": 923.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 3.7716,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Th_L",
+      "element": "Th",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Th_L.txt",
+      "source_sha256": "94bd80e3dadff6b058340d9c4f1dd16c819ac841365856612dd9655b19c73145",
+      "source_total_nonnegative": 20797664.0,
+      "negative_bins_clipped": 2,
+      "raw_signed_total": 20797274.0,
+      "negative_ordinate_area_removed": 390.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 12.9616,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Th_M",
+      "element": "Th",
+      "series": "M",
+      "source_file": "data/txrf-bruker-standards/raw/Th_M.txt",
+      "source_sha256": "8dcf05109beb301931e4c401e62f5d599aa2397449f7c3b5fff51b2edd5e2707",
+      "source_total_nonnegative": 2322356.0,
+      "negative_bins_clipped": 77,
+      "raw_signed_total": 2298681.0,
+      "negative_ordinate_area_removed": 23675.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 3.0116,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Ti_K",
+      "element": "Ti",
+      "series": "K",
+      "source_file": "data/txrf-bruker-standards/raw/Ti_K.txt",
+      "source_sha256": "acdcdbf6888e6078d357b7a6556617e4e29e39fbcf48740c5f57b80c4e195119",
+      "source_total_nonnegative": 3741887.0,
+      "negative_bins_clipped": 0,
+      "raw_signed_total": 3741887.0,
+      "negative_ordinate_area_removed": -0.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 4.5116,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Tl_L",
+      "element": "Tl",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Tl_L.txt",
+      "source_sha256": "643c0678c327b6735b7dc132c7c67b36bfbef6c54da08d2911090af40f94d129",
+      "source_total_nonnegative": 14473278.0,
+      "negative_bins_clipped": 4,
+      "raw_signed_total": 14472888.0,
+      "negative_ordinate_area_removed": 390.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 10.2616,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Tl_M",
+      "element": "Tl",
+      "series": "M",
+      "source_file": "data/txrf-bruker-standards/raw/Tl_M.txt",
+      "source_sha256": "10d3604b519e39de07f54a1945b7d5e97abbce3b86e196f86485383c0c37c863",
+      "source_total_nonnegative": 643756.0,
+      "negative_bins_clipped": 37,
+      "raw_signed_total": 643530.0,
+      "negative_ordinate_area_removed": 226.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 2.3216,
+      "canonical_retained_fraction": 0.9999999999999999,
+      "canonical_lost_fraction": 1.1102230246251565e-16,
+      "excluded": false
+    },
+    {
+      "atom": "Tm_L",
+      "element": "Tm",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Tm_L.txt",
+      "source_sha256": "51a021cf1804a1de0187777f6b9435fa6db4277600177a3a5141851ccdbbc542",
+      "source_total_nonnegative": 28089204.0,
+      "negative_bins_clipped": 1,
+      "raw_signed_total": 28089192.0,
+      "negative_ordinate_area_removed": 12.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 7.1816,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "U_L",
+      "element": "U",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/U_L.txt",
+      "source_sha256": "dd7b0cb3187bc369a8dfe45975197f3f9e6195b44855de1304a6c00a3ea91597",
+      "source_total_nonnegative": 14577582.0,
+      "negative_bins_clipped": 1,
+      "raw_signed_total": 14577135.0,
+      "negative_ordinate_area_removed": 447.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 13.6016,
+      "canonical_retained_fraction": 0.9999999999999999,
+      "canonical_lost_fraction": 1.1102230246251565e-16,
+      "excluded": false
+    },
+    {
+      "atom": "U_M",
+      "element": "U",
+      "series": "M",
+      "source_file": "data/txrf-bruker-standards/raw/U_M.txt",
+      "source_sha256": "e49ab1e9ccef915d7f4cb0087abd22e18eec9f3588e80e6137ca800896feb263",
+      "source_total_nonnegative": 2390143.0,
+      "negative_bins_clipped": 74,
+      "raw_signed_total": 2368109.0,
+      "negative_ordinate_area_removed": 22034.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 3.1816,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "V_K",
+      "element": "V",
+      "series": "K",
+      "source_file": "data/txrf-bruker-standards/raw/V_K.txt",
+      "source_sha256": "871e540859008f2bb71cf95aaa7e8f5e6cb957324efc642251e3d8a8783b094a",
+      "source_total_nonnegative": 2161257.0,
+      "negative_bins_clipped": 1,
+      "raw_signed_total": 2161244.0,
+      "negative_ordinate_area_removed": 13.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 4.9516,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "W_L",
+      "element": "W",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/W_L.txt",
+      "source_sha256": "721ac2180b8f0c0eccfc50a6e96ade508bf706de92ee53d9de6807cabdb2dde2",
+      "source_total_nonnegative": 22507004.0,
+      "negative_bins_clipped": 2,
+      "raw_signed_total": 22506990.0,
+      "negative_ordinate_area_removed": 14.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 8.3916,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "W_M",
+      "element": "W",
+      "series": "M",
+      "source_file": "data/txrf-bruker-standards/raw/W_M.txt",
+      "source_sha256": "e999ce171480468ca0107d152fb31b2ab8d77964e48dd63ac81f18e2f4dde6a9",
+      "source_total_nonnegative": 408224.0,
+      "negative_bins_clipped": 10,
+      "raw_signed_total": 408030.0,
+      "negative_ordinate_area_removed": 194.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 1.8016,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Y_K",
+      "element": "Y",
+      "series": "K",
+      "source_file": "data/txrf-bruker-standards/raw/Y_K.txt",
+      "source_sha256": "6a5b3f4f14dc26c226c814952b4fdce10c53270c14fc9f43606275ef1812c377",
+      "source_total_nonnegative": 19847147.0,
+      "negative_bins_clipped": 0,
+      "raw_signed_total": 19847147.0,
+      "negative_ordinate_area_removed": -0.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 14.9216,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Y_L",
+      "element": "Y",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Y_L.txt",
+      "source_sha256": "8f87b3fbe59d5a4f228eb7ac45b0f6bc83c511e238038b6fc3ed3e24e43adb84",
+      "source_total_nonnegative": 190451.0,
+      "negative_bins_clipped": 10,
+      "raw_signed_total": 189862.0,
+      "negative_ordinate_area_removed": 589.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 1.9516,
+      "canonical_retained_fraction": 0.9999999999999999,
+      "canonical_lost_fraction": 1.1102230246251565e-16,
+      "excluded": false
+    },
+    {
+      "atom": "Yb_L",
+      "element": "Yb",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Yb_L.txt",
+      "source_sha256": "7ea63246d63acff9aad9614b60a63a9989f09e3985e8465a19850d7d7abcd86f",
+      "source_total_nonnegative": 30205199.0,
+      "negative_bins_clipped": 0,
+      "raw_signed_total": 30205199.0,
+      "negative_ordinate_area_removed": -0.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 7.4116,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Zn_K",
+      "element": "Zn",
+      "series": "K",
+      "source_file": "data/txrf-bruker-standards/raw/Zn_K.txt",
+      "source_sha256": "593f1c2e5b04f1685f2f9245b4e4ec61a8096804291ac2a89381b162d1895683",
+      "source_total_nonnegative": 2936741.0,
+      "negative_bins_clipped": 0,
+      "raw_signed_total": 2936741.0,
+      "negative_ordinate_area_removed": -0.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 8.6316,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    },
+    {
+      "atom": "Zr_L",
+      "element": "Zr",
+      "series": "L",
+      "source_file": "data/txrf-bruker-standards/raw/Zr_L.txt",
+      "source_sha256": "9871d163f8db093024c2669bc7c6f66c5e2ea3e4fa58d283dae55f4e54d4cb65",
+      "source_total_nonnegative": 197262.0,
+      "negative_bins_clipped": 10,
+      "raw_signed_total": 195889.0,
+      "negative_ordinate_area_removed": 1373.0,
+      "native_grid": {
+        "n_bins": 4096,
+        "first_center_keV": -0.9584,
+        "last_center_keV": 39.9916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.9634,
+        "last_edge_keV": 39.9966,
+        "sha256_float64_le": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74"
+      },
+      "strongest_bin_energy_keV": 2.0516,
+      "canonical_retained_fraction": 1.0,
+      "canonical_lost_fraction": 0.0,
+      "excluded": false
+    }
+  ],
+  "physical_exclusions": [
+    {
+      "atom": "Rh_L",
+      "element": "Rh",
+      "reason": "measured series is dominated by a Cl-K-like feature; reliable series identity is unavailable",
+      "task_evidence": "cse7752_agent_brief/materials/FINDINGS.md, D4a",
+      "strongest_measured_bin_keV": 2.6316,
+      "cl_K_cosine_1p5_to_14p5_keV": 0.9290980344312667,
+      "expected_line_energy_source": {
+        "package": "xraylib",
+        "version": "4.3.0",
+        "function": "LineEnergy",
+        "line": "La1",
+        "energy_keV": 2.6968
+      },
+      "interpretation": "unusable reference; not evidence that this element is absent from a sample"
+    },
+    {
+      "atom": "Ru_L",
+      "element": "Ru",
+      "reason": "measured series is dominated by a Cl-K-like feature; reliable series identity is unavailable",
+      "task_evidence": "cse7752_agent_brief/materials/FINDINGS.md, D4a",
+      "strongest_measured_bin_keV": 2.6116,
+      "cl_K_cosine_1p5_to_14p5_keV": 0.9595417428712505,
+      "expected_line_energy_source": {
+        "package": "xraylib",
+        "version": "4.3.0",
+        "function": "LineEnergy",
+        "line": "La1",
+        "energy_keV": 2.5585
+      },
+      "interpretation": "unusable reference; not evidence that this element is absent from a sample"
+    }
+  ],
+  "min_observable_area": 0.05,
+  "target_visibility": [
+    {
+      "reference_csv": "data/txrf-bruker-standards/txrf_std_data.csv",
+      "reference_csv_sha256": "f656729429d5403b2843cc8001cc2ae436f112b84ad56fb302dbac802dc914f8",
+      "energy_grid": {
+        "n_bins": 1596,
+        "first_center_keV": -0.96,
+        "last_center_keV": 14.99,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": -0.965,
+        "last_edge_keV": 14.995000000000001,
+        "sha256_float64_le": "4563f210638d71b07a3c368c00744b993115ed0e70f35a07cbae1c463d16d8f0"
+      },
+      "atoms": [
+        {
+          "atom": "Ag_L",
+          "element": "Ag",
+          "retained_fraction": 0.9999999999999999,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Al_K",
+          "element": "Al",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ar_K",
+          "element": "Ar",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "As_K",
+          "element": "As",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "As_L",
+          "element": "As",
+          "retained_fraction": 0.9999999999999999,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Au_L",
+          "element": "Au",
+          "retained_fraction": 0.9999999999999981,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Au_M",
+          "element": "Au",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ba_L",
+          "element": "Ba",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Bi_L",
+          "element": "Bi",
+          "retained_fraction": 0.9364466942696146,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Bi_M",
+          "element": "Bi",
+          "retained_fraction": 0.9999999999999999,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Br_K",
+          "element": "Br",
+          "retained_fraction": 0.9999999999999998,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Br_L",
+          "element": "Br",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ca_K",
+          "element": "Ca",
+          "retained_fraction": 1.0000000000000004,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Cd_L",
+          "element": "Cd",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ce_L",
+          "element": "Ce",
+          "retained_fraction": 0.9999999999999996,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Cl_K",
+          "element": "Cl",
+          "retained_fraction": 1.0000000000000004,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Co_K",
+          "element": "Co",
+          "retained_fraction": 0.9999999999999996,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Cr_K",
+          "element": "Cr",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Cs_L",
+          "element": "Cs",
+          "retained_fraction": 1.0000000000000007,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Cu_K",
+          "element": "Cu",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Dy_L",
+          "element": "Dy",
+          "retained_fraction": 1.0000000000000009,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Er_L",
+          "element": "Er",
+          "retained_fraction": 0.9999999999999997,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Eu_L",
+          "element": "Eu",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Fe_K",
+          "element": "Fe",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ga_K",
+          "element": "Ga",
+          "retained_fraction": 1.0000000000000004,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Gd_L",
+          "element": "Gd",
+          "retained_fraction": 0.9999999999999999,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ge_K",
+          "element": "Ge",
+          "retained_fraction": 0.9999999999999998,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Hf_L",
+          "element": "Hf",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Hf_M",
+          "element": "Hf",
+          "retained_fraction": 0.9999999999999996,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Hg_L",
+          "element": "Hg",
+          "retained_fraction": 1.0000000000000004,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Hg_M",
+          "element": "Hg",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ho_L",
+          "element": "Ho",
+          "retained_fraction": 0.9999999999999986,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "I_L",
+          "element": "I",
+          "retained_fraction": 0.9999999999999992,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "In_L",
+          "element": "In",
+          "retained_fraction": 1.0000000000000004,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ir_L",
+          "element": "Ir",
+          "retained_fraction": 1.0000000000000013,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ir_M",
+          "element": "Ir",
+          "retained_fraction": 0.9999999999999998,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "K_K",
+          "element": "K",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "La_L",
+          "element": "La",
+          "retained_fraction": 0.9999999999999997,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Lu_L",
+          "element": "Lu",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Mg_K",
+          "element": "Mg",
+          "retained_fraction": 0.9999999999999999,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Mn_K",
+          "element": "Mn",
+          "retained_fraction": 1.0000000000000007,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Mo_K",
+          "element": "Mo",
+          "retained_fraction": 0.0021196708846194737,
+          "excluded_for_grid": true,
+          "reason": "below minimum visible fraction"
+        },
+        {
+          "atom": "Mo_L",
+          "element": "Mo",
+          "retained_fraction": 1.0000000000000004,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Nb_L",
+          "element": "Nb",
+          "retained_fraction": 0.9999999999999999,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Nd_L",
+          "element": "Nd",
+          "retained_fraction": 1.0000000000000009,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ni_K",
+          "element": "Ni",
+          "retained_fraction": 0.9999999999999992,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Os_L",
+          "element": "Os",
+          "retained_fraction": 0.9999999999999996,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Os_M",
+          "element": "Os",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "P_K",
+          "element": "P",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Pb_L",
+          "element": "Pb",
+          "retained_fraction": 0.984172554701479,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Pb_M",
+          "element": "Pb",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Pd_L",
+          "element": "Pd",
+          "retained_fraction": 0.9999999999999996,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Pr_L",
+          "element": "Pr",
+          "retained_fraction": 1.0000000000000004,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Pt_L",
+          "element": "Pt",
+          "retained_fraction": 1.000000000000001,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Pt_M",
+          "element": "Pt",
+          "retained_fraction": 0.9999999999999999,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Rb_K",
+          "element": "Rb",
+          "retained_fraction": 0.9537450971865905,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Rb_L",
+          "element": "Rb",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Re_L",
+          "element": "Re",
+          "retained_fraction": 0.9999999999999998,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Re_M",
+          "element": "Re",
+          "retained_fraction": 0.9999999999999999,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "S_K",
+          "element": "S",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Sb_L",
+          "element": "Sb",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Sc_K",
+          "element": "Sc",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Se_K",
+          "element": "Se",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Se_L",
+          "element": "Se",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Si_K",
+          "element": "Si",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Sm_L",
+          "element": "Sm",
+          "retained_fraction": 0.9999999999999999,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Sn_L",
+          "element": "Sn",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Sr_K",
+          "element": "Sr",
+          "retained_fraction": 0.8675628118007368,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Sr_L",
+          "element": "Sr",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ta_L",
+          "element": "Ta",
+          "retained_fraction": 1.0000000000000007,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ta_M",
+          "element": "Ta",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Tb_L",
+          "element": "Tb",
+          "retained_fraction": 0.9999999999999999,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Te_L",
+          "element": "Te",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Th_L",
+          "element": "Th",
+          "retained_fraction": 0.8364486511562066,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Th_M",
+          "element": "Th",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ti_K",
+          "element": "Ti",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Tl_L",
+          "element": "Tl",
+          "retained_fraction": 0.9994424207149201,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Tl_M",
+          "element": "Tl",
+          "retained_fraction": 0.9999999999999998,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Tm_L",
+          "element": "Tm",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "U_L",
+          "element": "U",
+          "retained_fraction": 0.8418382938953801,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "U_M",
+          "element": "U",
+          "retained_fraction": 1.0000000000000007,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "V_K",
+          "element": "V",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "W_L",
+          "element": "W",
+          "retained_fraction": 0.9999999999999999,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "W_M",
+          "element": "W",
+          "retained_fraction": 0.9999999999999998,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Y_K",
+          "element": "Y",
+          "retained_fraction": 0.7878094599692401,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Y_L",
+          "element": "Y",
+          "retained_fraction": 0.9999999999999999,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Yb_L",
+          "element": "Yb",
+          "retained_fraction": 0.9999999999999992,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Zn_K",
+          "element": "Zn",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Zr_L",
+          "element": "Zr",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        }
+      ],
+      "n_visible_atoms": 88,
+      "visible_elements": [
+        "Ag",
+        "Al",
+        "Ar",
+        "As",
+        "Au",
+        "Ba",
+        "Bi",
+        "Br",
+        "Ca",
+        "Cd",
+        "Ce",
+        "Cl",
+        "Co",
+        "Cr",
+        "Cs",
+        "Cu",
+        "Dy",
+        "Er",
+        "Eu",
+        "Fe",
+        "Ga",
+        "Gd",
+        "Ge",
+        "Hf",
+        "Hg",
+        "Ho",
+        "I",
+        "In",
+        "Ir",
+        "K",
+        "La",
+        "Lu",
+        "Mg",
+        "Mn",
+        "Mo",
+        "Nb",
+        "Nd",
+        "Ni",
+        "Os",
+        "P",
+        "Pb",
+        "Pd",
+        "Pr",
+        "Pt",
+        "Rb",
+        "Re",
+        "S",
+        "Sb",
+        "Sc",
+        "Se",
+        "Si",
+        "Sm",
+        "Sn",
+        "Sr",
+        "Ta",
+        "Tb",
+        "Te",
+        "Th",
+        "Ti",
+        "Tl",
+        "Tm",
+        "U",
+        "V",
+        "W",
+        "Y",
+        "Yb",
+        "Zn",
+        "Zr"
+      ]
+    },
+    {
+      "reference_csv": "data/txrf-real-world/nist-1640a-restr.csv",
+      "reference_csv_sha256": "3245fd347292392ab9b9df3bb703efe3e05516535d7efa9f4b7656b53a06110c",
+      "energy_grid": {
+        "n_bins": 1300,
+        "first_center_keV": 1.5016,
+        "last_center_keV": 14.4916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": 1.4966,
+        "last_edge_keV": 14.4966,
+        "sha256_float64_le": "3c3ba799c80bb415a742364f1c7be86f8c70e575d8e8d9d5eae4d40673aa846d"
+      },
+      "atoms": [
+        {
+          "atom": "Ag_L",
+          "element": "Ag",
+          "retained_fraction": 0.9999999999999999,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Al_K",
+          "element": "Al",
+          "retained_fraction": 0.4388966194646804,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ar_K",
+          "element": "Ar",
+          "retained_fraction": 0.9996686766947187,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "As_K",
+          "element": "As",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "As_L",
+          "element": "As",
+          "retained_fraction": 0.0,
+          "excluded_for_grid": true,
+          "reason": "below minimum visible fraction"
+        },
+        {
+          "atom": "Au_L",
+          "element": "Au",
+          "retained_fraction": 0.9999695807555673,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Au_M",
+          "element": "Au",
+          "retained_fraction": 0.9999496527777778,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ba_L",
+          "element": "Ba",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Bi_L",
+          "element": "Bi",
+          "retained_fraction": 0.9342549475657108,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Bi_M",
+          "element": "Bi",
+          "retained_fraction": 0.9999776692820672,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Br_K",
+          "element": "Br",
+          "retained_fraction": 0.9999999999999998,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Br_L",
+          "element": "Br",
+          "retained_fraction": 0.6568451913512382,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ca_K",
+          "element": "Ca",
+          "retained_fraction": 1.0000000000000004,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Cd_L",
+          "element": "Cd",
+          "retained_fraction": 0.9999410745265634,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ce_L",
+          "element": "Ce",
+          "retained_fraction": 0.9999999999999997,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Cl_K",
+          "element": "Cl",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Co_K",
+          "element": "Co",
+          "retained_fraction": 0.9999999999999996,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Cr_K",
+          "element": "Cr",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Cs_L",
+          "element": "Cs",
+          "retained_fraction": 1.0000000000000007,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Cu_K",
+          "element": "Cu",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Dy_L",
+          "element": "Dy",
+          "retained_fraction": 1.0000000000000009,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Er_L",
+          "element": "Er",
+          "retained_fraction": 0.9999999999999997,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Eu_L",
+          "element": "Eu",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Fe_K",
+          "element": "Fe",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ga_K",
+          "element": "Ga",
+          "retained_fraction": 1.0000000000000004,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Gd_L",
+          "element": "Gd",
+          "retained_fraction": 0.9999999999999998,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ge_K",
+          "element": "Ge",
+          "retained_fraction": 0.9999999999999999,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Hf_L",
+          "element": "Hf",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Hf_M",
+          "element": "Hf",
+          "retained_fraction": 0.9999788247750128,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Hg_L",
+          "element": "Hg",
+          "retained_fraction": 0.9999833173420292,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Hg_M",
+          "element": "Hg",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ho_L",
+          "element": "Ho",
+          "retained_fraction": 0.9999999999999987,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "I_L",
+          "element": "I",
+          "retained_fraction": 0.9999999999999992,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "In_L",
+          "element": "In",
+          "retained_fraction": 0.9999896853585912,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ir_L",
+          "element": "Ir",
+          "retained_fraction": 1.0000000000000013,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ir_M",
+          "element": "Ir",
+          "retained_fraction": 0.9973792996416375,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "K_K",
+          "element": "K",
+          "retained_fraction": 0.9999987100627363,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "La_L",
+          "element": "La",
+          "retained_fraction": 0.9999999999999998,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Lu_L",
+          "element": "Lu",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Mg_K",
+          "element": "Mg",
+          "retained_fraction": 0.0,
+          "excluded_for_grid": true,
+          "reason": "below minimum visible fraction"
+        },
+        {
+          "atom": "Mn_K",
+          "element": "Mn",
+          "retained_fraction": 1.0000000000000009,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Mo_K",
+          "element": "Mo",
+          "retained_fraction": 0.0005177807192877612,
+          "excluded_for_grid": true,
+          "reason": "below minimum visible fraction"
+        },
+        {
+          "atom": "Mo_L",
+          "element": "Mo",
+          "retained_fraction": 0.9999939615731774,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Nb_L",
+          "element": "Nb",
+          "retained_fraction": 0.9999781502960633,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Nd_L",
+          "element": "Nd",
+          "retained_fraction": 1.0000000000000009,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ni_K",
+          "element": "Ni",
+          "retained_fraction": 0.9999999999999993,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Os_L",
+          "element": "Os",
+          "retained_fraction": 0.9999999999999996,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Os_M",
+          "element": "Os",
+          "retained_fraction": 0.9918907911387802,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "P_K",
+          "element": "P",
+          "retained_fraction": 0.9999794448745798,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Pb_L",
+          "element": "Pb",
+          "retained_fraction": 0.9364982303828884,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Pb_M",
+          "element": "Pb",
+          "retained_fraction": 0.9999814869760878,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Pd_L",
+          "element": "Pd",
+          "retained_fraction": 0.9999999999999996,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Pr_L",
+          "element": "Pr",
+          "retained_fraction": 1.0000000000000007,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Pt_L",
+          "element": "Pt",
+          "retained_fraction": 1.000000000000001,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Pt_M",
+          "element": "Pt",
+          "retained_fraction": 0.9988804972201775,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Rb_K",
+          "element": "Rb",
+          "retained_fraction": 0.8706171819512691,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Rb_L",
+          "element": "Rb",
+          "retained_fraction": 0.9934345792071835,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Re_L",
+          "element": "Re",
+          "retained_fraction": 0.9999999999999998,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Re_M",
+          "element": "Re",
+          "retained_fraction": 0.9841478578263684,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "S_K",
+          "element": "S",
+          "retained_fraction": 0.9999393889540698,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Sb_L",
+          "element": "Sb",
+          "retained_fraction": 0.9999976231912698,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Sc_K",
+          "element": "Sc",
+          "retained_fraction": 0.9999999999999999,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Se_K",
+          "element": "Se",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Se_L",
+          "element": "Se",
+          "retained_fraction": 0.11859296482412063,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Si_K",
+          "element": "Si",
+          "retained_fraction": 0.9994531496735488,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Sm_L",
+          "element": "Sm",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Sn_L",
+          "element": "Sn",
+          "retained_fraction": 0.9999915226729459,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Sr_K",
+          "element": "Sr",
+          "retained_fraction": 0.8633411715581837,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Sr_L",
+          "element": "Sr",
+          "retained_fraction": 0.9998490560974629,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ta_L",
+          "element": "Ta",
+          "retained_fraction": 1.0000000000000007,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ta_M",
+          "element": "Ta",
+          "retained_fraction": 0.9999788800811007,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Tb_L",
+          "element": "Tb",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Te_L",
+          "element": "Te",
+          "retained_fraction": 0.9999990034851448,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Th_L",
+          "element": "Th",
+          "retained_fraction": 0.8294216119656511,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Th_M",
+          "element": "Th",
+          "retained_fraction": 0.999969858195729,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ti_K",
+          "element": "Ti",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Tl_L",
+          "element": "Tl",
+          "retained_fraction": 0.9864049457213496,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Tl_M",
+          "element": "Tl",
+          "retained_fraction": 0.999973592479138,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Tm_L",
+          "element": "Tm",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "U_L",
+          "element": "U",
+          "retained_fraction": 0.8418338514576698,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "U_M",
+          "element": "U",
+          "retained_fraction": 0.9999774072095274,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "V_K",
+          "element": "V",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "W_L",
+          "element": "W",
+          "retained_fraction": 0.9999999999999999,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "W_M",
+          "element": "W",
+          "retained_fraction": 0.9831612056126048,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Y_K",
+          "element": "Y",
+          "retained_fraction": 0.027827828352357205,
+          "excluded_for_grid": true,
+          "reason": "below minimum visible fraction"
+        },
+        {
+          "atom": "Y_L",
+          "element": "Y",
+          "retained_fraction": 0.9999632451391697,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Yb_L",
+          "element": "Yb",
+          "retained_fraction": 0.9999999999999992,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Zn_K",
+          "element": "Zn",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Zr_L",
+          "element": "Zr",
+          "retained_fraction": 0.9999442365990409,
+          "excluded_for_grid": false,
+          "reason": null
+        }
+      ],
+      "n_visible_atoms": 85,
+      "visible_elements": [
+        "Ag",
+        "Al",
+        "Ar",
+        "As",
+        "Au",
+        "Ba",
+        "Bi",
+        "Br",
+        "Ca",
+        "Cd",
+        "Ce",
+        "Cl",
+        "Co",
+        "Cr",
+        "Cs",
+        "Cu",
+        "Dy",
+        "Er",
+        "Eu",
+        "Fe",
+        "Ga",
+        "Gd",
+        "Ge",
+        "Hf",
+        "Hg",
+        "Ho",
+        "I",
+        "In",
+        "Ir",
+        "K",
+        "La",
+        "Lu",
+        "Mn",
+        "Mo",
+        "Nb",
+        "Nd",
+        "Ni",
+        "Os",
+        "P",
+        "Pb",
+        "Pd",
+        "Pr",
+        "Pt",
+        "Rb",
+        "Re",
+        "S",
+        "Sb",
+        "Sc",
+        "Se",
+        "Si",
+        "Sm",
+        "Sn",
+        "Sr",
+        "Ta",
+        "Tb",
+        "Te",
+        "Th",
+        "Ti",
+        "Tl",
+        "Tm",
+        "U",
+        "V",
+        "W",
+        "Y",
+        "Yb",
+        "Zn",
+        "Zr"
+      ]
+    },
+    {
+      "reference_csv": "data/txrf-real-world/nist-1643f-restr.csv",
+      "reference_csv_sha256": "5864fe05b9ee03fa73c30226f2e5e7204c4ab80480855c22c72f2390c638c309",
+      "energy_grid": {
+        "n_bins": 1300,
+        "first_center_keV": 1.5016,
+        "last_center_keV": 14.4916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": 1.4966,
+        "last_edge_keV": 14.4966,
+        "sha256_float64_le": "3c3ba799c80bb415a742364f1c7be86f8c70e575d8e8d9d5eae4d40673aa846d"
+      },
+      "atoms": [
+        {
+          "atom": "Ag_L",
+          "element": "Ag",
+          "retained_fraction": 0.9999999999999999,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Al_K",
+          "element": "Al",
+          "retained_fraction": 0.4388966194646804,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ar_K",
+          "element": "Ar",
+          "retained_fraction": 0.9996686766947187,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "As_K",
+          "element": "As",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "As_L",
+          "element": "As",
+          "retained_fraction": 0.0,
+          "excluded_for_grid": true,
+          "reason": "below minimum visible fraction"
+        },
+        {
+          "atom": "Au_L",
+          "element": "Au",
+          "retained_fraction": 0.9999695807555673,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Au_M",
+          "element": "Au",
+          "retained_fraction": 0.9999496527777778,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ba_L",
+          "element": "Ba",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Bi_L",
+          "element": "Bi",
+          "retained_fraction": 0.9342549475657108,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Bi_M",
+          "element": "Bi",
+          "retained_fraction": 0.9999776692820672,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Br_K",
+          "element": "Br",
+          "retained_fraction": 0.9999999999999998,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Br_L",
+          "element": "Br",
+          "retained_fraction": 0.6568451913512382,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ca_K",
+          "element": "Ca",
+          "retained_fraction": 1.0000000000000004,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Cd_L",
+          "element": "Cd",
+          "retained_fraction": 0.9999410745265634,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ce_L",
+          "element": "Ce",
+          "retained_fraction": 0.9999999999999997,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Cl_K",
+          "element": "Cl",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Co_K",
+          "element": "Co",
+          "retained_fraction": 0.9999999999999996,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Cr_K",
+          "element": "Cr",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Cs_L",
+          "element": "Cs",
+          "retained_fraction": 1.0000000000000007,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Cu_K",
+          "element": "Cu",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Dy_L",
+          "element": "Dy",
+          "retained_fraction": 1.0000000000000009,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Er_L",
+          "element": "Er",
+          "retained_fraction": 0.9999999999999997,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Eu_L",
+          "element": "Eu",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Fe_K",
+          "element": "Fe",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ga_K",
+          "element": "Ga",
+          "retained_fraction": 1.0000000000000004,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Gd_L",
+          "element": "Gd",
+          "retained_fraction": 0.9999999999999998,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ge_K",
+          "element": "Ge",
+          "retained_fraction": 0.9999999999999999,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Hf_L",
+          "element": "Hf",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Hf_M",
+          "element": "Hf",
+          "retained_fraction": 0.9999788247750128,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Hg_L",
+          "element": "Hg",
+          "retained_fraction": 0.9999833173420292,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Hg_M",
+          "element": "Hg",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ho_L",
+          "element": "Ho",
+          "retained_fraction": 0.9999999999999987,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "I_L",
+          "element": "I",
+          "retained_fraction": 0.9999999999999992,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "In_L",
+          "element": "In",
+          "retained_fraction": 0.9999896853585912,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ir_L",
+          "element": "Ir",
+          "retained_fraction": 1.0000000000000013,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ir_M",
+          "element": "Ir",
+          "retained_fraction": 0.9973792996416375,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "K_K",
+          "element": "K",
+          "retained_fraction": 0.9999987100627363,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "La_L",
+          "element": "La",
+          "retained_fraction": 0.9999999999999998,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Lu_L",
+          "element": "Lu",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Mg_K",
+          "element": "Mg",
+          "retained_fraction": 0.0,
+          "excluded_for_grid": true,
+          "reason": "below minimum visible fraction"
+        },
+        {
+          "atom": "Mn_K",
+          "element": "Mn",
+          "retained_fraction": 1.0000000000000009,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Mo_K",
+          "element": "Mo",
+          "retained_fraction": 0.0005177807192877612,
+          "excluded_for_grid": true,
+          "reason": "below minimum visible fraction"
+        },
+        {
+          "atom": "Mo_L",
+          "element": "Mo",
+          "retained_fraction": 0.9999939615731774,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Nb_L",
+          "element": "Nb",
+          "retained_fraction": 0.9999781502960633,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Nd_L",
+          "element": "Nd",
+          "retained_fraction": 1.0000000000000009,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ni_K",
+          "element": "Ni",
+          "retained_fraction": 0.9999999999999993,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Os_L",
+          "element": "Os",
+          "retained_fraction": 0.9999999999999996,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Os_M",
+          "element": "Os",
+          "retained_fraction": 0.9918907911387802,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "P_K",
+          "element": "P",
+          "retained_fraction": 0.9999794448745798,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Pb_L",
+          "element": "Pb",
+          "retained_fraction": 0.9364982303828884,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Pb_M",
+          "element": "Pb",
+          "retained_fraction": 0.9999814869760878,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Pd_L",
+          "element": "Pd",
+          "retained_fraction": 0.9999999999999996,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Pr_L",
+          "element": "Pr",
+          "retained_fraction": 1.0000000000000007,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Pt_L",
+          "element": "Pt",
+          "retained_fraction": 1.000000000000001,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Pt_M",
+          "element": "Pt",
+          "retained_fraction": 0.9988804972201775,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Rb_K",
+          "element": "Rb",
+          "retained_fraction": 0.8706171819512691,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Rb_L",
+          "element": "Rb",
+          "retained_fraction": 0.9934345792071835,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Re_L",
+          "element": "Re",
+          "retained_fraction": 0.9999999999999998,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Re_M",
+          "element": "Re",
+          "retained_fraction": 0.9841478578263684,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "S_K",
+          "element": "S",
+          "retained_fraction": 0.9999393889540698,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Sb_L",
+          "element": "Sb",
+          "retained_fraction": 0.9999976231912698,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Sc_K",
+          "element": "Sc",
+          "retained_fraction": 0.9999999999999999,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Se_K",
+          "element": "Se",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Se_L",
+          "element": "Se",
+          "retained_fraction": 0.11859296482412063,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Si_K",
+          "element": "Si",
+          "retained_fraction": 0.9994531496735488,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Sm_L",
+          "element": "Sm",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Sn_L",
+          "element": "Sn",
+          "retained_fraction": 0.9999915226729459,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Sr_K",
+          "element": "Sr",
+          "retained_fraction": 0.8633411715581837,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Sr_L",
+          "element": "Sr",
+          "retained_fraction": 0.9998490560974629,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ta_L",
+          "element": "Ta",
+          "retained_fraction": 1.0000000000000007,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ta_M",
+          "element": "Ta",
+          "retained_fraction": 0.9999788800811007,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Tb_L",
+          "element": "Tb",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Te_L",
+          "element": "Te",
+          "retained_fraction": 0.9999990034851448,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Th_L",
+          "element": "Th",
+          "retained_fraction": 0.8294216119656511,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Th_M",
+          "element": "Th",
+          "retained_fraction": 0.999969858195729,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ti_K",
+          "element": "Ti",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Tl_L",
+          "element": "Tl",
+          "retained_fraction": 0.9864049457213496,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Tl_M",
+          "element": "Tl",
+          "retained_fraction": 0.999973592479138,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Tm_L",
+          "element": "Tm",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "U_L",
+          "element": "U",
+          "retained_fraction": 0.8418338514576698,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "U_M",
+          "element": "U",
+          "retained_fraction": 0.9999774072095274,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "V_K",
+          "element": "V",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "W_L",
+          "element": "W",
+          "retained_fraction": 0.9999999999999999,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "W_M",
+          "element": "W",
+          "retained_fraction": 0.9831612056126048,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Y_K",
+          "element": "Y",
+          "retained_fraction": 0.027827828352357205,
+          "excluded_for_grid": true,
+          "reason": "below minimum visible fraction"
+        },
+        {
+          "atom": "Y_L",
+          "element": "Y",
+          "retained_fraction": 0.9999632451391697,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Yb_L",
+          "element": "Yb",
+          "retained_fraction": 0.9999999999999992,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Zn_K",
+          "element": "Zn",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Zr_L",
+          "element": "Zr",
+          "retained_fraction": 0.9999442365990409,
+          "excluded_for_grid": false,
+          "reason": null
+        }
+      ],
+      "n_visible_atoms": 85,
+      "visible_elements": [
+        "Ag",
+        "Al",
+        "Ar",
+        "As",
+        "Au",
+        "Ba",
+        "Bi",
+        "Br",
+        "Ca",
+        "Cd",
+        "Ce",
+        "Cl",
+        "Co",
+        "Cr",
+        "Cs",
+        "Cu",
+        "Dy",
+        "Er",
+        "Eu",
+        "Fe",
+        "Ga",
+        "Gd",
+        "Ge",
+        "Hf",
+        "Hg",
+        "Ho",
+        "I",
+        "In",
+        "Ir",
+        "K",
+        "La",
+        "Lu",
+        "Mn",
+        "Mo",
+        "Nb",
+        "Nd",
+        "Ni",
+        "Os",
+        "P",
+        "Pb",
+        "Pd",
+        "Pr",
+        "Pt",
+        "Rb",
+        "Re",
+        "S",
+        "Sb",
+        "Sc",
+        "Se",
+        "Si",
+        "Sm",
+        "Sn",
+        "Sr",
+        "Ta",
+        "Tb",
+        "Te",
+        "Th",
+        "Ti",
+        "Tl",
+        "Tm",
+        "U",
+        "V",
+        "W",
+        "Y",
+        "Yb",
+        "Zn",
+        "Zr"
+      ]
+    },
+    {
+      "reference_csv": "data/txrf-real-world/train_raw.csv",
+      "reference_csv_sha256": "1c22d333011adb03884e938a5b661ed6362ba3bb872e6f1a808050259afeb28b",
+      "energy_grid": {
+        "n_bins": 1300,
+        "first_center_keV": 1.5016,
+        "last_center_keV": 14.4916,
+        "step_keV": 0.010000000000000009,
+        "first_edge_keV": 1.4966,
+        "last_edge_keV": 14.4966,
+        "sha256_float64_le": "3c3ba799c80bb415a742364f1c7be86f8c70e575d8e8d9d5eae4d40673aa846d"
+      },
+      "atoms": [
+        {
+          "atom": "Ag_L",
+          "element": "Ag",
+          "retained_fraction": 0.9999999999999999,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Al_K",
+          "element": "Al",
+          "retained_fraction": 0.4388966194646804,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ar_K",
+          "element": "Ar",
+          "retained_fraction": 0.9996686766947187,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "As_K",
+          "element": "As",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "As_L",
+          "element": "As",
+          "retained_fraction": 0.0,
+          "excluded_for_grid": true,
+          "reason": "below minimum visible fraction"
+        },
+        {
+          "atom": "Au_L",
+          "element": "Au",
+          "retained_fraction": 0.9999695807555673,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Au_M",
+          "element": "Au",
+          "retained_fraction": 0.9999496527777778,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ba_L",
+          "element": "Ba",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Bi_L",
+          "element": "Bi",
+          "retained_fraction": 0.9342549475657108,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Bi_M",
+          "element": "Bi",
+          "retained_fraction": 0.9999776692820672,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Br_K",
+          "element": "Br",
+          "retained_fraction": 0.9999999999999998,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Br_L",
+          "element": "Br",
+          "retained_fraction": 0.6568451913512382,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ca_K",
+          "element": "Ca",
+          "retained_fraction": 1.0000000000000004,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Cd_L",
+          "element": "Cd",
+          "retained_fraction": 0.9999410745265634,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ce_L",
+          "element": "Ce",
+          "retained_fraction": 0.9999999999999997,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Cl_K",
+          "element": "Cl",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Co_K",
+          "element": "Co",
+          "retained_fraction": 0.9999999999999996,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Cr_K",
+          "element": "Cr",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Cs_L",
+          "element": "Cs",
+          "retained_fraction": 1.0000000000000007,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Cu_K",
+          "element": "Cu",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Dy_L",
+          "element": "Dy",
+          "retained_fraction": 1.0000000000000009,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Er_L",
+          "element": "Er",
+          "retained_fraction": 0.9999999999999997,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Eu_L",
+          "element": "Eu",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Fe_K",
+          "element": "Fe",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ga_K",
+          "element": "Ga",
+          "retained_fraction": 1.0000000000000004,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Gd_L",
+          "element": "Gd",
+          "retained_fraction": 0.9999999999999998,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ge_K",
+          "element": "Ge",
+          "retained_fraction": 0.9999999999999999,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Hf_L",
+          "element": "Hf",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Hf_M",
+          "element": "Hf",
+          "retained_fraction": 0.9999788247750128,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Hg_L",
+          "element": "Hg",
+          "retained_fraction": 0.9999833173420292,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Hg_M",
+          "element": "Hg",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ho_L",
+          "element": "Ho",
+          "retained_fraction": 0.9999999999999987,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "I_L",
+          "element": "I",
+          "retained_fraction": 0.9999999999999992,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "In_L",
+          "element": "In",
+          "retained_fraction": 0.9999896853585912,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ir_L",
+          "element": "Ir",
+          "retained_fraction": 1.0000000000000013,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ir_M",
+          "element": "Ir",
+          "retained_fraction": 0.9973792996416375,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "K_K",
+          "element": "K",
+          "retained_fraction": 0.9999987100627363,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "La_L",
+          "element": "La",
+          "retained_fraction": 0.9999999999999998,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Lu_L",
+          "element": "Lu",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Mg_K",
+          "element": "Mg",
+          "retained_fraction": 0.0,
+          "excluded_for_grid": true,
+          "reason": "below minimum visible fraction"
+        },
+        {
+          "atom": "Mn_K",
+          "element": "Mn",
+          "retained_fraction": 1.0000000000000009,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Mo_K",
+          "element": "Mo",
+          "retained_fraction": 0.0005177807192877612,
+          "excluded_for_grid": true,
+          "reason": "below minimum visible fraction"
+        },
+        {
+          "atom": "Mo_L",
+          "element": "Mo",
+          "retained_fraction": 0.9999939615731774,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Nb_L",
+          "element": "Nb",
+          "retained_fraction": 0.9999781502960633,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Nd_L",
+          "element": "Nd",
+          "retained_fraction": 1.0000000000000009,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ni_K",
+          "element": "Ni",
+          "retained_fraction": 0.9999999999999993,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Os_L",
+          "element": "Os",
+          "retained_fraction": 0.9999999999999996,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Os_M",
+          "element": "Os",
+          "retained_fraction": 0.9918907911387802,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "P_K",
+          "element": "P",
+          "retained_fraction": 0.9999794448745798,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Pb_L",
+          "element": "Pb",
+          "retained_fraction": 0.9364982303828884,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Pb_M",
+          "element": "Pb",
+          "retained_fraction": 0.9999814869760878,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Pd_L",
+          "element": "Pd",
+          "retained_fraction": 0.9999999999999996,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Pr_L",
+          "element": "Pr",
+          "retained_fraction": 1.0000000000000007,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Pt_L",
+          "element": "Pt",
+          "retained_fraction": 1.000000000000001,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Pt_M",
+          "element": "Pt",
+          "retained_fraction": 0.9988804972201775,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Rb_K",
+          "element": "Rb",
+          "retained_fraction": 0.8706171819512691,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Rb_L",
+          "element": "Rb",
+          "retained_fraction": 0.9934345792071835,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Re_L",
+          "element": "Re",
+          "retained_fraction": 0.9999999999999998,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Re_M",
+          "element": "Re",
+          "retained_fraction": 0.9841478578263684,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "S_K",
+          "element": "S",
+          "retained_fraction": 0.9999393889540698,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Sb_L",
+          "element": "Sb",
+          "retained_fraction": 0.9999976231912698,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Sc_K",
+          "element": "Sc",
+          "retained_fraction": 0.9999999999999999,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Se_K",
+          "element": "Se",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Se_L",
+          "element": "Se",
+          "retained_fraction": 0.11859296482412063,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Si_K",
+          "element": "Si",
+          "retained_fraction": 0.9994531496735488,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Sm_L",
+          "element": "Sm",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Sn_L",
+          "element": "Sn",
+          "retained_fraction": 0.9999915226729459,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Sr_K",
+          "element": "Sr",
+          "retained_fraction": 0.8633411715581837,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Sr_L",
+          "element": "Sr",
+          "retained_fraction": 0.9998490560974629,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ta_L",
+          "element": "Ta",
+          "retained_fraction": 1.0000000000000007,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ta_M",
+          "element": "Ta",
+          "retained_fraction": 0.9999788800811007,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Tb_L",
+          "element": "Tb",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Te_L",
+          "element": "Te",
+          "retained_fraction": 0.9999990034851448,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Th_L",
+          "element": "Th",
+          "retained_fraction": 0.8294216119656511,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Th_M",
+          "element": "Th",
+          "retained_fraction": 0.999969858195729,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Ti_K",
+          "element": "Ti",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Tl_L",
+          "element": "Tl",
+          "retained_fraction": 0.9864049457213496,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Tl_M",
+          "element": "Tl",
+          "retained_fraction": 0.999973592479138,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Tm_L",
+          "element": "Tm",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "U_L",
+          "element": "U",
+          "retained_fraction": 0.8418338514576698,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "U_M",
+          "element": "U",
+          "retained_fraction": 0.9999774072095274,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "V_K",
+          "element": "V",
+          "retained_fraction": 1.0,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "W_L",
+          "element": "W",
+          "retained_fraction": 0.9999999999999999,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "W_M",
+          "element": "W",
+          "retained_fraction": 0.9831612056126048,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Y_K",
+          "element": "Y",
+          "retained_fraction": 0.027827828352357205,
+          "excluded_for_grid": true,
+          "reason": "below minimum visible fraction"
+        },
+        {
+          "atom": "Y_L",
+          "element": "Y",
+          "retained_fraction": 0.9999632451391697,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Yb_L",
+          "element": "Yb",
+          "retained_fraction": 0.9999999999999992,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Zn_K",
+          "element": "Zn",
+          "retained_fraction": 1.0000000000000002,
+          "excluded_for_grid": false,
+          "reason": null
+        },
+        {
+          "atom": "Zr_L",
+          "element": "Zr",
+          "retained_fraction": 0.9999442365990409,
+          "excluded_for_grid": false,
+          "reason": null
+        }
+      ],
+      "n_visible_atoms": 85,
+      "visible_elements": [
+        "Ag",
+        "Al",
+        "Ar",
+        "As",
+        "Au",
+        "Ba",
+        "Bi",
+        "Br",
+        "Ca",
+        "Cd",
+        "Ce",
+        "Cl",
+        "Co",
+        "Cr",
+        "Cs",
+        "Cu",
+        "Dy",
+        "Er",
+        "Eu",
+        "Fe",
+        "Ga",
+        "Gd",
+        "Ge",
+        "Hf",
+        "Hg",
+        "Ho",
+        "I",
+        "In",
+        "Ir",
+        "K",
+        "La",
+        "Lu",
+        "Mn",
+        "Mo",
+        "Nb",
+        "Nd",
+        "Ni",
+        "Os",
+        "P",
+        "Pb",
+        "Pd",
+        "Pr",
+        "Pt",
+        "Rb",
+        "Re",
+        "S",
+        "Sb",
+        "Sc",
+        "Se",
+        "Si",
+        "Sm",
+        "Sn",
+        "Sr",
+        "Ta",
+        "Tb",
+        "Te",
+        "Th",
+        "Ti",
+        "Tl",
+        "Tm",
+        "U",
+        "V",
+        "W",
+        "Y",
+        "Yb",
+        "Zn",
+        "Zr"
+      ]
+    }
+  ],
+  "output_csv": "data/txrf-bruker-standards/txrf_std_dict_v2.csv",
+  "output_csv_sha256": "811866f0c1b2885ccc91b1fa02518335df502f0c54ffe2170202e0d385888763"
+}

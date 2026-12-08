@@ -1,0 +1,136 @@
+{
+  "purpose": "Normalized display emphasizing decomposition; no new model fit",
+  "renderer_sha256": "1a0a644e2c72935bb8f3eab3db83ef4c6216e10955098637dc08e74186fc2c8b",
+  "normalization": "Each REAL case uses s=max(observed); observed/fitted/ALL components/background share s. Synthetic coefficients share total true elemental counts.",
+  "bottom_panel": "Signed normalized residual (observed-fitted)/s; RMSE is one scalar, not a per-channel RMSE curve",
+  "share_denominator": "All reconstructed counts including every fitted element and derived background",
+  "cases": [
+    {
+      "case_id": "real_nist1640a_row0000",
+      "input_npz": "/workspace/scratch/d15a41d72544/normalized_decomposition_20261130/data/real_nist1640a_row0000.npz",
+      "input_npz_sha256": "c7e622e43b370d5529714647331f1e9579546c9bacd448c249f07f9bb0cc2da5",
+      "input_json_sha256": "7192ca6569380bb402c2716f8c20395a49e00022a7b53aa0c8c3e48b0fab57d4",
+      "synthetic_coefficients_only": false,
+      "rmse_norm": 0.007210786858920084,
+      "scale": 356708.0,
+      "outputs": [
+        {
+          "path": "/workspace/scratch/d15a41d72544/normalized_decomposition_20261130/plots_final/real_nist1640a_row0000.png",
+          "size_bytes": 430443,
+          "sha256": "1be1c0e3a83ebb2dd6a38cf83856d42eda6e10f9deb771400c92c6459c902c06"
+        },
+        {
+          "path": "/workspace/scratch/d15a41d72544/normalized_decomposition_20261130/plots_final/real_nist1640a_row0000.svg",
+          "size_bytes": 166183,
+          "sha256": "c94351df1bf0629ead73ff5923d867af4b6c977ecf308d4d160edcc7925e4ce6"
+        },
+        {
+          "path": "/workspace/scratch/d15a41d72544/normalized_decomposition_20261130/plots_final/real_nist1640a_row0000.pdf",
+          "size_bytes": 42471,
+          "sha256": "9f9a2bb0329c51b0940310d11d60edffee023120614d6f03372beb8ee28d57af"
+        }
+      ]
+    },
+    {
+      "case_id": "real_nist1643f_row0000",
+      "input_npz": "/workspace/scratch/d15a41d72544/normalized_decomposition_20261130/data/real_nist1643f_row0000.npz",
+      "input_npz_sha256": "199065e32951aaed313d713cc3dd31df6df35e964f6545a79a6238d4e2994149",
+      "input_json_sha256": "4999432d7fbf7d9c691a265258463247c9d38ad8f2d96c58d2c58f450b76f3f9",
+      "synthetic_coefficients_only": false,
+      "rmse_norm": 0.008622208381571714,
+      "scale": 180402.0,
+      "outputs": [
+        {
+          "path": "/workspace/scratch/d15a41d72544/normalized_decomposition_20261130/plots_final/real_nist1643f_row0000.png",
+          "size_bytes": 429650,
+          "sha256": "fff4fe815b654eaec667af02839be17da80ad1bb6ea3ba6bb8bcf82548b79931"
+        },
+        {
+          "path": "/workspace/scratch/d15a41d72544/normalized_decomposition_20261130/plots_final/real_nist1643f_row0000.svg",
+          "size_bytes": 172219,
+          "sha256": "3084b3e53f6ee9d4785abb8705b9436ddccd9387159e90e9c76929e5710bb492"
+        },
+        {
+          "path": "/workspace/scratch/d15a41d72544/normalized_decomposition_20261130/plots_final/real_nist1643f_row0000.pdf",
+          "size_bytes": 45129,
+          "sha256": "83b2cbf82f2fcf6052cc1553350ad8374ae7fe81d1b0297c26d282e85396ed4f"
+        }
+      ]
+    },
+    {
+      "case_id": "real_txrf_train_row0000",
+      "input_npz": "/workspace/scratch/d15a41d72544/normalized_decomposition_20261130/data/real_txrf_train_row0000.npz",
+      "input_npz_sha256": "6ac8198455c6e2ddb0ee3d56781ce13f90197e4a779c08c256d37e1a88ca0b8c",
+      "input_json_sha256": "d53bf8dfb067969d435fd187636dd8477d42302d6f84d48f781f16f0644ddd87",
+      "synthetic_coefficients_only": false,
+      "rmse_norm": 0.007577669299422042,
+      "scale": 275939.0,
+      "outputs": [
+        {
+          "path": "/workspace/scratch/d15a41d72544/normalized_decomposition_20261130/plots_final/real_txrf_train_row0000.png",
+          "size_bytes": 414651,
+          "sha256": "eb8fcadbde289161fa96d281952cd69f80df7d480b105b0f8fc87a4a42dde786"
+        },
+        {
+          "path": "/workspace/scratch/d15a41d72544/normalized_decomposition_20261130/plots_final/real_txrf_train_row0000.svg",
+          "size_bytes": 157715,
+          "sha256": "0c5627784dd79f88a2f593b28c614ec170fa23a91ce8dd305ea0253aaaf83147"
+        },
+        {
+          "path": "/workspace/scratch/d15a41d72544/normalized_decomposition_20261130/plots_final/real_txrf_train_row0000.pdf",
+          "size_bytes": 39337,
+          "sha256": "840bebafd33ebe22acb6a46ec3ef2e8ea176df2191ce9460cf8573edde010540"
+        }
+      ]
+    },
+    {
+      "case_id": "synthetic_clean_validation_row0000",
+      "input_npz": "/workspace/scratch/d15a41d72544/normalized_decomposition_20261130/data/synthetic_clean_validation_row0000.npz",
+      "input_npz_sha256": "c29d5f269b33f2335cbebc13aa0da039589428e8c0c668af0c5434db4cd28a4c",
+      "input_json_sha256": "fc867836d019b697441344588226fa6c870e44e2d05f191debb00f399040b882",
+      "synthetic_coefficients_only": true,
+      "rmse_norm": null,
+      "scale": 124947.73273768158,
+      "outputs": [
+        {
+          "path": "/workspace/scratch/d15a41d72544/normalized_decomposition_20261130/plots_final/synthetic_clean_validation_row0000.png",
+          "size_bytes": 379484,
+          "sha256": "4a6172f6614bca4753adcfbec1faaebb5480ade471f39358279164a48e239d39"
+        },
+        {
+          "path": "/workspace/scratch/d15a41d72544/normalized_decomposition_20261130/plots_final/synthetic_clean_validation_row0000.svg",
+          "size_bytes": 133941,
+          "sha256": "7594a2cf47b001e1f8ef0edc7ba7532ac6a9e0903da6baae927c5c44fdbcf43e"
+        },
+        {
+          "path": "/workspace/scratch/d15a41d72544/normalized_decomposition_20261130/plots_final/synthetic_clean_validation_row0000.pdf",
+          "size_bytes": 29015,
+          "sha256": "df7c02b1687d615dd7b56ccc5fdcbe25964001ed50c17d20538b617ec025fda1"
+        }
+      ]
+    }
+  ],
+  "overview_outputs": [
+    {
+      "path": "/workspace/scratch/d15a41d72544/normalized_decomposition_20261130/plots_final/normalized_decomposition_overview.png",
+      "size_bytes": 517206,
+      "sha256": "9673dbf2ca041e55f8c3e8dbf2607ffca4547ad4b70f3c8ff23cb783ed0e857d"
+    },
+    {
+      "path": "/workspace/scratch/d15a41d72544/normalized_decomposition_20261130/plots_final/normalized_decomposition_overview.svg",
+      "size_bytes": 301947,
+      "sha256": "245b2e89fee29710b0e27281257d5e803bdf74151873491963b5b7389ab49a27"
+    },
+    {
+      "path": "/workspace/scratch/d15a41d72544/normalized_decomposition_20261130/plots_final/normalized_decomposition_overview.pdf",
+      "size_bytes": 64455,
+      "sha256": "a2422a2a49cfdc86cc7811648662b61837c709dbcf4535ad4b605ed4b8bb48cd"
+    }
+  ],
+  "gallery": {
+    "path": "/workspace/scratch/d15a41d72544/normalized_decomposition_20261130/plots_final/CSE7752_Normalized_Decomposition.pdf",
+    "sha256": "0630bb4b46fc47433ef829afd15d74224574688140bad4b65a0a3dabae172b63",
+    "size_bytes": 88480,
+    "pages": 4
+  }
+}

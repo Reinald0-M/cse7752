@@ -1,0 +1,814 @@
+{
+  "background_parameters": [
+    {
+      "bumps": [
+        {
+          "amplitude": 0.3591793274681277,
+          "center_keV": 6.069709859059825,
+          "width_keV": 2.660732461152894
+        },
+        {
+          "amplitude": 3.0662716652061413,
+          "center_keV": 5.562353693047413,
+          "width_keV": 2.082166884138408
+        },
+        {
+          "amplitude": 3.315784309512922,
+          "center_keV": 4.690954025043876,
+          "width_keV": 2.810162016427101
+        }
+      ],
+      "family": "smooth",
+      "floor": 0.02,
+      "normalising_maximum": 6.756249153535039,
+      "scale_counts_per_bin": 8936.426559404177
+    },
+    {
+      "bumps": [
+        {
+          "amplitude": 2.421749777258017,
+          "center_keV": 2.993082879043183,
+          "width_keV": 3.3123656080006114
+        },
+        {
+          "amplitude": 5.92922937832115,
+          "center_keV": 1.3833080942478344,
+          "width_keV": 2.5391060416729387
+        },
+        {
+          "amplitude": 0.8686643323372643,
+          "center_keV": 14.096054011104265,
+          "width_keV": 2.497683250148707
+        }
+      ],
+      "family": "smooth",
+      "floor": 0.02,
+      "normalising_maximum": 8.351798095473637,
+      "scale_counts_per_bin": 6064.264372895784
+    },
+    {
+      "bumps": [
+        {
+          "amplitude": 0.035848375150446,
+          "center_keV": 9.99839290661027,
+          "width_keV": 3.29806539018814
+        },
+        {
+          "amplitude": 1.6982053189961406,
+          "center_keV": 7.050417537077778,
+          "width_keV": 3.880155246510371
+        },
+        {
+          "amplitude": 1.6280006172960972,
+          "center_keV": 9.87572529278474,
+          "width_keV": 2.223934520841235
+        }
+      ],
+      "family": "smooth",
+      "floor": 0.02,
+      "normalising_maximum": 3.3095602478339465,
+      "scale_counts_per_bin": 1850.3830316770186
+    },
+    {
+      "bumps": [
+        {
+          "amplitude": 0.37541339526215206,
+          "center_keV": 11.220064534960319,
+          "width_keV": 2.491782302685125
+        },
+        {
+          "amplitude": 1.1032600028012538,
+          "center_keV": 12.95746961824193,
+          "width_keV": 3.746383914736376
+        },
+        {
+          "amplitude": 0.48135019959618525,
+          "center_keV": 13.382294320455724,
+          "width_keV": 2.868268376357757
+        }
+      ],
+      "family": "smooth",
+      "floor": 0.02,
+      "normalising_maximum": 1.968117142326765,
+      "scale_counts_per_bin": 81.48332992633026
+    },
+    {
+      "bumps": [
+        {
+          "amplitude": 2.3857286869505874,
+          "center_keV": 9.099821379520165,
+          "width_keV": 3.605044720142066
+        },
+        {
+          "amplitude": 1.3440667708586491,
+          "center_keV": 6.412553795219997,
+          "width_keV": 3.412536545991366
+        },
+        {
+          "amplitude": 0.913580065462523,
+          "center_keV": 5.746459416350805,
+          "width_keV": 3.5163274789066206
+        }
+      ],
+      "family": "smooth",
+      "floor": 0.02,
+      "normalising_maximum": 4.58369253338919,
+      "scale_counts_per_bin": 4.266601914535318
+    },
+    {
+      "bumps": [
+        {
+          "amplitude": 0.8871986445556419,
+          "center_keV": 1.1759830660676776,
+          "width_keV": 2.249556859078769
+        },
+        {
+          "amplitude": 2.0416408673442117,
+          "center_keV": 1.4467309022933428,
+          "width_keV": 1.5184637014726132
+        },
+        {
+          "amplitude": 1.631556102311152,
+          "center_keV": 10.239668631668724,
+          "width_keV": 2.5869196174069744
+        }
+      ],
+      "family": "smooth",
+      "floor": 0.02,
+      "normalising_maximum": 2.9488087847052267,
+      "scale_counts_per_bin": 1330.4083297520847
+    },
+    {
+      "bumps": [
+        {
+          "amplitude": 0.3706889365681375,
+          "center_keV": 13.319481649722519,
+          "width_keV": 3.707856266738117
+        },
+        {
+          "amplitude": 1.3893423836978016,
+          "center_keV": 8.28897442843354,
+          "width_keV": 2.300928141309204
+        },
+        {
+          "amplitude": 0.6273521505562587,
+          "center_keV": 12.085975986608823,
+          "width_keV": 3.6628464482081475
+        }
+      ],
+      "family": "smooth",
+      "floor": 0.02,
+      "normalising_maximum": 2.125678597311225,
+      "scale_counts_per_bin": 40.20343745100986
+    },
+    {
+      "bumps": [
+        {
+          "amplitude": 1.8723383301975776,
+          "center_keV": 11.05780977012871,
+          "width_keV": 2.2609968272898695
+        },
+        {
+          "amplitude": 0.4717786522367837,
+          "center_keV": 6.460872075749917,
+          "width_keV": 3.0766335202807937
+        },
+        {
+          "amplitude": 0.10709705468619245,
+          "center_keV": 4.708479342198907,
+          "width_keV": 1.7986839459363912
+        }
+      ],
+      "family": "smooth",
+      "floor": 0.02,
+      "normalising_maximum": 2.045520315265816,
+      "scale_counts_per_bin": 334.3988656030553
+    },
+    {
+      "bumps": [
+        {
+          "amplitude": 0.8254467312444375,
+          "center_keV": 10.153557250782285,
+          "width_keV": 2.230440171584202
+        },
+        {
+          "amplitude": 1.2519193425933723,
+          "center_keV": 3.401393417254136,
+          "width_keV": 2.648001356048701
+        },
+        {
+          "amplitude": 0.033467461470708004,
+          "center_keV": 11.155247570995023,
+          "width_keV": 2.7702962595295233
+        }
+      ],
+      "family": "smooth",
+      "floor": 0.02,
+      "normalising_maximum": 1.271919342593326,
+      "scale_counts_per_bin": 3088.8082380205346
+    },
+    {
+      "bumps": [
+        {
+          "amplitude": 1.5128703895760143,
+          "center_keV": 0.32001732738183475,
+          "width_keV": 2.0340211533849537
+        },
+        {
+          "amplitude": 1.8614481310709905,
+          "center_keV": 11.23413933270897,
+          "width_keV": 1.8030472465431802
+        },
+        {
+          "amplitude": 1.5055983241272468,
+          "center_keV": 11.476151396796464,
+          "width_keV": 1.9946193648802164
+        }
+      ],
+      "family": "smooth",
+      "floor": 0.02,
+      "normalising_maximum": 3.387019053098154,
+      "scale_counts_per_bin": 138.4508251204438
+    },
+    {
+      "bumps": [
+        {
+          "amplitude": 1.5495707016704765,
+          "center_keV": 2.8322697774996954,
+          "width_keV": 3.022221906526344
+        },
+        {
+          "amplitude": 0.5933162434155353,
+          "center_keV": 6.797932777681515,
+          "width_keV": 3.668145567804238
+        },
+        {
+          "amplitude": 3.031375297075465,
+          "center_keV": 10.484538309245757,
+          "width_keV": 2.7376153774445733
+        }
+      ],
+      "family": "smooth",
+      "floor": 0.02,
+      "normalising_maximum": 3.5383397885581447,
+      "scale_counts_per_bin": 381.01652395142344
+    },
+    {
+      "bumps": [
+        {
+          "amplitude": 1.3899227487805768,
+          "center_keV": 11.376356380390963,
+          "width_keV": 2.380561040804555
+        },
+        {
+          "amplitude": 5.2695263820244405,
+          "center_keV": -0.8492473472313189,
+          "width_keV": 3.201284008951175
+        },
+        {
+          "amplitude": 1.2497827816932219,
+          "center_keV": 4.896367083707212,
+          "width_keV": 2.3196347194259186
+        }
+      ],
+      "family": "smooth",
+      "floor": 0.02,
+      "normalising_maximum": 5.289526391294001,
+      "scale_counts_per_bin": 39.01343057823722
+    },
+    {
+      "bumps": [
+        {
+          "amplitude": 1.3270656284853797,
+          "center_keV": 10.472277683848002,
+          "width_keV": 3.449503340209085
+        },
+        {
+          "amplitude": 1.085940118227745,
+          "center_keV": -0.663832145637397,
+          "width_keV": 3.515215703238326
+        },
+        {
+          "amplitude": 2.0552615155910794,
+          "center_keV": 2.8256996535283063,
+          "width_keV": 1.5056374938613448
+        }
+      ],
+      "family": "smooth",
+      "floor": 0.02,
+      "normalising_maximum": 2.9185045967735057,
+      "scale_counts_per_bin": 3.0277758745596257
+    },
+    {
+      "bumps": [
+        {
+          "amplitude": 2.742572612936354,
+          "center_keV": 2.5866357732056997,
+          "width_keV": 3.9171757489446355
+        },
+        {
+          "amplitude": 1.8386431276209068,
+          "center_keV": 7.121977810754742,
+          "width_keV": 1.719193106264787
+        },
+        {
+          "amplitude": 0.6235553742294627,
+          "center_keV": 13.440597945939963,
+          "width_keV": 1.8409391731764322
+        }
+      ],
+      "family": "smooth",
+      "floor": 0.02,
+      "normalising_maximum": 3.76170775295163,
+      "scale_counts_per_bin": 5531.160156330829
+    },
+    {
+      "bumps": [
+        {
+          "amplitude": 1.9307087423722569,
+          "center_keV": 13.68846347222334,
+          "width_keV": 1.8755202305155956
+        },
+        {
+          "amplitude": 0.8858872063329342,
+          "center_keV": 14.359603740128918,
+          "width_keV": 3.9646961741441693
+        },
+        {
+          "amplitude": 0.7663450787489059,
+          "center_keV": 6.014729903928098,
+          "width_keV": 3.688816789951048
+        }
+      ],
+      "family": "smooth",
+      "floor": 0.02,
+      "normalising_maximum": 2.836455933966557,
+      "scale_counts_per_bin": 6.96843462222861
+    },
+    {
+      "bumps": [
+        {
+          "amplitude": 0.459583314399678,
+          "center_keV": 9.638358316773097,
+          "width_keV": 2.5948624371406153
+        },
+        {
+          "amplitude": 0.7043314122666959,
+          "center_keV": 12.996477192874195,
+          "width_keV": 2.5332183095284164
+        },
+        {
+          "amplitude": 0.8931083208059725,
+          "center_keV": 9.384309058164192,
+          "width_keV": 2.9014057481031816
+        }
+      ],
+      "family": "smooth",
+      "floor": 0.02,
+      "normalising_maximum": 1.8994558209886314,
+      "scale_counts_per_bin": 6111.806748751717
+    },
+    {
+      "bumps": [
+        {
+          "amplitude": 1.2772267033510667,
+          "center_keV": 11.90385299077538,
+          "width_keV": 3.3876268638703713
+        },
+        {
+          "amplitude": 0.0894041916487116,
+          "center_keV": 5.95034363329661,
+          "width_keV": 3.334634148050874
+        },
+        {
+          "amplitude": 1.1831009577889917,
+          "center_keV": 1.5643252214799679,
+          "width_keV": 1.9246619289343947
+        }
+      ],
+      "family": "smooth",
+      "floor": 0.02,
+      "normalising_maximum": 1.3004575195228898,
+      "scale_counts_per_bin": 13.871955693464546
+    },
+    {
+      "bumps": [
+        {
+          "amplitude": 2.155249652629456,
+          "center_keV": -0.05980557334246184,
+          "width_keV": 2.1491958637723667
+        },
+        {
+          "amplitude": 2.20308494850452,
+          "center_keV": 14.345620302396185,
+          "width_keV": 2.7167333262484408
+        },
+        {
+          "amplitude": 2.0168261469460353,
+          "center_keV": 8.799477465681786,
+          "width_keV": 2.869691094621799
+        }
+      ],
+      "family": "smooth",
+      "floor": 0.02,
+      "normalising_maximum": 2.62833366388682,
+      "scale_counts_per_bin": 1630.8606258027194
+    },
+    {
+      "bumps": [
+        {
+          "amplitude": 0.6274385140555646,
+          "center_keV": 10.939728068476477,
+          "width_keV": 2.0498396440568083
+        },
+        {
+          "amplitude": 0.4397844048442157,
+          "center_keV": 10.973951044576811,
+          "width_keV": 2.3184544082366547
+        },
+        {
+          "amplitude": 1.3062533422880824,
+          "center_keV": 12.597517276163234,
+          "width_keV": 2.598337125620221
+        }
+      ],
+      "family": "smooth",
+      "floor": 0.02,
+      "normalising_maximum": 2.376192965027978,
+      "scale_counts_per_bin": 157.0805661531619
+    },
+    {
+      "bumps": [
+        {
+          "amplitude": 0.4764407928384777,
+          "center_keV": 5.967101182235641,
+          "width_keV": 3.9826740029755534
+        },
+        {
+          "amplitude": 0.8418078047510951,
+          "center_keV": 10.489077380221612,
+          "width_keV": 3.8525519850823273
+        },
+        {
+          "amplitude": 0.27347945428955167,
+          "center_keV": 2.516446851108157,
+          "width_keV": 3.0643392472350808
+        }
+      ],
+      "family": "smooth",
+      "floor": 0.02,
+      "normalising_maximum": 1.2716351659283949,
+      "scale_counts_per_bin": 1256.925981241165
+    }
+  ],
+  "nuisance": [
+    {
+      "a": 0.00031250000000000006,
+      "b": 4.882812500000001e-05,
+      "background_fraction": 0.03953732983838449,
+      "escape_frac": 0.01,
+      "gain": 0.0,
+      "offset_keV": 0.015,
+      "sigma64_keV": 0.025,
+      "tail_frac": 0.0,
+      "tau_keV": 0.06
+    },
+    {
+      "a": 0.00031250000000000006,
+      "b": 4.882812500000001e-05,
+      "background_fraction": 0.03390201714345654,
+      "escape_frac": 0.01,
+      "gain": 0.0,
+      "offset_keV": 0.015,
+      "sigma64_keV": 0.025,
+      "tail_frac": 0.0,
+      "tau_keV": 0.06
+    },
+    {
+      "a": 0.00031250000000000006,
+      "b": 4.882812500000001e-05,
+      "background_fraction": 0.015543928290629602,
+      "escape_frac": 0.01,
+      "gain": 0.0,
+      "offset_keV": 0.015,
+      "sigma64_keV": 0.025,
+      "tail_frac": 0.0,
+      "tau_keV": 0.06
+    },
+    {
+      "a": 0.00031250000000000006,
+      "b": 4.882812500000001e-05,
+      "background_fraction": 0.01809685802842466,
+      "escape_frac": 0.01,
+      "gain": 0.0,
+      "offset_keV": 0.015,
+      "sigma64_keV": 0.025,
+      "tail_frac": 0.0,
+      "tau_keV": 0.06
+    },
+    {
+      "a": 0.00031250000000000006,
+      "b": 4.882812500000001e-05,
+      "background_fraction": 0.02419847689640233,
+      "escape_frac": 0.01,
+      "gain": 0.0,
+      "offset_keV": 0.015,
+      "sigma64_keV": 0.025,
+      "tail_frac": 0.0,
+      "tau_keV": 0.06
+    },
+    {
+      "a": 0.00031250000000000006,
+      "b": 4.882812500000001e-05,
+      "background_fraction": 0.02770031959502977,
+      "escape_frac": 0.01,
+      "gain": 0.0,
+      "offset_keV": 0.015,
+      "sigma64_keV": 0.025,
+      "tail_frac": 0.0,
+      "tau_keV": 0.06
+    },
+    {
+      "a": 0.00031250000000000006,
+      "b": 4.882812500000001e-05,
+      "background_fraction": 0.0343069762631145,
+      "escape_frac": 0.01,
+      "gain": 0.0,
+      "offset_keV": 0.015,
+      "sigma64_keV": 0.025,
+      "tail_frac": 0.0,
+      "tau_keV": 0.06
+    },
+    {
+      "a": 0.00031250000000000006,
+      "b": 4.882812500000001e-05,
+      "background_fraction": 0.042969138101313226,
+      "escape_frac": 0.01,
+      "gain": 0.0,
+      "offset_keV": 0.015,
+      "sigma64_keV": 0.025,
+      "tail_frac": 0.0,
+      "tau_keV": 0.06
+    },
+    {
+      "a": 0.00031250000000000006,
+      "b": 4.882812500000001e-05,
+      "background_fraction": 0.01982106157847008,
+      "escape_frac": 0.01,
+      "gain": 0.0,
+      "offset_keV": 0.015,
+      "sigma64_keV": 0.025,
+      "tail_frac": 0.0,
+      "tau_keV": 0.06
+    },
+    {
+      "a": 0.00031250000000000006,
+      "b": 4.882812500000001e-05,
+      "background_fraction": 0.012747171102640419,
+      "escape_frac": 0.01,
+      "gain": 0.0,
+      "offset_keV": 0.015,
+      "sigma64_keV": 0.025,
+      "tail_frac": 0.0,
+      "tau_keV": 0.06
+    },
+    {
+      "a": 0.00031250000000000006,
+      "b": 4.882812500000001e-05,
+      "background_fraction": 0.03359527887023413,
+      "escape_frac": 0.01,
+      "gain": 0.0,
+      "offset_keV": 0.015,
+      "sigma64_keV": 0.025,
+      "tail_frac": 0.0,
+      "tau_keV": 0.06
+    },
+    {
+      "a": 0.00031250000000000006,
+      "b": 4.882812500000001e-05,
+      "background_fraction": 0.048711082125657196,
+      "escape_frac": 0.01,
+      "gain": 0.0,
+      "offset_keV": 0.015,
+      "sigma64_keV": 0.025,
+      "tail_frac": 0.0,
+      "tau_keV": 0.06
+    },
+    {
+      "a": 0.00031250000000000006,
+      "b": 4.882812500000001e-05,
+      "background_fraction": 0.036497563966865584,
+      "escape_frac": 0.01,
+      "gain": 0.0,
+      "offset_keV": 0.015,
+      "sigma64_keV": 0.025,
+      "tail_frac": 0.0,
+      "tau_keV": 0.06
+    },
+    {
+      "a": 0.00031250000000000006,
+      "b": 4.882812500000001e-05,
+      "background_fraction": 0.03182158483004336,
+      "escape_frac": 0.01,
+      "gain": 0.0,
+      "offset_keV": 0.015,
+      "sigma64_keV": 0.025,
+      "tail_frac": 0.0,
+      "tau_keV": 0.06
+    },
+    {
+      "a": 0.00031250000000000006,
+      "b": 4.882812500000001e-05,
+      "background_fraction": 0.041055080895716835,
+      "escape_frac": 0.01,
+      "gain": 0.0,
+      "offset_keV": 0.015,
+      "sigma64_keV": 0.025,
+      "tail_frac": 0.0,
+      "tau_keV": 0.06
+    },
+    {
+      "a": 0.00031250000000000006,
+      "b": 4.882812500000001e-05,
+      "background_fraction": 0.03882644546118584,
+      "escape_frac": 0.01,
+      "gain": 0.0,
+      "offset_keV": 0.015,
+      "sigma64_keV": 0.025,
+      "tail_frac": 0.0,
+      "tau_keV": 0.06
+    },
+    {
+      "a": 0.00031250000000000006,
+      "b": 4.882812500000001e-05,
+      "background_fraction": 0.019897307468537295,
+      "escape_frac": 0.01,
+      "gain": 0.0,
+      "offset_keV": 0.015,
+      "sigma64_keV": 0.025,
+      "tail_frac": 0.0,
+      "tau_keV": 0.06
+    },
+    {
+      "a": 0.00031250000000000006,
+      "b": 4.882812500000001e-05,
+      "background_fraction": 0.034000646650552364,
+      "escape_frac": 0.01,
+      "gain": 0.0,
+      "offset_keV": 0.015,
+      "sigma64_keV": 0.025,
+      "tail_frac": 0.0,
+      "tau_keV": 0.06
+    },
+    {
+      "a": 0.00031250000000000006,
+      "b": 4.882812500000001e-05,
+      "background_fraction": 0.023882569402512297,
+      "escape_frac": 0.01,
+      "gain": 0.0,
+      "offset_keV": 0.015,
+      "sigma64_keV": 0.025,
+      "tail_frac": 0.0,
+      "tau_keV": 0.06
+    },
+    {
+      "a": 0.00031250000000000006,
+      "b": 4.882812500000001e-05,
+      "background_fraction": 0.02740195518695098,
+      "escape_frac": 0.01,
+      "gain": 0.0,
+      "offset_keV": 0.015,
+      "sigma64_keV": 0.025,
+      "tail_frac": 0.0,
+      "tau_keV": 0.06
+    }
+  ],
+  "seed": 795748773,
+  "spec": {
+    "background_shape": "smooth",
+    "blank_fraction": 0.2,
+    "control": "mixture",
+    "energy_sha256": "4563f210638d71b07a3c368c00744b993115ed0e70f35a07cbae1c463d16d8f0",
+    "poisson": true,
+    "ranges": {
+      "background_fraction": [
+        0.005,
+        0.05
+      ],
+      "background_width_keV": [
+        1.5,
+        4.0
+      ],
+      "escape_frac": [
+        0.01,
+        0.01
+      ],
+      "fano_a_fraction": [
+        0.5,
+        0.5
+      ],
+      "gain": [
+        0.0,
+        0.0
+      ],
+      "offset_keV": [
+        0.015,
+        0.015
+      ],
+      "sigma64_keV": [
+        0.025,
+        0.025
+      ],
+      "tail_frac": [
+        0.0,
+        0.0
+      ]
+    },
+    "response_order": [
+      "broaden",
+      "low_energy_tail",
+      "si_escape",
+      "recalibrate"
+    ],
+    "schema_version": 1,
+    "si_absent_fraction": 0.5,
+    "tau_keV": 0.06,
+    "template_area": [
+      1.0,
+      1.0,
+      0.9999999999999999,
+      1.0,
+      0.9999999999999999,
+      0.9999999999999999,
+      1.0,
+      0.9999999999999998,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0000000000000002,
+      0.9999999999999999,
+      1.0,
+      1.0,
+      1.0000000000000002,
+      1.0,
+      1.0,
+      0.9999999999999999,
+      0.9999999999999999,
+      0.9999999999999999,
+      1.0,
+      1.0,
+      0.9999999999999998,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0000000000000002,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.9999999999999999,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.9999999999999999,
+      1.0000000000000002
+    ],
+    "template_sha256": "685fca700436b31c6aea803ef404ae4cbde7984221b3982bebec47db8a64c34b",
+    "template_source": "explicit templates; supplied areas retained without renormalisation",
+    "total_range": [
+      10000.0,
+      50000000.0
+    ],
+    "truth_convention": "pre-response composition and observed-window retained net counts recorded separately"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "check": "all_original_tracked_files_unchanged",
+      "count": 111,
+      "passed": true
+    },
+    {
+      "check": "acceptance_harness_byte_identical",
+      "sha256": "0c799eef99eb297c804b0d94dd56a1468a4637eb93a7b9a2c74f15119b5e62b3",
+      "passed": true
+    }
+  ]
+}

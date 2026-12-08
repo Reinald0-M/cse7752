@@ -1,0 +1,445 @@
+{
+  "implementation": "reconstructed_phase2_native_grid",
+  "coefficient_unit": "retained-window net counts",
+  "dictionary_path": "/workspace/scratch/d15a41d72544/cse7752-rebuild-phase2/data/txrf-bruker-standards/txrf_std_dict_v2.csv",
+  "calibration_status": "explicit override",
+  "source_grid_bins": 1905,
+  "observed_grid_bins": 1300,
+  "full_source_grid_bins": 4096,
+  "source_grid_sha256": "2f6226d558c1e06b312ed6b43c38909c047c21fce5f40c8442f7be85ff2b3867",
+  "full_source_grid_sha256": "8aaa13a13fe42bc13353641d30ed42c33ac7b1f7c92e323717bca3021932da74",
+  "observed_grid_sha256": "3c3ba799c80bb415a742364f1c7be86f8c70e575d8e8d9d5eae4d40673aa846d",
+  "response_grid_policy": "native_source_response_then_single_affine_cdf_to_observed",
+  "source_grid_cropped": true,
+  "source_support": {
+    "full_source_bins": 4096,
+    "full_source_range_keV": [
+      -0.9584,
+      39.9916
+    ],
+    "requested_probability_tolerance": 1e-12,
+    "floating_point_roundoff_included": false,
+    "bound_scope": "Fixed input amplitudes and detector parameters: expected observed-vector L1 transport error per incoming source photon, in exact arithmetic. Not fitted-parameter, random-count, FPR or concentration error.",
+    "mode": "bounded_source_support_v1",
+    "source_start_index": 117,
+    "source_stop_index": 2022,
+    "retained_source_bins": 1905,
+    "source_grid_cropped": true,
+    "retained_source_edge_range_keV": [
+      0.2066,
+      19.256600000000002
+    ],
+    "desired_source_edge_range_keV": [
+      0.21227722772277113,
+      19.25641917657862
+    ],
+    "affine_inverse_observed_edge_union_keV": [
+      1.4322772277227722,
+      14.693535353535355
+    ],
+    "gaussian_global_radius_bins": 120,
+    "gaussian_padding_keV": 1.200000000000001,
+    "tail_padding_keV": 1.6028838230432634,
+    "extra_margin_bins": 2,
+    "tail_path_budget_per_class": 2.5e-13,
+    "tail_path_L1_bound": 5e-13,
+    "gaussian_normalization_L1_bound": 9.35519895187203e-14,
+    "mathematical_output_L1_bound_per_input_photon": 5.935519895187203e-13,
+    "physical_parameter_bounds": {
+      "offset_keV": [
+        -0.05,
+        0.05
+      ],
+      "gain": [
+        -0.01,
+        0.01
+      ],
+      "sigma64_max_keV": 0.06,
+      "fano_nonnegative": true,
+      "escape_shift_keV": 1.74,
+      "tail_fraction_max": 0.1,
+      "tail_tau_max_keV": 0.06,
+      "gaussian_truncate_sigma": 8.0
+    }
+  },
+  "discarded_source_mass_per_atom": [
+    {
+      "atom": "Ag_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Al_K",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Ar_K",
+      "fraction": 0.0
+    },
+    {
+      "atom": "As_K",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Au_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Au_M",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Ba_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Bi_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Bi_M",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Br_K",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Br_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Ca_K",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Cd_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Ce_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Cl_K",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Co_K",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Cr_K",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Cs_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Cu_K",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Dy_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Er_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Eu_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Fe_K",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Ga_K",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Gd_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Ge_K",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Hf_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Hf_M",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Hg_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Hg_M",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Ho_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "I_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "In_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Ir_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Ir_M",
+      "fraction": 0.0
+    },
+    {
+      "atom": "K_K",
+      "fraction": 0.0
+    },
+    {
+      "atom": "La_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Lu_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Mn_K",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Mo_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Nb_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Nd_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Ni_K",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Os_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Os_M",
+      "fraction": 0.0
+    },
+    {
+      "atom": "P_K",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Pb_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Pb_M",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Pd_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Pr_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Pt_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Pt_M",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Rb_K",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Rb_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Re_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Re_M",
+      "fraction": 0.0
+    },
+    {
+      "atom": "S_K",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Sb_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Sc_K",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Se_K",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Se_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Si_K",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Sm_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Sn_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Sr_K",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Sr_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Ta_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Ta_M",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Tb_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Te_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Th_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Th_M",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Ti_K",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Tl_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Tl_M",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Tm_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "U_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "U_M",
+      "fraction": 0.0
+    },
+    {
+      "atom": "V_K",
+      "fraction": 0.0
+    },
+    {
+      "atom": "W_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "W_M",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Y_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Yb_L",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Zn_K",
+      "fraction": 0.0
+    },
+    {
+      "atom": "Zr_L",
+      "fraction": 0.0
+    }
+  ],
+  "discarded_source_mass_note": "Fractions of full-native template input area omitted computationally; these are not probabilities of photons reaching the observed window.",
+  "calibration_grid_matches": null,
+  "calibration_scope": "declared clean simulation distribution only; not a real-data or perturbed-spectrum FPR guarantee",
+  "excluded_atoms": [
+    {
+      "atom": "As_L",
+      "element": "As",
+      "retained_fraction": 0.0,
+      "reason": "insufficient observable area"
+    },
+    {
+      "atom": "Mg_K",
+      "element": "Mg",
+      "retained_fraction": 0.0,
+      "reason": "insufficient observable area"
+    },
+    {
+      "atom": "Mo_K",
+      "element": "Mo",
+      "retained_fraction": 0.0005177807192877693,
+      "reason": "insufficient observable area"
+    },
+    {
+      "atom": "Y_K",
+      "element": "Y",
+      "retained_fraction": 0.027827828352354055,
+      "reason": "insufficient observable area"
+    }
+  ],
+  "entry_binding": {
+    "entry_sha256": "1795a0888473a7986db96a23a4fd2d6df49e260ecc1472be757a6f5f0f38d7b0",
+    "core_sha256": "10a35959523bf4d43c7a37e5e2670b8d058aa8a06ec9be57a1ec7fb3c9fc9de4",
+    "forward_sha256": "0d9f67e192b440d411761c39a0781f50f30ba2faa18a018ff6b16f9a029e0dee",
+    "base_forward_sha256": "e2fe023ea8c62fb926a671bbde3d0de324578051b4431f7decf0704dde886cd8",
+    "scientific_config_sha256": "85e0401d4d7ce13c0a9fbdbced3624905a76b5e7a0d3fefe0743b308c7e9fe03",
+    "mode": "explicit_threshold",
+    "empirical_profile_used": false
+  }
+}

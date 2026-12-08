@@ -1,0 +1,10 @@
+{
+  "dictionary_path": "data/txrf-bruker-standards/txrf_std_dict_v2.csv",
+  "background_knots": 36,
+  "min_observable_area": 0.05,
+  "workers": 8,
+  "max_iter": 400,
+  "lbfgs_memory": 100,
+  "detection_threshold": 10.0,
+  "source_probability_tolerance": 1e-12
+}

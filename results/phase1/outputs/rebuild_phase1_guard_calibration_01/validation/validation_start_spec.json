@@ -1,0 +1,23 @@
+{
+  "config_sha256": "c8b3c81ae38a4ca4cb744271c7ec51838fc7f08e51db5014ca410ee456a9704b",
+  "equivalence_proof": {
+    "coefficient_bytes_unchanged_by_guard": true,
+    "continuous_fit_ast_unchanged": true,
+    "continuous_fit_forward_sha256": "e2fe023ea8c62fb926a671bbde3d0de324578051b4431f7decf0704dde886cd8",
+    "continuous_fit_source_sha256": "ebe99738eb8cdd480fb0477e0cb9efe4f1a231134e3e9a10fd64b6af39bbb543",
+    "forward_bytes_unchanged": true,
+    "forward_sha256": "e2fe023ea8c62fb926a671bbde3d0de324578051b4431f7decf0704dde886cd8",
+    "guard_matches_declared_formula_on_all_cached_rows": true,
+    "normalised_continuous_ast_sha256": "6d531dd39419c6b1f17213e921855ef194c4da568e9765410d08a70ed129b644",
+    "scope": "Cached continuous fitting/support decisions unchanged; only returned element SE/detection scores corrected",
+    "single_guard_assignment": true,
+    "solver_sha256": "cc99c147157fed2dd1771c30290fb66922d2ce48991bc0c96e6c72c2d40f060c",
+    "statistical_caveat": "Regular Fisher information safeguard, not a sampling-variance or coverage theorem for biased/boundary/support-selected estimates",
+    "status": "verified_detection_only_equivalence"
+  },
+  "forward_sha256": "e2fe023ea8c62fb926a671bbde3d0de324578051b4431f7decf0704dde886cd8",
+  "frozen_spec_sha256": "914c7a30078d0a0558f56bd70ffacd8d4629adf8cf1605a1d71b6aa49799efda",
+  "note": "Written before opening cached validation fits or composition",
+  "solver_sha256": "cc99c147157fed2dd1771c30290fb66922d2ce48991bc0c96e6c72c2d40f060c",
+  "started_utc": "2026-11-30T03:22:25.957001+00:00"
+}

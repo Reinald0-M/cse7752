@@ -1,0 +1,31 @@
+{
+  "local_centroid_rows": [
+    {
+      "element": "Si",
+      "template_centroid_keV": 1.7435503558124759,
+      "observed_centroid_keV": 1.7555692796500395,
+      "displacement_keV": 0.012018923837563644
+    },
+    {
+      "element": "Fe",
+      "template_centroid_keV": 6.400101605928303,
+      "observed_centroid_keV": 6.41025508001056,
+      "displacement_keV": 0.010153474082256864
+    },
+    {
+      "element": "Cu",
+      "template_centroid_keV": 8.038562594475218,
+      "observed_centroid_keV": 8.04766174745026,
+      "displacement_keV": 0.009099152975041491
+    },
+    {
+      "element": "Zn",
+      "template_centroid_keV": 8.63047104680678,
+      "observed_centroid_keV": 8.639302702273278,
+      "displacement_keV": 0.008831655466497779
+    }
+  ],
+  "data_derived_offset_keV": 0.012828491669329974,
+  "data_derived_gain": -0.00046331155952550817,
+  "method": "Local baseline-subtracted template/observation centroids and robust Theil-Sen affine regression. No true offset or gain is used by this initializer."
+}

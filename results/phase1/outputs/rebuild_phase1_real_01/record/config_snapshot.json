@@ -1,0 +1,7 @@
+{
+  "background_knots": 36,
+  "workers": 1,
+  "max_iter": 400,
+  "lbfgs_memory": 100,
+  "detection_threshold": 10.0
+}

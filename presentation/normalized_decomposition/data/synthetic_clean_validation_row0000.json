@@ -1,0 +1,152 @@
+{
+  "case_id": "synthetic_clean_validation_row0000",
+  "case_kind": "synthetic_coefficients_only",
+  "dataset": "independent_clean_null_validation",
+  "row": 0,
+  "sample": "Independent clean-validation row 0",
+  "row_metadata": {
+    "control_kind": "si_absent"
+  },
+  "selection_rule": "Fixed row 0; chosen from source/protocol before reviewing its fit outcome",
+  "n_source_rows": 5000,
+  "deviance": 1628.7389738205616,
+  "dof": 1513.0,
+  "deviance_per_dof": 1.0764963475350704,
+  "converged": false,
+  "optimizer_message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+  "top_component_indices": [
+    52,
+    12,
+    10
+  ],
+  "fitted_mean_available": false,
+  "fitted_background_available": false,
+  "generation_mean_available_in_export": false,
+  "coefficient_unit": "retained-window net counts",
+  "true_elements": [
+    "Ti",
+    "Cr",
+    "Tm"
+  ],
+  "detected_elements": [
+    "Ti",
+    "Cr",
+    "Tm"
+  ],
+  "calibration_status": "empirical_clean_null_only",
+  "confidence95_passed": false,
+  "empirical_target_passed": true,
+  "sources": {
+    "inputs": {
+      "path": "/workspace/scratch/d15a41d72544/preliminary_reconstruction_inputs/unpacked_phase1/runs/outputs/rebuild_phase1_calibration_01/results/validation/inputs.npz",
+      "sha256": "b556791b3820cfb6c4bab07edadbf155ef2d85c65546a7ad97cd624a805c9f84",
+      "size_bytes": 13946417
+    },
+    "continuous_fits": {
+      "path": "/workspace/scratch/d15a41d72544/preliminary_reconstruction_inputs/unpacked_phase1/runs/outputs/rebuild_phase1_calibration_01/results/validation/fits.npz",
+      "sha256": "995df1f7c96d90856ad3a81ff7987b2b64201025d37c1412416f5e9526fd8020",
+      "size_bytes": 5010396
+    },
+    "continuous_nuisance": {
+      "path": "/workspace/scratch/d15a41d72544/preliminary_reconstruction_inputs/unpacked_phase1/runs/outputs/rebuild_phase1_calibration_01/results/validation/fitted_nuisance.json",
+      "sha256": "6f7e7cf21925b0c295e2e8bddb639db8a7fb9dc156ffbc4e4e766175a069f90c",
+      "size_bytes": 17895223
+    },
+    "generation": {
+      "path": "/workspace/scratch/d15a41d72544/preliminary_reconstruction_inputs/unpacked_phase1/runs/outputs/rebuild_phase1_calibration_01/results/validation/generation.json",
+      "sha256": "53c0e8f7204ad36fcf5960db53cd38bfb9014dcd6842781b0da5268059442d79",
+      "size_bytes": 4333409
+    },
+    "guarded_scores": {
+      "path": "/workspace/scratch/d15a41d72544/preliminary_reconstruction_inputs/unpacked_phase1/runs/outputs/rebuild_phase1_guard_calibration_01/validation/rescored_validation.npz",
+      "sha256": "2e619a588809674722d8b6dc527b4b2ed572edc4845318da69e840c8f6943c67",
+      "size_bytes": 8347027
+    },
+    "guarded_nuisance": {
+      "path": "/workspace/scratch/d15a41d72544/preliminary_reconstruction_inputs/unpacked_phase1/runs/outputs/rebuild_phase1_guard_calibration_01/validation/cached_validation_nuisance.json",
+      "sha256": "6f7e7cf21925b0c295e2e8bddb639db8a7fb9dc156ffbc4e4e766175a069f90c",
+      "size_bytes": 17895223
+    },
+    "equivalence_proof": {
+      "path": "/workspace/scratch/d15a41d72544/preliminary_reconstruction_inputs/unpacked_phase1/runs/outputs/rebuild_phase1_guard_calibration_01/validation/equivalence_proof.json",
+      "sha256": "c7b1a82e5ee5130a3d6a88c69a0d7838f632b22a288bf46e4d196989946b6b88",
+      "size_bytes": 1036
+    },
+    "strict_failed_record": {
+      "path": "/workspace/scratch/d15a41d72544/preliminary_reconstruction_inputs/unpacked_phase1/runs/outputs/rebuild_phase1_guard_calibration_01/validation/failed_candidate.json",
+      "sha256": "2be084e1c95af4b63810b07ea0a17326075fe96daa2fb78f4e76bca209d4a6da",
+      "size_bytes": 35479
+    },
+    "profile": {
+      "path": "/workspace/scratch/d15a41d72544/preliminary_reconstruction_inputs/unpacked_phase1/overlay/configs/phase1_frozen_empirical.json",
+      "sha256": "fe85e23fd7292e4eb7e2243ed3ad9f332c03e7b4186490c998f574815c4fa572",
+      "size_bytes": 24155
+    },
+    "guarded_core": {
+      "path": "/workspace/scratch/d15a41d72544/preliminary_reconstruction_inputs/unpacked_phase1/overlay/src/poisson_decomp_core.py",
+      "sha256": "cc99c147157fed2dd1771c30290fb66922d2ce48991bc0c96e6c72c2d40f060c",
+      "size_bytes": 25752
+    },
+    "forward_model": {
+      "path": "/workspace/scratch/d15a41d72544/preliminary_reconstruction_inputs/unpacked_phase1/overlay/src/forward_model.py",
+      "sha256": "e2fe023ea8c62fb926a671bbde3d0de324578051b4431f7decf0704dde886cd8",
+      "size_bytes": 14702
+    }
+  },
+  "scientific_config": {
+    "background_knots": 36,
+    "cluster_elimination": true,
+    "elements": null,
+    "fit_nuisance": true,
+    "lbfgs_memory": 100,
+    "max_cluster_checks": 12,
+    "max_iter": 400,
+    "min_observable_area": 0.0
+  },
+  "scientific_config_sha256": "c8b3c81ae38a4ca4cb744271c7ec51838fc7f08e51db5014ca410ee456a9704b",
+  "archived_equivalence_proof": {
+    "coefficient_bytes_unchanged_by_guard": true,
+    "continuous_fit_ast_unchanged": true,
+    "continuous_fit_forward_sha256": "e2fe023ea8c62fb926a671bbde3d0de324578051b4431f7decf0704dde886cd8",
+    "continuous_fit_source_sha256": "ebe99738eb8cdd480fb0477e0cb9efe4f1a231134e3e9a10fd64b6af39bbb543",
+    "forward_bytes_unchanged": true,
+    "forward_sha256": "e2fe023ea8c62fb926a671bbde3d0de324578051b4431f7decf0704dde886cd8",
+    "guard_matches_declared_formula_on_all_cached_rows": true,
+    "normalised_continuous_ast_sha256": "6d531dd39419c6b1f17213e921855ef194c4da568e9765410d08a70ed129b644",
+    "scope": "Cached continuous fitting/support decisions unchanged; only returned element SE/detection scores corrected",
+    "single_guard_assignment": true,
+    "solver_sha256": "cc99c147157fed2dd1771c30290fb66922d2ce48991bc0c96e6c72c2d40f060c",
+    "statistical_caveat": "Regular Fisher information safeguard, not a sampling-variance or coverage theorem for biased/boundary/support-selected estimates",
+    "status": "verified_detection_only_equivalence"
+  },
+  "interpretation": {
+    "presentation_scope": "Single previously evaluated clean-validation coefficient example, not a new generalization experiment",
+    "missing_reconstruction": "The archived validation run used return_fitted=false and did not save a total fitted mean or fitted background; neither is fabricated here",
+    "no_optimization": "Only cached coefficient/uncertainty export and exact frozen-threshold dispatch; no optimization or new model fit",
+    "truth": "Synthetic generator retained-window counts aligned to the model element list; not certified chemical concentration",
+    "presence": "Exact frozen empirical-only profile; the stricter confidence candidate remains failed",
+    "stderr": "Conditional, support-selected approximate standard errors; not calibrated 95% intervals",
+    "raw_counts": "Observed simulated Poisson counts retained unchanged"
+  },
+  "display_only": true,
+  "new_model_fit_performed": false,
+  "display_revision": "Shared true-element count-total normalization for coefficient-only comparison",
+  "display_source": {
+    "path": "/workspace/scratch/d15a41d72544/preliminary_reconstruction_20261130/data",
+    "files_sha256": {
+      "/workspace/scratch/d15a41d72544/preliminary_reconstruction_20261130/data/synthetic_clean_validation_row0000.npz": "7500ef0ab475e6a428811293d386faa3e7fb30dd26bc7d35da26b133776a0432",
+      "/workspace/scratch/d15a41d72544/preliminary_reconstruction_20261130/data/synthetic_clean_validation_row0000.json": "371edf375f5513273e8ce3c3daa17ec042a69df7bc541c4b773d6cefeca9f159"
+    }
+  },
+  "coefficient_normalization": {
+    "scale": 124947.73273768158,
+    "definition": "Divide BOTH saved true and fitted retained-window coefficients by sum of saved true elemental counts",
+    "unit": "retained counts / total true elemental retained counts",
+    "independently_normalized_fit": false,
+    "true_total_normalized": 0.9999999999999998,
+    "fitted_total_normalized": 1.023548310468009,
+    "interpretation": "A common display denominator, not certified chemical fractions; estimated total is deliberately not forced to 1"
+  },
+  "spectrum_RMSE_available": false,
+  "spectrum_RMSE_reason": "The source cache did not save a reconstructed mean; no spectrum or background or RMSE is invented"
+}

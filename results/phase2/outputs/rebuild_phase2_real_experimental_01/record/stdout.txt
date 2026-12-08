@@ -1,0 +1,3 @@
+{"dataset": "nist-1640a-restr.csv", "n": 9, "median_D_per_dof": 284.30089965022995, "median_n_detected": 9.0, "Ga_detect_rate": 1.0, "qualification": "failed_empirical", "evaluation_only": true, "fit_or_SE_changed": false}
+{"dataset": "nist-1643f-restr.csv", "n": 9, "median_D_per_dof": 107.1899230798901, "median_n_detected": 8.0, "Ga_detect_rate": 1.0, "qualification": "failed_empirical", "evaluation_only": true, "fit_or_SE_changed": false}
+{"dataset": "train_raw.csv", "n": 138, "median_D_per_dof": 302.09892370659134, "median_n_detected": 7.0, "Ga_detect_rate": 0.0, "qualification": "failed_empirical", "evaluation_only": true, "fit_or_SE_changed": false}

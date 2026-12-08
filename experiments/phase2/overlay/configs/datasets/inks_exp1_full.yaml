@@ -1,0 +1,19 @@
+schema_version: 1
+dataset: inks_exp1_full
+sample_paths:
+  - data/xrf-inks/xrf_inks_exp1_full_raw.csv
+provenance_path: data/txrf-bruker-standards/dict_v2_provenance.json
+acquisition:
+  exposure: 1
+  filter_position: 3
+  tube_kV: 40.0
+coverage_notes:
+  - This is a separate handheld XRF condition, not TXRF or a concentration target.
+  - Full-range measured counts do not imply that scattering atoms are already modelled.
+solver:
+  dictionary_path: data/txrf-bruker-standards/txrf_std_dict_v2.csv
+  elements: null
+  min_observable_area: 0.05
+  background_knots: 36
+  max_iter: 400
+  lbfgs_memory: 100

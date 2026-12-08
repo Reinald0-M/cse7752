@@ -1,0 +1,44 @@
+{
+  "display_only": true,
+  "new_fit": false,
+  "full_observed_window_keV": [
+    1.5016,
+    14.4916
+  ],
+  "n_bins": 1300,
+  "common_normalization_scale": 356708.0,
+  "rmse_normalized": 0.007210786858920084,
+  "share_sum_percent": 100.0,
+  "input_sha256": {
+    "/workspace/scratch/d15a41d72544/compact_decomposition_inputs/restored/data/real_nist1640a_row0000.npz": "c7e622e43b370d5529714647331f1e9579546c9bacd448c249f07f9bb0cc2da5",
+    "/workspace/scratch/d15a41d72544/compact_decomposition_inputs/restored/data/real_nist1640a_row0000.json": "7192ca6569380bb402c2716f8c20395a49e00022a7b53aa0c8c3e48b0fab57d4",
+    "/workspace/scratch/d15a41d72544/upload/image(20261201-023222).png": "3e4c718973e9c7d06bb09c807e845e5461ac7110029922cc16b12b90a20d4f2f"
+  },
+  "input_unchanged": true,
+  "standalone_size_inches": [
+    16.8,
+    4.4
+  ],
+  "aspect_ratio": 3.818181818181818,
+  "slide_preview_size": [
+    1244,
+    709
+  ],
+  "plot_placement_on_slide": [
+    36.0,
+    314.0,
+    1206.0,
+    620.4285714285713
+  ],
+  "legend_inside_main_axes": true,
+  "text_overflow": [],
+  "interpretation": "Fixed P1 row-0 example; element assignments provisional; count shares are not concentrations.",
+  "font_sizes_pt": {
+    "title": 22,
+    "axis_labels": 19,
+    "main_ticks": 17,
+    "legend": 15.5,
+    "share_values": 17.2,
+    "RMSE": 17.5
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "command_argv": [
+    "/workspace/scratch/d15a41d72544/rebuild-env-offline-verify/bin/python",
+    "tools/apply_cached_real_certificate.py",
+    "--input",
+    "outputs/rebuild_phase1_real_01",
+    "--target-repo",
+    "/workspace/scratch/d15a41d72544/cse7752-uncertainty-guard",
+    "--certificate",
+    "outputs/rebuild_phase1_guard_calibration_01/validation/failed_candidate.json",
+    "--frozen-spec",
+    "outputs/rebuild_phase1_guard_calibration_01/frozen/frozen_spec.json",
+    "--allow-empirical-only",
+    "--out",
+    "outputs/rebuild_phase1_guard_real_empirical_only_01/results"
+  ],
+  "cwd": "/workspace/scratch/d15a41d72544/cse7752-rebuild",
+  "declared_seed": null,
+  "seed_note": "Metadata only; the command must itself accept/use this seed.",
+  "started_utc": "2026-11-30T03:32:51.968029+00:00",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "python_executable": "/workspace/scratch/d15a41d72544/rebuild-env-offline-verify/bin/python",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "package_versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "jax": "0.12.1",
+    "jaxlib": "0.12.1",
+    "optax": "0.2.9",
+    "pybaselines": "1.2.1",
+    "pytest": "9.2.0"
+  },
+  "environment_note": "Versions describe the recorder; invoke this tool with the experiment interpreter when that environment is required.",
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "JAX_PLATFORMS": "cpu",
+    "JAX_ENABLE_X64": null
+  },
+  "git": {
+    "root": "/workspace/scratch/d15a41d72544/cse7752-rebuild",
+    "commit": "8008b89eb68a24d3675275fba4be0771600b332d",
+    "status_porcelain": " M tests/test_calibration_binding.py\n M tools/apply_cached_real_certificate.py\n?? configs/phase1_frozen_empirical.json\n?? src/poisson_decomp_core.py\n",
+    "tracked_diff_sha256": "feca472fdd57092e6bf7d9bf2212bfdf5e03d4627a6b5db7cb3c6939705a2af7"
+  },
+  "inputs": [
+    {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild/tools/apply_cached_real_certificate.py",
+      "size_bytes": 34002,
+      "sha256": "e4b8be2ae0db81cd6f221f3a92c8ec5bf5ac5694da78af4b84934db636cd783a"
+    },
+    {
+      "path": "/workspace/scratch/d15a41d72544/cse7752-rebuild/outputs/rebuild_phase1_guard_calibration_01/validation/failed_candidate.json",
+      "size_bytes": 35479,
+      "sha256": "2be084e1c95af4b63810b07ea0a17326075fe96daa2fb78f4e76bca209d4a6da"
+    }
+  ],
+  "exit_code": 0,
+  "interrupted": false,
+  "resource_usage": {
+    "user_seconds": 2.48481,
+    "system_seconds": 0.639888,
+    "peak_rss_kib_wait4": 209784.0,
+    "peak_rss_scope": "wait4 maximum individual process RSS; not a simultaneous process-tree sum",
+    "minor_faults": 46124,
+    "major_faults": 122
+  },
+  "wall_seconds": 3.315086780999991,
+  "finished_utc": "2026-11-30T03:32:55.311287+00:00",
+  "stdout_sha256": "c0b5a75218923af04a7e7e93d38a1dd7d452a361ad5edd8f5ba4ca218e1ac2ee",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
