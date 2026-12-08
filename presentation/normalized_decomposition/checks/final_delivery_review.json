@@ -1,9 +1,0 @@
-{
-  "independent_data_review": "Passed: original 15 source files and 55 original arrays byte-unchanged; common normalization, scalar RMSE, count shares and synthetic truth-denominator verified",
-  "final_plot_review": "All pages visually reviewed with MuPDF and Poppler; final captions and metrics independently checked",
-  "renderer_sha256": "1a0a644e2c72935bb8f3eab3db83ef4c6216e10955098637dc08e74186fc2c8b",
-  "all_case_input_pairs_and_figure_exports_match_manifest": true,
-  "individual_export_files_verified": 15,
-  "gallery_pages": 4,
-  "new_model_fit_performed": false
-}

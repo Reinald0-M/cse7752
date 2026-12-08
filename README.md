@@ -33,4 +33,6 @@ JAX_PLATFORMS=cpu python src/poisson_decomp.py --sample-fp data/txrf-real-world/
 JAX_PLATFORMS=cpu python eval/acceptance_eval.py --repo . --n 200 --seed 2026 --out outputs/benchmark_new
 ```
 
-Use fresh output paths. The benchmark has its own synthetic generator; data preparation is optional. See [results](docs/RESULTS.md).
+Use fresh output paths. The benchmark has its own synthetic generator; data preparation is optional. See [results](results/RESULTS.md).
+
+Saved figures and tables: `results/figures/` and `results/tables/`.

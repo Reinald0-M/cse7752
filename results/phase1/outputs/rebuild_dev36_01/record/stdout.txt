@@ -1,3 +1,0 @@
-S0: F1=0.9800, FP/spectrum=0.0500, fit=17.20s
-S1: F1=0.9704, FP/spectrum=0.0000, fit=14.14s
-S2: F1=0.9756, FP/spectrum=0.0000, fit=15.00s

@@ -1,6 +1,0 @@
-# Main packages used for cached export, plotting and PDF inspection; not a complete offline environment
-numpy==2.3.5
-pandas==2.2.3
-scipy==1.17.0
-matplotlib==3.10.8
-PyMuPDF==1.26.6

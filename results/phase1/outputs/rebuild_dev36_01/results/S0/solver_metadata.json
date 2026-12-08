@@ -1,7 +1,0 @@
-{
-  "calibration_status": "explicit override",
-  "coefficient_unit": "retained-window net counts",
-  "dictionary_path": "/workspace/scratch/d15a41d72544/cse7752-rebuild/data/txrf-bruker-standards/txrf_std_data.csv",
-  "excluded_atoms": [],
-  "implementation": "reconstructed"
-}
