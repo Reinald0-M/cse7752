@@ -30,6 +30,6 @@ P1 met the empirical per-element FPR target in 5,000 independent validation spec
 
 P2 remains **not accepted**: S1 F1 was 0.8743 (required 0.90), and Zn validation FPR was 2/1899 = 0.0010532 (target 0.001). Its source and failure evidence remain in `experiments/phase2/overlay/` and `results/phase2/`.
 
-Detailed metrics are retained in `results/phase1/`, `results/phase2/` and `results/tables/`. Archive hashes and omitted large-file inventories remain in `reproducibility/`. The original B0, input data and acceptance harness are unchanged. This documentation cleanup did not rerun tests or experiments.
+Detailed metrics are retained in `results/phase1/`, `results/phase2/` and `results/tables/`. Complete cached arrays remain in the previously saved archives. The original B0, input data and acceptance harness are unchanged. This documentation cleanup did not rerun tests or experiments.
 
 Figures are in `results/figures/`; per-example data are in `results/decomposition/`. Full real-example arrays remain in the saved archives and must be restored beside their JSON files to regenerate figures.
